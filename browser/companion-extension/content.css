@@ -1,0 +1,74 @@
+/* Presentation rules scoped to the companion's own ids, classes and attributes. */
+html[data-ksd-companion] { --ksd-bar-h: 62px; scroll-padding-top: calc(var(--ksd-bar-h) + 4px); }
+html[data-ksd-companion] body { padding-top: var(--ksd-bar-h) !important; }
+#ksd-window-controls {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 2147483000;
+  display: flex; flex-direction: column; gap: 3px; padding: 3px 5px;
+  box-sizing: border-box; background: #000; border-bottom: 1px solid #5e5e5e;
+  color: #f2f2f2; font: 12px/1.2 system-ui, sans-serif;
+}
+#ksd-window-controls .ksd-row { display: flex; align-items: center; gap: 3px; min-width: 0; }
+#ksd-window-controls button, #ksd-window-controls a {
+  font: inherit; color: #f2f2f2; background: #000; border: 1px solid #6b6b6b;
+  border-radius: 4px; height: 26px; min-width: 26px; padding: 2px 6px; box-sizing: border-box;
+  text-decoration: none; display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0;
+}
+#ksd-window-controls button { cursor: pointer; }
+#ksd-window-controls button:hover, #ksd-window-controls a:hover { border-color: #b8b8b8; }
+#ksd-window-controls button[aria-pressed=true] { color: #000; background: #5ad8c8; border-color: #5ad8c8; }
+#ksd-window-controls button:disabled { color: #9a9a9a; border-color: #4a4a4a; cursor: default; }
+#ksd-window-controls button.ksd-next { color: #000; background: #ffc857; border-color: #ffc857; font-weight: 600; }
+#ksd-window-controls [hidden] { display: none !important; }
+#ksd-window-controls :focus-visible { outline: 2px solid #ffd166; outline-offset: 1px; }
+#ksd-window-controls .ksd-spacer { flex: 1; min-width: 0; }
+#ksd-window-controls .ksd-label { color: #b8b8b8; flex-shrink: 0; }
+#ksd-window-controls .ksd-clock { font-variant-numeric: tabular-nums; font-weight: 600; min-width: 38px; text-align: center; color: #f2f2f2; flex-shrink: 0; }
+#ksd-window-controls .ksd-preset { min-width: 24px; padding: 2px 4px; }
+#ksd-window-controls .ksd-status { flex: 1; min-width: 0; color: #ff9b8a; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+#ksd-window-controls .ksd-quote { gap: 5px; height: 18px; white-space: nowrap; overflow: hidden; font-variant-numeric: tabular-nums; }
+#ksd-window-controls .ksd-value { color: #f2f2f2; font-weight: 600; flex-shrink: 0; }
+#ksd-window-controls .ksd-change { color: #b8b8b8; overflow: hidden; text-overflow: ellipsis; min-width: 0; }
+#ksd-window-controls .ksd-panel {
+  position: absolute; top: 100%; left: 0; right: 0; max-width: 420px; margin-left: auto;
+  display: grid; gap: 6px; padding: 6px; background: #000; border: 1px solid #6b6b6b; border-top: 0;
+}
+#ksd-window-controls .ksd-panel .ksd-row { flex-wrap: wrap; }
+#ksd-window-controls .ksd-keys { display: grid; gap: 3px; }
+#ksd-window-controls .ksd-keys kbd { font: 11px/1 ui-monospace, monospace; color: #f2f2f2; border: 1px solid #8a8a8a; border-radius: 3px; padding: 1px 3px; }
+#ksd-window-controls .ksd-note { color: #b8b8b8; }
+html[data-ksd-companion] [data-ksd-header] { top: var(--ksd-bar-h) !important; }
+html[data-ksd-compact] [data-testid="navbar-bottom"] { display: none !important; }
+html[data-ksd-compact][data-ksd-hide-chart] [data-ksd-chart-only] { height: 0 !important; min-height: 0 !important; overflow: hidden !important; visibility: hidden !important; }
+/* Narrow layout (240-699 px): Kalshi's market row with its Up/Down price buttons,
+   which open the order sheet, and its "Your position" line and panel, is pinned
+   to the bottom of the window. */
+@media (max-width: 699px) {
+  html[data-ksd-compact] [data-ksd-market-row] {
+    position: fixed !important; left: 0 !important; right: 0 !important; bottom: 0 !important; z-index: 45;
+    width: auto !important; margin: 0 !important; padding: 10px 18px !important; max-height: 55vh; overflow-x: hidden !important; overflow-y: auto !important;
+    content-visibility: visible !important; contain: none !important;
+    background: var(--surface-x10, #000); border-top: 1px solid #5e5e5e; box-sizing: border-box;
+  }
+  /* Kalshi's row item carries negative vertical margins sized for Kalshi's own
+     padding; matched to the 10 px above, the item fits and the row does not scroll. */
+  html[data-ksd-compact] [data-ksd-market-row] > .list-item-hover { margin-top: -10px !important; margin-bottom: -10px !important; }
+  html[data-ksd-compact] body { padding-bottom: var(--ksd-row-h, 0px) !important; }
+}
+@media (max-width: 319px) {
+  #ksd-window-controls .ksd-change { display: none; }
+}
+@media (max-width: 279px) {
+  #ksd-window-controls button, #ksd-window-controls a { min-width: 22px; padding-left: 3px; padding-right: 3px; }
+  #ksd-window-controls .ksd-preset { min-width: 20px; padding: 2px; }
+}
+/* Kalshi's own dark palette (html.dark, chosen by theme.js and --force-dark-mode)
+   with its page surface taken from #0a0c0f to true black and its faintest text
+   tokens raised for contrast on black. Up/Down greens and reds are Kalshi's. */
+html.dark {
+  --surface-x10: #000 !important;
+  --kalshi-palette-surface-x10: rgba(0, 0, 0, 1) !important;
+  --surface-transparent: #0000 !important;
+  --card-surface-from: #000 !important;
+  --text-x30: #ffffff80 !important;
+  --placeholder-text: #ffffff80 !important;
+}

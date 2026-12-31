@@ -1,0 +1,6 @@
+{
+ "source": "okx",
+ "url": "wss://ws.okx.com/ws/v5/public",
+ "captured_recv_ms": 1795048954521,
+ "raw": "{\"arg\":{\"channel\":\"mark-price\",\"instId\":\"BTC-USDT-SWAP\"},\"data\":[{\"instId\":\"BTC-USDT-SWAP\",\"instType\":\"SWAP\",\"markPx\":\"63031.2\",\"ts\":\"1795048954294\"}]}"
+}

@@ -1,0 +1,6 @@
+{
+ "source": "bybit",
+ "url": "wss://stream.bybit.com/v5/public/linear",
+ "note": "P1 probe sample, research/probes/out/bybit_liq180.json",
+ "raw": "{\"topic\":\"allLiquidation.BTCUSDT\",\"type\":\"snapshot\",\"ts\":1795042632757,\"data\":[{\"T\":1795042632670,\"s\":\"BTCUSDT\",\"S\":\"Buy\",\"v\":\"0.599\",\"p\":\"61886.00\"}]}"
+}

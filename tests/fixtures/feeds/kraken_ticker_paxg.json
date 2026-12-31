@@ -1,0 +1,6 @@
+{
+ "source": "kraken_extra",
+ "url": "wss://ws.kraken.com/v2",
+ "captured_recv_ms": 1795048956368,
+ "raw": "{\"channel\":\"ticker\",\"type\":\"update\",\"data\":[{\"symbol\":\"PAXG/USD\",\"bid\":3740.90,\"bid_qty\":0.07966392,\"ask\":3741.30,\"ask_qty\":0.00469872,\"last\":3740.10,\"volume\":498.34401856,\"vwap\":3755.49,\"low\":3712.41,\"high\":3816.57,\"change\":-70.55,\"change_pct\":-1.85,\"trades\":4265,\"timestamp\":\"2026-11-19T00:42:31.777155Z\"}]}"
+}

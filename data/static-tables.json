@@ -1,0 +1,1192 @@
+{
+ "name": "Reference tables for the Bitcoin 15-minute market",
+ "version": 1,
+ "tables": {
+  "btc_typical_move_by_utc_block": {
+   "description": "BTC 15m window move |expiration_value - floor_strike| / floor_strike, by UTC 4-hour block of the window open; all days, weekday (Mon-Fri UTC), weekend (Sat-Sun UTC).",
+   "units": {
+    "median": "bp",
+    "p25": "bp",
+    "p75": "bp",
+    "p90": "bp",
+    "n": "windows"
+   },
+   "period": "windows opening 2026-09-01 23:45 UTC to 2026-11-08 23:45 UTC (6,449 settled KXBTC15M windows)",
+   "block_rule": "UTC hour of open_time // 4; every 15m window lies inside one block",
+   "rows": [
+    {
+     "block": "00-04",
+     "split": "all",
+     "n": 1088,
+     "median": 7.76,
+     "p25": 3.31,
+     "p75": 15.44,
+     "p90": 25.58
+    },
+    {
+     "block": "00-04",
+     "split": "weekday",
+     "n": 768,
+     "median": 10.06,
+     "p25": 4.33,
+     "p75": 18.11,
+     "p90": 28.97
+    },
+    {
+     "block": "00-04",
+     "split": "weekend",
+     "n": 320,
+     "median": 4.02,
+     "p25": 1.86,
+     "p75": 7.82,
+     "p90": 13.74
+    },
+    {
+     "block": "04-08",
+     "split": "all",
+     "n": 1052,
+     "median": 6.56,
+     "p25": 2.93,
+     "p75": 12.87,
+     "p90": 21.4
+    },
+    {
+     "block": "04-08",
+     "split": "weekday",
+     "n": 732,
+     "median": 8.75,
+     "p25": 4.17,
+     "p75": 15.78,
+     "p90": 24.19
+    },
+    {
+     "block": "04-08",
+     "split": "weekend",
+     "n": 320,
+     "median": 3.82,
+     "p25": 1.77,
+     "p75": 6.8,
+     "p90": 11.16
+    },
+    {
+     "block": "08-12",
+     "split": "all",
+     "n": 1044,
+     "median": 6.86,
+     "p25": 2.88,
+     "p75": 12.99,
+     "p90": 21.69
+    },
+    {
+     "block": "08-12",
+     "split": "weekday",
+     "n": 724,
+     "median": 8.69,
+     "p25": 4.01,
+     "p75": 15.49,
+     "p90": 24.32
+    },
+    {
+     "block": "08-12",
+     "split": "weekend",
+     "n": 320,
+     "median": 4.1,
+     "p25": 1.23,
+     "p75": 7.64,
+     "p90": 11.86
+    },
+    {
+     "block": "12-16",
+     "split": "all",
+     "n": 1088,
+     "median": 10.77,
+     "p25": 4.27,
+     "p75": 22.57,
+     "p90": 38.98
+    },
+    {
+     "block": "12-16",
+     "split": "weekday",
+     "n": 768,
+     "median": 14.49,
+     "p25": 7.2,
+     "p75": 27.82,
+     "p90": 43.79
+    },
+    {
+     "block": "12-16",
+     "split": "weekend",
+     "n": 320,
+     "median": 4.64,
+     "p25": 1.94,
+     "p75": 9.16,
+     "p90": 16.49
+    },
+    {
+     "block": "16-20",
+     "split": "all",
+     "n": 1088,
+     "median": 7.69,
+     "p25": 3.4,
+     "p75": 14.92,
+     "p90": 26.77
+    },
+    {
+     "block": "16-20",
+     "split": "weekday",
+     "n": 768,
+     "median": 9.98,
+     "p25": 4.73,
+     "p75": 17.61,
+     "p90": 30.14
+    },
+    {
+     "block": "16-20",
+     "split": "weekend",
+     "n": 320,
+     "median": 4.31,
+     "p25": 2.38,
+     "p75": 8.19,
+     "p90": 13.75
+    },
+    {
+     "block": "20-24",
+     "split": "all",
+     "n": 1089,
+     "median": 6.51,
+     "p25": 2.51,
+     "p75": 13.74,
+     "p90": 22.16
+    },
+    {
+     "block": "20-24",
+     "split": "weekday",
+     "n": 769,
+     "median": 7.06,
+     "p25": 2.73,
+     "p75": 14.63,
+     "p90": 22.45
+    },
+    {
+     "block": "20-24",
+     "split": "weekend",
+     "n": 320,
+     "median": 5.14,
+     "p25": 2.22,
+     "p75": 11.23,
+     "p90": 20.84
+    },
+    {
+     "block": "all",
+     "split": "all",
+     "n": 6449,
+     "median": 7.51,
+     "p25": 3.16,
+     "p75": 15.05,
+     "p90": 25.94
+    },
+    {
+     "block": "all",
+     "split": "weekday",
+     "n": 4529,
+     "median": 9.65,
+     "p25": 4.24,
+     "p75": 17.66,
+     "p90": 29.22
+    },
+    {
+     "block": "all",
+     "split": "weekend",
+     "n": 1920,
+     "median": 4.19,
+     "p25": 1.88,
+     "p75": 8.36,
+     "p90": 14.62
+    }
+   ]
+  },
+  "btc_typical_move_by_utc_hour": {
+   "description": "Same measure by UTC hour of the window open.",
+   "units": {
+    "median": "bp",
+    "p25": "bp",
+    "p75": "bp",
+    "p90": "bp",
+    "n": "windows"
+   },
+   "period": "windows opening 2026-09-01 23:45 UTC to 2026-11-08 23:45 UTC (6,449 settled KXBTC15M windows)",
+   "rows": [
+    {
+     "utc_hour": "00",
+     "split": "all",
+     "n": 272,
+     "median": 7.05,
+     "p25": 2.39,
+     "p75": 13.39,
+     "p90": 24.46
+    },
+    {
+     "utc_hour": "00",
+     "split": "weekday",
+     "n": 192,
+     "median": 8.18,
+     "p25": 3.65,
+     "p75": 16.2,
+     "p90": 26.34
+    },
+    {
+     "utc_hour": "00",
+     "split": "weekend",
+     "n": 80,
+     "median": 3.94,
+     "p25": 1.6,
+     "p75": 7.97,
+     "p90": 14.28
+    },
+    {
+     "utc_hour": "01",
+     "split": "all",
+     "n": 272,
+     "median": 9.09,
+     "p25": 3.03,
+     "p75": 17.0,
+     "p90": 31.7
+    },
+    {
+     "utc_hour": "01",
+     "split": "weekday",
+     "n": 192,
+     "median": 12.08,
+     "p25": 4.2,
+     "p75": 20.14,
+     "p90": 36.2
+    },
+    {
+     "utc_hour": "01",
+     "split": "weekend",
+     "n": 80,
+     "median": 3.74,
+     "p25": 1.84,
+     "p75": 7.84,
+     "p90": 12.92
+    },
+    {
+     "utc_hour": "02",
+     "split": "all",
+     "n": 272,
+     "median": 8.13,
+     "p25": 3.72,
+     "p75": 16.55,
+     "p90": 26.14
+    },
+    {
+     "utc_hour": "02",
+     "split": "weekday",
+     "n": 192,
+     "median": 11.54,
+     "p25": 5.84,
+     "p75": 19.3,
+     "p90": 28.21
+    },
+    {
+     "utc_hour": "02",
+     "split": "weekend",
+     "n": 80,
+     "median": 3.85,
+     "p25": 1.72,
+     "p75": 6.47,
+     "p90": 11.02
+    },
+    {
+     "utc_hour": "03",
+     "split": "all",
+     "n": 272,
+     "median": 7.61,
+     "p25": 3.81,
+     "p75": 14.31,
+     "p90": 22.95
+    },
+    {
+     "utc_hour": "03",
+     "split": "weekday",
+     "n": 192,
+     "median": 9.23,
+     "p25": 4.66,
+     "p75": 16.61,
+     "p90": 24.05
+    },
+    {
+     "utc_hour": "03",
+     "split": "weekend",
+     "n": 80,
+     "median": 4.83,
+     "p25": 2.41,
+     "p75": 8.96,
+     "p90": 15.41
+    },
+    {
+     "utc_hour": "04",
+     "split": "all",
+     "n": 272,
+     "median": 6.38,
+     "p25": 2.67,
+     "p75": 12.27,
+     "p90": 21.15
+    },
+    {
+     "utc_hour": "04",
+     "split": "weekday",
+     "n": 192,
+     "median": 8.29,
+     "p25": 3.77,
+     "p75": 14.53,
+     "p90": 24.67
+    },
+    {
+     "utc_hour": "04",
+     "split": "weekend",
+     "n": 80,
+     "median": 3.83,
+     "p25": 2.13,
+     "p75": 6.46,
+     "p90": 10.06
+    },
+    {
+     "utc_hour": "05",
+     "split": "all",
+     "n": 272,
+     "median": 6.77,
+     "p25": 3.21,
+     "p75": 12.92,
+     "p90": 23.3
+    },
+    {
+     "utc_hour": "05",
+     "split": "weekday",
+     "n": 192,
+     "median": 9.43,
+     "p25": 4.14,
+     "p75": 16.76,
+     "p90": 24.48
+    },
+    {
+     "utc_hour": "05",
+     "split": "weekend",
+     "n": 80,
+     "median": 3.82,
+     "p25": 1.95,
+     "p75": 5.75,
+     "p90": 10.6
+    },
+    {
+     "utc_hour": "06",
+     "split": "all",
+     "n": 272,
+     "median": 6.71,
+     "p25": 2.6,
+     "p75": 13.32,
+     "p90": 21.33
+    },
+    {
+     "utc_hour": "06",
+     "split": "weekday",
+     "n": 192,
+     "median": 8.64,
+     "p25": 4.81,
+     "p75": 15.7,
+     "p90": 23.13
+    },
+    {
+     "utc_hour": "06",
+     "split": "weekend",
+     "n": 80,
+     "median": 3.55,
+     "p25": 1.22,
+     "p75": 6.66,
+     "p90": 11.72
+    },
+    {
+     "utc_hour": "07",
+     "split": "all",
+     "n": 236,
+     "median": 6.46,
+     "p25": 3.16,
+     "p75": 13.14,
+     "p90": 19.29
+    },
+    {
+     "utc_hour": "07",
+     "split": "weekday",
+     "n": 156,
+     "median": 8.81,
+     "p25": 4.66,
+     "p75": 16.16,
+     "p90": 22.19
+    },
+    {
+     "utc_hour": "07",
+     "split": "weekend",
+     "n": 80,
+     "median": 3.9,
+     "p25": 1.58,
+     "p75": 7.56,
+     "p90": 12.71
+    },
+    {
+     "utc_hour": "08",
+     "split": "all",
+     "n": 232,
+     "median": 7.44,
+     "p25": 3.89,
+     "p75": 14.33,
+     "p90": 25.33
+    },
+    {
+     "utc_hour": "08",
+     "split": "weekday",
+     "n": 152,
+     "median": 10.24,
+     "p25": 5.62,
+     "p75": 18.76,
+     "p90": 29.58
+    },
+    {
+     "utc_hour": "08",
+     "split": "weekend",
+     "n": 80,
+     "median": 4.71,
+     "p25": 2.34,
+     "p75": 7.45,
+     "p90": 11.53
+    },
+    {
+     "utc_hour": "09",
+     "split": "all",
+     "n": 268,
+     "median": 8.04,
+     "p25": 2.84,
+     "p75": 15.83,
+     "p90": 23.11
+    },
+    {
+     "utc_hour": "09",
+     "split": "weekday",
+     "n": 188,
+     "median": 9.96,
+     "p25": 4.08,
+     "p75": 17.14,
+     "p90": 24.04
+    },
+    {
+     "utc_hour": "09",
+     "split": "weekend",
+     "n": 80,
+     "median": 5.12,
+     "p25": 1.17,
+     "p75": 8.59,
+     "p90": 17.37
+    },
+    {
+     "utc_hour": "10",
+     "split": "all",
+     "n": 272,
+     "median": 6.34,
+     "p25": 2.87,
+     "p75": 10.85,
+     "p90": 16.16
+    },
+    {
+     "utc_hour": "10",
+     "split": "weekday",
+     "n": 192,
+     "median": 7.88,
+     "p25": 3.61,
+     "p75": 12.87,
+     "p90": 19.84
+    },
+    {
+     "utc_hour": "10",
+     "split": "weekend",
+     "n": 80,
+     "median": 3.78,
+     "p25": 1.18,
+     "p75": 6.48,
+     "p90": 9.63
+    },
+    {
+     "utc_hour": "11",
+     "split": "all",
+     "n": 272,
+     "median": 5.95,
+     "p25": 2.35,
+     "p75": 12.07,
+     "p90": 20.11
+    },
+    {
+     "utc_hour": "11",
+     "split": "weekday",
+     "n": 192,
+     "median": 7.72,
+     "p25": 3.64,
+     "p75": 15.13,
+     "p90": 24.32
+    },
+    {
+     "utc_hour": "11",
+     "split": "weekend",
+     "n": 80,
+     "median": 2.41,
+     "p25": 0.93,
+     "p75": 5.76,
+     "p90": 11.13
+    },
+    {
+     "utc_hour": "12",
+     "split": "all",
+     "n": 272,
+     "median": 8.02,
+     "p25": 3.12,
+     "p75": 17.47,
+     "p90": 27.74
+    },
+    {
+     "utc_hour": "12",
+     "split": "weekday",
+     "n": 192,
+     "median": 10.65,
+     "p25": 4.4,
+     "p75": 20.77,
+     "p90": 37.27
+    },
+    {
+     "utc_hour": "12",
+     "split": "weekend",
+     "n": 80,
+     "median": 4.3,
+     "p25": 1.71,
+     "p75": 7.5,
+     "p90": 13.41
+    },
+    {
+     "utc_hour": "13",
+     "split": "all",
+     "n": 272,
+     "median": 11.45,
+     "p25": 4.63,
+     "p75": 22.92,
+     "p90": 37.1
+    },
+    {
+     "utc_hour": "13",
+     "split": "weekday",
+     "n": 192,
+     "median": 15.24,
+     "p25": 7.72,
+     "p75": 28.52,
+     "p90": 46.71
+    },
+    {
+     "utc_hour": "13",
+     "split": "weekend",
+     "n": 80,
+     "median": 4.51,
+     "p25": 1.97,
+     "p75": 9.09,
+     "p90": 15.83
+    },
+    {
+     "utc_hour": "14",
+     "split": "all",
+     "n": 272,
+     "median": 12.21,
+     "p25": 4.63,
+     "p75": 27.27,
+     "p90": 43.6
+    },
+    {
+     "utc_hour": "14",
+     "split": "weekday",
+     "n": 192,
+     "median": 18.04,
+     "p25": 7.8,
+     "p75": 33.81,
+     "p90": 48.58
+    },
+    {
+     "utc_hour": "14",
+     "split": "weekend",
+     "n": 80,
+     "median": 4.95,
+     "p25": 2.09,
+     "p75": 8.99,
+     "p90": 17.67
+    },
+    {
+     "utc_hour": "15",
+     "split": "all",
+     "n": 272,
+     "median": 12.33,
+     "p25": 5.7,
+     "p75": 25.46,
+     "p90": 39.78
+    },
+    {
+     "utc_hour": "15",
+     "split": "weekday",
+     "n": 192,
+     "median": 15.51,
+     "p25": 8.26,
+     "p75": 30.23,
+     "p90": 42.9
+    },
+    {
+     "utc_hour": "15",
+     "split": "weekend",
+     "n": 80,
+     "median": 5.5,
+     "p25": 2.34,
+     "p75": 12.13,
+     "p90": 17.84
+    },
+    {
+     "utc_hour": "16",
+     "split": "all",
+     "n": 272,
+     "median": 8.92,
+     "p25": 3.64,
+     "p75": 17.07,
+     "p90": 30.65
+    },
+    {
+     "utc_hour": "16",
+     "split": "weekday",
+     "n": 192,
+     "median": 11.4,
+     "p25": 5.12,
+     "p75": 22.65,
+     "p90": 32.93
+    },
+    {
+     "utc_hour": "16",
+     "split": "weekend",
+     "n": 80,
+     "median": 4.05,
+     "p25": 2.59,
+     "p75": 8.59,
+     "p90": 16.88
+    },
+    {
+     "utc_hour": "17",
+     "split": "all",
+     "n": 272,
+     "median": 9.34,
+     "p25": 4.14,
+     "p75": 16.19,
+     "p90": 26.78
+    },
+    {
+     "utc_hour": "17",
+     "split": "weekday",
+     "n": 192,
+     "median": 11.49,
+     "p25": 5.46,
+     "p75": 19.47,
+     "p90": 29.44
+    },
+    {
+     "utc_hour": "17",
+     "split": "weekend",
+     "n": 80,
+     "median": 5.4,
+     "p25": 2.7,
+     "p75": 9.26,
+     "p90": 11.7
+    },
+    {
+     "utc_hour": "18",
+     "split": "all",
+     "n": 272,
+     "median": 7.31,
+     "p25": 3.24,
+     "p75": 14.24,
+     "p90": 25.25
+    },
+    {
+     "utc_hour": "18",
+     "split": "weekday",
+     "n": 192,
+     "median": 9.01,
+     "p25": 5.14,
+     "p75": 16.04,
+     "p90": 29.74
+    },
+    {
+     "utc_hour": "18",
+     "split": "weekend",
+     "n": 80,
+     "median": 3.38,
+     "p25": 1.65,
+     "p75": 6.84,
+     "p90": 12.91
+    },
+    {
+     "utc_hour": "19",
+     "split": "all",
+     "n": 272,
+     "median": 6.43,
+     "p25": 3.31,
+     "p75": 12.39,
+     "p90": 22.89
+    },
+    {
+     "utc_hour": "19",
+     "split": "weekday",
+     "n": 192,
+     "median": 7.69,
+     "p25": 3.53,
+     "p75": 14.47,
+     "p90": 26.6
+    },
+    {
+     "utc_hour": "19",
+     "split": "weekend",
+     "n": 80,
+     "median": 4.47,
+     "p25": 2.81,
+     "p75": 7.25,
+     "p90": 11.98
+    },
+    {
+     "utc_hour": "20",
+     "split": "all",
+     "n": 272,
+     "median": 6.32,
+     "p25": 2.75,
+     "p75": 12.64,
+     "p90": 20.07
+    },
+    {
+     "utc_hour": "20",
+     "split": "weekday",
+     "n": 192,
+     "median": 7.48,
+     "p25": 3.1,
+     "p75": 14.67,
+     "p90": 21.44
+    },
+    {
+     "utc_hour": "20",
+     "split": "weekend",
+     "n": 80,
+     "median": 3.97,
+     "p25": 1.82,
+     "p75": 7.67,
+     "p90": 12.93
+    },
+    {
+     "utc_hour": "21",
+     "split": "all",
+     "n": 272,
+     "median": 7.02,
+     "p25": 2.8,
+     "p75": 14.15,
+     "p90": 20.26
+    },
+    {
+     "utc_hour": "21",
+     "split": "weekday",
+     "n": 192,
+     "median": 6.92,
+     "p25": 2.84,
+     "p75": 14.46,
+     "p90": 20.26
+    },
+    {
+     "utc_hour": "21",
+     "split": "weekend",
+     "n": 80,
+     "median": 7.08,
+     "p25": 2.68,
+     "p75": 12.32,
+     "p90": 19.8
+    },
+    {
+     "utc_hour": "22",
+     "split": "all",
+     "n": 272,
+     "median": 6.72,
+     "p25": 2.39,
+     "p75": 14.13,
+     "p90": 23.78
+    },
+    {
+     "utc_hour": "22",
+     "split": "weekday",
+     "n": 192,
+     "median": 6.41,
+     "p25": 2.55,
+     "p75": 13.89,
+     "p90": 23.1
+    },
+    {
+     "utc_hour": "22",
+     "split": "weekend",
+     "n": 80,
+     "median": 7.28,
+     "p25": 2.11,
+     "p75": 14.38,
+     "p90": 27.53
+    },
+    {
+     "utc_hour": "23",
+     "split": "all",
+     "n": 273,
+     "median": 5.8,
+     "p25": 2.28,
+     "p75": 14.59,
+     "p90": 26.09
+    },
+    {
+     "utc_hour": "23",
+     "split": "weekday",
+     "n": 193,
+     "median": 7.05,
+     "p25": 2.3,
+     "p75": 15.11,
+     "p90": 25.84
+    },
+    {
+     "utc_hour": "23",
+     "split": "weekend",
+     "n": 80,
+     "median": 3.87,
+     "p25": 2.15,
+     "p75": 10.07,
+     "p90": 30.03
+    }
+   ]
+  },
+  "flip_rate_by_prev_move_decile": {
+   "description": "Share of windows whose direction (settle vs strike) differs from the previous window's, by decile of the previous window's |log move|; deciles per coin; pairs with a zero move on either side excluded; non-contiguous pairs (weekly pause) excluded.",
+   "units": {
+    "flip_rate": "fraction of pairs",
+    "n": "window pairs",
+    "edges": "bp, |previous move|"
+   },
+   "period": "2026-09-02 to 2026-11-09 settled lists, 9 coins",
+   "pooled_nine_coins": {
+    "units": {
+     "flip_rate": "fraction",
+     "n": "pairs"
+    },
+    "rows": [
+     {
+      "decile": 1,
+      "n": 5756,
+      "flip_rate": 0.5
+     },
+     {
+      "decile": 2,
+      "n": 5762,
+      "flip_rate": 0.508
+     },
+     {
+      "decile": 3,
+      "n": 5760,
+      "flip_rate": 0.497
+     },
+     {
+      "decile": 4,
+      "n": 5762,
+      "flip_rate": 0.499
+     },
+     {
+      "decile": 5,
+      "n": 5765,
+      "flip_rate": 0.491
+     },
+     {
+      "decile": 6,
+      "n": 5756,
+      "flip_rate": 0.51
+     },
+     {
+      "decile": 7,
+      "n": 5762,
+      "flip_rate": 0.509
+     },
+     {
+      "decile": 8,
+      "n": 5760,
+      "flip_rate": 0.514
+     },
+     {
+      "decile": 9,
+      "n": 5762,
+      "flip_rate": 0.525
+     },
+     {
+      "decile": 10,
+      "n": 5765,
+      "flip_rate": 0.527
+     }
+    ]
+   },
+   "btc": {
+    "units": {
+     "flip_rate": "fraction",
+     "n": "pairs",
+     "prev_abs_move_bp_min": "bp",
+     "prev_abs_move_bp_max": "bp"
+    },
+    "n_pairs": 6438,
+    "overall": 0.507,
+    "rows": [
+     {
+      "decile": 1,
+      "n": 643,
+      "flip_rate": 0.51,
+      "prev_abs_move_bp_min": 0.0,
+      "prev_abs_move_bp_max": 1.15
+     },
+     {
+      "decile": 2,
+      "n": 644,
+      "flip_rate": 0.514,
+      "prev_abs_move_bp_min": 1.15,
+      "prev_abs_move_bp_max": 2.49
+     },
+     {
+      "decile": 3,
+      "n": 644,
+      "flip_rate": 0.474,
+      "prev_abs_move_bp_min": 2.49,
+      "prev_abs_move_bp_max": 3.88
+     },
+     {
+      "decile": 4,
+      "n": 644,
+      "flip_rate": 0.516,
+      "prev_abs_move_bp_min": 3.88,
+      "prev_abs_move_bp_max": 5.54
+     },
+     {
+      "decile": 5,
+      "n": 644,
+      "flip_rate": 0.488,
+      "prev_abs_move_bp_min": 5.55,
+      "prev_abs_move_bp_max": 7.51
+     },
+     {
+      "decile": 6,
+      "n": 643,
+      "flip_rate": 0.518,
+      "prev_abs_move_bp_min": 7.52,
+      "prev_abs_move_bp_max": 10.0
+     },
+     {
+      "decile": 7,
+      "n": 644,
+      "flip_rate": 0.511,
+      "prev_abs_move_bp_min": 10.01,
+      "prev_abs_move_bp_max": 13.05
+     },
+     {
+      "decile": 8,
+      "n": 644,
+      "flip_rate": 0.519,
+      "prev_abs_move_bp_min": 13.05,
+      "prev_abs_move_bp_max": 17.38
+     },
+     {
+      "decile": 9,
+      "n": 644,
+      "flip_rate": 0.528,
+      "prev_abs_move_bp_min": 17.38,
+      "prev_abs_move_bp_max": 25.95
+     },
+     {
+      "decile": 10,
+      "n": 644,
+      "flip_rate": 0.494,
+      "prev_abs_move_bp_min": 25.95,
+      "prev_abs_move_bp_max": 204.7
+     }
+    ]
+   },
+   "btc_decile_upper_edges_bp": {
+    "units": {
+     "edges": "bp"
+    },
+    "values": [
+     1.15,
+     2.49,
+     3.88,
+     5.54,
+     7.51,
+     10.0,
+     13.05,
+     17.38,
+     25.95
+    ]
+   }
+  },
+  "btc_move_stdev_by_utc_block_published": {
+   "description": "Standard deviation of the 15-minute log move by UTC block, as published in settled-stats.txt (local-records section 3.2). Reproduced exactly by settled_base_rates.py when the block is taken from close_time and weekend from the US Eastern date.",
+   "units": {
+    "stdev": "bp"
+   },
+   "values_bp": {
+    "00-04": 16.6,
+    "04-08": 13.7,
+    "08-12": 14.4,
+    "12-16": 26.9,
+    "16-20": 17.6,
+    "20-24": 16.1,
+    "wkday": 20.1,
+    "wkend": 12.2
+   }
+  },
+  "btc_move_stdev_by_utc_block_day_type": {
+   "description": "Standard deviation of the 15-minute log move ln(expiration_value / floor_strike) x 10^4 of KXBTC15M, by UTC 4-hour block of close_time and weekday/weekend by the US Eastern date of close_time: the convention of btc_move_stdev_by_utc_block_published, split by both keys at once. Rows with day_type \"all\" are the published block values; rows with block \"all\" are the published weekday/weekend values.",
+   "units": {
+    "sd_bp": "bp",
+    "n": "windows"
+   },
+   "period": "6,449 settled KXBTC15M windows closing 2026-09-02 00:00 UTC to 2026-11-09 00:00 UTC",
+   "rows": [
+    {
+     "block": "00-04",
+     "day_type": "all",
+     "n": 1089,
+     "sd_bp": 16.6
+    },
+    {
+     "block": "00-04",
+     "day_type": "weekday",
+     "n": 784,
+     "sd_bp": 17.2
+    },
+    {
+     "block": "00-04",
+     "day_type": "weekend",
+     "n": 305,
+     "sd_bp": 15.0
+    },
+    {
+     "block": "04-08",
+     "day_type": "all",
+     "n": 1061,
+     "sd_bp": 13.7
+    },
+    {
+     "block": "04-08",
+     "day_type": "weekday",
+     "n": 741,
+     "sd_bp": 15.8
+    },
+    {
+     "block": "04-08",
+     "day_type": "weekend",
+     "n": 320,
+     "sd_bp": 6.8
+    },
+    {
+     "block": "08-12",
+     "day_type": "all",
+     "n": 1035,
+     "sd_bp": 14.4
+    },
+    {
+     "block": "08-12",
+     "day_type": "weekday",
+     "n": 715,
+     "sd_bp": 16.5
+    },
+    {
+     "block": "08-12",
+     "day_type": "weekend",
+     "n": 320,
+     "sd_bp": 7.9
+    },
+    {
+     "block": "12-16",
+     "day_type": "all",
+     "n": 1088,
+     "sd_bp": 26.9
+    },
+    {
+     "block": "12-16",
+     "day_type": "weekday",
+     "n": 768,
+     "sd_bp": 31.3
+    },
+    {
+     "block": "12-16",
+     "day_type": "weekend",
+     "n": 320,
+     "sd_bp": 10.6
+    },
+    {
+     "block": "16-20",
+     "day_type": "all",
+     "n": 1088,
+     "sd_bp": 17.6
+    },
+    {
+     "block": "16-20",
+     "day_type": "weekday",
+     "n": 768,
+     "sd_bp": 19.9
+    },
+    {
+     "block": "16-20",
+     "day_type": "weekend",
+     "n": 320,
+     "sd_bp": 10.1
+    },
+    {
+     "block": "20-24",
+     "day_type": "all",
+     "n": 1088,
+     "sd_bp": 16.1
+    },
+    {
+     "block": "20-24",
+     "day_type": "weekday",
+     "n": 768,
+     "sd_bp": 15.0
+    },
+    {
+     "block": "20-24",
+     "day_type": "weekend",
+     "n": 320,
+     "sd_bp": 18.5
+    },
+    {
+     "block": "all",
+     "day_type": "all",
+     "n": 6449,
+     "sd_bp": 18.1
+    },
+    {
+     "block": "all",
+     "day_type": "weekday",
+     "n": 4544,
+     "sd_bp": 20.1
+    },
+    {
+     "block": "all",
+     "day_type": "weekend",
+     "n": 1905,
+     "sd_bp": 12.2
+    }
+   ]
+  },
+  "weekly_pause": {
+   "schedule": {
+    "hours": "\"thursday\":[{\"close_time\":\"03:00\",\"open_time\":\"00:00\"},{\"close_time\":\"00:00\",\"open_time\":\"05:00\"}]"
+   }
+  }
+ }
+}

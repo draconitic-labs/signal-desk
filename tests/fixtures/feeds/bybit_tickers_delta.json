@@ -1,0 +1,6 @@
+{
+ "source": "bybit",
+ "url": "wss://stream.bybit.com/v5/public/linear",
+ "captured_recv_ms": 1795048954489,
+ "raw": "{\"topic\":\"tickers.BTCUSDT\",\"type\":\"delta\",\"data\":{\"symbol\":\"BTCUSDT\",\"tickDirection\":\"MinusTick\",\"price24hPcnt\":\"-0.026637\",\"lastPrice\":\"63033.30\",\"turnover24h\":\"5424725871.8752\",\"volume24h\":\"85504.0410\",\"bid1Price\":\"63033.20\",\"bid1Size\":\"0.292\",\"ask1Price\":\"63033.30\",\"ask1Size\":\"0.854\"},\"cs\":849564639131,\"ts\":1795048953559}"
+}

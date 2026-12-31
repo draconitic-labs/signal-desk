@@ -1,0 +1,6 @@
+{
+ "source": "binance_spot",
+ "url": "wss://data-stream.binance.vision/stream?streams=btcusdt@bookTicker/btcusdt@aggTrade",
+ "captured_recv_ms": 1795048954670,
+ "raw": "{\"stream\":\"btcusdt@bookTicker\",\"data\":{\"u\":103160593342,\"s\":\"BTCUSDT\",\"b\":\"63066.00000000\",\"B\":\"0.28908000\",\"a\":\"63066.01000000\",\"A\":\"1.55583000\"}}"
+}

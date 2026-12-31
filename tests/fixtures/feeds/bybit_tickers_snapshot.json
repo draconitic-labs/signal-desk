@@ -1,0 +1,6 @@
+{
+ "source": "bybit",
+ "url": "wss://stream.bybit.com/v5/public/linear",
+ "captured_recv_ms": 1795048954489,
+ "raw": "{\"topic\":\"tickers.BTCUSDT\",\"type\":\"snapshot\",\"data\":{\"symbol\":\"BTCUSDT\",\"tickDirection\":\"ZeroMinusTick\",\"price24hPcnt\":\"-0.026564\",\"lastPrice\":\"63038.00\",\"prevPrice24h\":\"64758.30\",\"highPrice24h\":\"64937.10\",\"lowPrice24h\":\"62018.20\",\"prevPrice1h\":\"62967.20\",\"markPrice\":\"63038.10\",\"indexPrice\":\"63067.35\",\"openInterest\":\"70894.026\",\"openInterestValue\":\"4469024700.39\",\"turnover24h\":\"5424725241.5178\",\"volume24h\":\"85504.0310\",\"fundingIntervalHour\":\"8\",\"fundingCap\":\"0.00333\",\"singleOpenInterest\":\"35447.013\",\"singleOpenInterestValue\":\"2234512350.20\",\"nextFundingTime\":\"1795075200000\",\"fundingRate\":\"0.00006883\",\"bid1Price\":\"63037.90\",\"bid1Size\":\"0.002\",\"ask1Price\":\"63038.00\",\"ask1Size\":\"2.981\",\"preOpenPrice\":\"\",\"preQty\":\"\",\"curPreListingPhase\":\"\"},\"cs\":849564636303,\"ts\":1795048953459}"
+}

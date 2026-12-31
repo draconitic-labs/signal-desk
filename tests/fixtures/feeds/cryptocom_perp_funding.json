@@ -1,0 +1,6 @@
+{
+ "source": "cryptocom_perp",
+ "url": "wss://stream.crypto.com/exchange/v1/market",
+ "captured_recv_ms": 1795048955604,
+ "raw": "{\"id\":1,\"method\":\"subscribe\",\"code\":0,\"result\":{\"instrument_name\":\"BTCUSD-PERP\",\"subscription\":\"funding.BTCUSD-PERP\",\"channel\":\"funding\",\"data\":[{\"v\":\"0.000008869\",\"t\":1795048925000}]}}"
+}

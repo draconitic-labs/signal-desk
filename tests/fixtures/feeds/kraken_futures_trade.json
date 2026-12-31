@@ -1,0 +1,6 @@
+{
+ "source": "kraken_futures",
+ "url": "wss://futures.kraken.com/ws/v1",
+ "captured_recv_ms": 1795048957367,
+ "raw": "{\"product_id\":\"PF_XBTUSD\",\"feed\":\"trade\",\"uid\":\"74feffec-04f2-4404-a298-d0289eac2454\",\"side\":\"buy\",\"type\":\"fill\",\"time\":1795048957316,\"qty\":0.0004,\"price\":62998.0,\"seq\":327897}"
+}

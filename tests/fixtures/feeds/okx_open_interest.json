@@ -1,0 +1,6 @@
+{
+ "source": "okx",
+ "url": "wss://ws.okx.com/ws/v5/public",
+ "captured_recv_ms": 1795048954521,
+ "raw": "{\"arg\":{\"channel\":\"open-interest\",\"instId\":\"BTC-USDT-SWAP\"},\"data\":[{\"instId\":\"BTC-USDT-SWAP\",\"instType\":\"SWAP\",\"oi\":\"3311409.61000001374\",\"oiCcy\":\"33114.0961000001374\",\"oiUsd\":\"2087178165.77339866030826\",\"ts\":\"1795048946444\"}]}"
+}

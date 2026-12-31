@@ -1,0 +1,6 @@
+{
+ "source": "cryptocom_perp",
+ "url": "wss://stream.crypto.com/exchange/v1/market",
+ "captured_recv_ms": 1795048955604,
+ "raw": "{\"id\":1,\"method\":\"subscribe\",\"code\":0,\"result\":{\"instrument_name\":\"BTCUSD-PERP\",\"subscription\":\"ticker.BTCUSD-PERP\",\"channel\":\"ticker\",\"data\":[{\"h\":\"64889.8\",\"l\":\"61983.7\",\"a\":\"63001.8\",\"c\":\"-0.0263\",\"b\":\"63000.3\",\"bs\":\"0.0500\",\"k\":\"63000.4\",\"ks\":\"0.0300\",\"i\":\"BTCUSD-PERP\",\"v\":\"7609.2789\",\"vv\":\"482691991.49\",\"oi\":\"6108.0504\",\"t\":1795048955526}]}}"
+}

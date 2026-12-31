@@ -1,0 +1,6 @@
+{
+ "source": "okx",
+ "url": "wss://ws.okx.com/ws/v5/public",
+ "captured_recv_ms": 1795048965380,
+ "raw": "{\"arg\":{\"channel\":\"liquidation-orders\",\"instType\":\"SWAP\"},\"data\":[{\"details\":[{\"bkLoss\":\"0\",\"bkPx\":\"51.99\",\"ccy\":\"\",\"posSide\":\"short\",\"side\":\"buy\",\"sz\":\"3.39\",\"ts\":\"1795048963939\"}],\"instFamily\":\"SOXL-USDT\",\"instId\":\"SOXL-USDT-SWAP\",\"instType\":\"SWAP\",\"uly\":\"SOXL-USDT\"}]}"
+}

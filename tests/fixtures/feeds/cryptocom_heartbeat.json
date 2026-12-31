@@ -1,0 +1,6 @@
+{
+ "source": "cryptocom_perp",
+ "url": "wss://stream.crypto.com/exchange/v1/market",
+ "captured_recv_ms": 1795048971525,
+ "raw": "{\"id\":1795048971447,\"method\":\"public/heartbeat\",\"code\":0}"
+}

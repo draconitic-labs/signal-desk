@@ -1,0 +1,23 @@
+[package]
+name = "signal-desk"
+version = "0.1.0"
+license = "MIT"
+edition = "2021"
+publish = false
+
+[build-dependencies]
+wisp-webview = { git = "https://github.com/draconitic-labs/wisp-webview" }
+
+[dependencies]
+signal-desk-core = { path = ".." }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tokio = { version = "1", features = ["rt-multi-thread", "time", "signal"] }
+chrono = { version = "0.4", default-features = false, features = ["std"] }
+# The window: wisp, with wisp-webview showing ui/ in the system's WebKitGTK.
+# Screenshots at each close (src/screenshots.rs) are wisp-webview's snapshots.
+wisp = { git = "https://github.com/draconitic-labs/wisp" }
+wisp-webview = { git = "https://github.com/draconitic-labs/wisp-webview" }
+
+[profile.release]
+strip = true

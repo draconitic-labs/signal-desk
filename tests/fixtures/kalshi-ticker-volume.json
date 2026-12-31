@@ -1,0 +1,849 @@
+{
+ "note": "Two ticker frames and the trade frames between them, in the shape of Kalshi's WebSocket messages, with made-up sizes. The ticker counts every contract twice.",
+ "ticker": [
+  {
+   "msg": {
+    "dollar_open_interest": 250000,
+    "dollar_volume": 500000,
+    "last_trade_size_fp": "1.00",
+    "market_id": "market-1",
+    "market_ticker": "KXBTC15M-26NOV182130-30",
+    "open_interest_fp": "500000.38",
+    "price_dollars": "0.2600",
+    "time": "2026-11-19T02:18:00.766Z",
+    "ts": 1795054680,
+    "ts_ms": 1795054680766,
+    "volume_fp": "1000000.28",
+    "yes_ask_dollars": "0.2600",
+    "yes_ask_size_fp": "1000.00",
+    "yes_bid_dollars": "0.2500",
+    "yes_bid_size_fp": "1000.00"
+   },
+   "sending_ts_ms": 1795054680796,
+   "sid": 5,
+   "type": "ticker"
+  },
+  {
+   "msg": {
+    "dollar_open_interest": 250050,
+    "dollar_volume": 502483,
+    "last_trade_size_fp": "1.00",
+    "market_id": "market-1",
+    "market_ticker": "KXBTC15M-26NOV182130-30",
+    "open_interest_fp": "500100.38",
+    "price_dollars": "0.2600",
+    "time": "2026-11-19T02:18:01.77Z",
+    "ts": 1795054681,
+    "ts_ms": 1795054681770,
+    "volume_fp": "1004967.24",
+    "yes_ask_dollars": "0.2600",
+    "yes_ask_size_fp": "1000.00",
+    "yes_bid_dollars": "0.2500",
+    "yes_bid_size_fp": "1000.00"
+   },
+   "sending_ts_ms": 1795054681795,
+   "sid": 5,
+   "type": "ticker"
+  }
+ ],
+ "trades": [
+  {
+   "msg": {
+    "count_fp": "24.34",
+    "is_block_trade": false,
+    "market_ticker": "KXBTC15M-26NOV182130-30",
+    "no_price_dollars": "0.7400",
+    "taker_book_side": "bid",
+    "taker_outcome_side": "yes",
+    "taker_side": "yes",
+    "trade_id": "trade-1",
+    "ts": 1795054680,
+    "ts_ms": 1795054680811,
+    "yes_price_dollars": "0.2600"
+   },
+   "sending_ts_ms": 1795054680820,
+   "seq": 68,
+   "sid": 6,
+   "type": "trade"
+  },
+  {
+   "msg": {
+    "count_fp": "15.02",
+    "is_block_trade": false,
+    "market_ticker": "KXBTC15M-26NOV182130-30",
+    "no_price_dollars": "0.7500",
+    "taker_book_side": "ask",
+    "taker_outcome_side": "no",
+    "taker_side": "no",
+    "trade_id": "trade-2",
+    "ts": 1795054680,
+    "ts_ms": 1795054680817,
+    "yes_price_dollars": "0.2500"
+   },
+   "sending_ts_ms": 1795054680826,
+   "seq": 69,
+   "sid": 6,
+   "type": "trade"
+  },
+  {
+   "msg": {
+    "count_fp": "16.39",
+    "is_block_trade": false,
+    "market_ticker": "KXBTC15M-26NOV182130-30",
+    "no_price_dollars": "0.7500",
+    "taker_book_side": "ask",
+    "taker_outcome_side": "no",
+    "taker_side": "no",
+    "trade_id": "trade-3",
+    "ts": 1795054680,
+    "ts_ms": 1795054680854,
+    "yes_price_dollars": "0.2500"
+   },
+   "sending_ts_ms": 1795054680861,
+   "seq": 70,
+   "sid": 6,
+   "type": "trade"
+  },
+  {
+   "msg": {
+    "count_fp": "79.63",
+    "is_block_trade": false,
+    "market_ticker": "KXBTC15M-26NOV182130-30",
+    "no_price_dollars": "0.7400",
+    "taker_book_side": "bid",
+    "taker_outcome_side": "yes",
+    "taker_side": "yes",
+    "trade_id": "trade-4",
+    "ts": 1795054680,
+    "ts_ms": 1795054680867,
+    "yes_price_dollars": "0.2600"
+   },
+   "sending_ts_ms": 1795054680874,
+   "seq": 71,
+   "sid": 6,
+   "type": "trade"
+  },
+  {
+   "msg": {
+    "count_fp": "53.39",
+    "is_block_trade": false,
+    "market_ticker": "KXBTC15M-26NOV182130-30",
+    "no_price_dollars": "0.7400",
+    "taker_book_side": "bid",
+    "taker_outcome_side": "yes",
+    "taker_side": "yes",
+    "trade_id": "trade-5",
+    "ts": 1795054680,
+    "ts_ms": 1795054680874,
+    "yes_price_dollars": "0.2600"
+   },
+   "sending_ts_ms": 1795054680883,
+   "seq": 72,
+   "sid": 6,
+   "type": "trade"
+  },
+  {
+   "msg": {
+    "count_fp": "30.74",
+    "is_block_trade": false,
+    "market_ticker": "KXBTC15M-26NOV182130-30",
+    "no_price_dollars": "0.7400",
+    "taker_book_side": "bid",
+    "taker_outcome_side": "yes",
+    "taker_side": "yes",
+    "trade_id": "trade-6",
+    "ts": 1795054680,
+    "ts_ms": 1795054680893,
+    "yes_price_dollars": "0.2600"
+   },
+   "sending_ts_ms": 1795054680897,
+   "seq": 73,
+   "sid": 6,
+   "type": "trade"
+  },
+  {
+   "msg": {
+    "count_fp": "85.67",
+    "is_block_trade": false,
+    "market_ticker": "KXBTC15M-26NOV182130-30",
+    "no_price_dollars": "0.7400",
+    "taker_book_side": "bid",
+    "taker_outcome_side": "yes",
+    "taker_side": "yes",
+    "trade_id": "trade-7",
+    "ts": 1795054680,
+    "ts_ms": 1795054680901,
+    "yes_price_dollars": "0.2600"
+   },
+   "sending_ts_ms": 1795054680907,
+   "seq": 74,
+   "sid": 6,
+   "type": "trade"
+  },
+  {
+   "msg": {
+    "count_fp": "68.5",
+    "is_block_trade": false,
+    "market_ticker": "KXBTC15M-26NOV182130-30",
+    "no_price_dollars": "0.7400",
+    "taker_book_side": "bid",
+    "taker_outcome_side": "yes",
+    "taker_side": "yes",
+    "trade_id": "trade-8",
+    "ts": 1795054680,
+    "ts_ms": 1795054680920,
+    "yes_price_dollars": "0.2600"
+   },
+   "sending_ts_ms": 1795054680926,
+   "seq": 75,
+   "sid": 6,
+   "type": "trade"
+  },
+  {
+   "msg": {
+    "count_fp": "117.1",
+    "is_block_trade": false,
+    "market_ticker": "KXBTC15M-26NOV182130-30",
+    "no_price_dollars": "0.7400",
+    "taker_book_side": "bid",
+    "taker_outcome_side": "yes",
+    "taker_side": "yes",
+    "trade_id": "trade-9",
+    "ts": 1795054681,
+    "ts_ms": 1795054681038,
+    "yes_price_dollars": "0.2600"
+   },
+   "sending_ts_ms": 1795054681043,
+   "seq": 76,
+   "sid": 6,
+   "type": "trade"
+  },
+  {
+   "msg": {
+    "count_fp": "76.61",
+    "is_block_trade": false,
+    "market_ticker": "KXBTC15M-26NOV182130-30",
+    "no_price_dollars": "0.7400",
+    "taker_book_side": "bid",
+    "taker_outcome_side": "yes",
+    "taker_side": "yes",
+    "trade_id": "trade-10",
+    "ts": 1795054681,
+    "ts_ms": 1795054681093,
+    "yes_price_dollars": "0.2600"
+   },
+   "sending_ts_ms": 1795054681102,
+   "seq": 77,
+   "sid": 6,
+   "type": "trade"
+  },
+  {
+   "msg": {
+    "count_fp": "117.53",
+    "is_block_trade": false,
+    "market_ticker": "KXBTC15M-26NOV182130-30",
+    "no_price_dollars": "0.7500",
+    "taker_book_side": "ask",
+    "taker_outcome_side": "no",
+    "taker_side": "no",
+    "trade_id": "trade-11",
+    "ts": 1795054681,
+    "ts_ms": 1795054681123,
+    "yes_price_dollars": "0.2500"
+   },
+   "sending_ts_ms": 1795054681131,
+   "seq": 78,
+   "sid": 6,
+   "type": "trade"
+  },
+  {
+   "msg": {
+    "count_fp": "90.06",
+    "is_block_trade": false,
+    "market_ticker": "KXBTC15M-26NOV182130-30",
+    "no_price_dollars": "0.7500",
+    "taker_book_side": "ask",
+    "taker_outcome_side": "no",
+    "taker_side": "no",
+    "trade_id": "trade-12",
+    "ts": 1795054681,
+    "ts_ms": 1795054681129,
+    "yes_price_dollars": "0.2500"
+   },
+   "sending_ts_ms": 1795054681135,
+   "seq": 79,
+   "sid": 6,
+   "type": "trade"
+  },
+  {
+   "msg": {
+    "count_fp": "8.52",
+    "is_block_trade": false,
+    "market_ticker": "KXBTC15M-26NOV182130-30",
+    "no_price_dollars": "0.7400",
+    "taker_book_side": "bid",
+    "taker_outcome_side": "yes",
+    "taker_side": "yes",
+    "trade_id": "trade-13",
+    "ts": 1795054681,
+    "ts_ms": 1795054681137,
+    "yes_price_dollars": "0.2600"
+   },
+   "sending_ts_ms": 1795054681146,
+   "seq": 80,
+   "sid": 6,
+   "type": "trade"
+  },
+  {
+   "msg": {
+    "count_fp": "20.11",
+    "is_block_trade": false,
+    "market_ticker": "KXBTC15M-26NOV182130-30",
+    "no_price_dollars": "0.7400",
+    "taker_book_side": "bid",
+    "taker_outcome_side": "yes",
+    "taker_side": "yes",
+    "trade_id": "trade-14",
+    "ts": 1795054681,
+    "ts_ms": 1795054681158,
+    "yes_price_dollars": "0.2600"
+   },
+   "sending_ts_ms": 1795054681166,
+   "seq": 81,
+   "sid": 6,
+   "type": "trade"
+  },
+  {
+   "msg": {
+    "count_fp": "117.1",
+    "is_block_trade": false,
+    "market_ticker": "KXBTC15M-26NOV182130-30",
+    "no_price_dollars": "0.7400",
+    "taker_book_side": "bid",
+    "taker_outcome_side": "yes",
+    "taker_side": "yes",
+    "trade_id": "trade-15",
+    "ts": 1795054681,
+    "ts_ms": 1795054681217,
+    "yes_price_dollars": "0.2600"
+   },
+   "sending_ts_ms": 1795054681223,
+   "seq": 82,
+   "sid": 6,
+   "type": "trade"
+  },
+  {
+   "msg": {
+    "count_fp": "17.45",
+    "is_block_trade": false,
+    "market_ticker": "KXBTC15M-26NOV182130-30",
+    "no_price_dollars": "0.7500",
+    "taker_book_side": "ask",
+    "taker_outcome_side": "no",
+    "taker_side": "no",
+    "trade_id": "trade-16",
+    "ts": 1795054681,
+    "ts_ms": 1795054681259,
+    "yes_price_dollars": "0.2500"
+   },
+   "sending_ts_ms": 1795054681266,
+   "seq": 83,
+   "sid": 6,
+   "type": "trade"
+  },
+  {
+   "msg": {
+    "count_fp": "64.52",
+    "is_block_trade": false,
+    "market_ticker": "KXBTC15M-26NOV182130-30",
+    "no_price_dollars": "0.7500",
+    "taker_book_side": "ask",
+    "taker_outcome_side": "no",
+    "taker_side": "no",
+    "trade_id": "trade-17",
+    "ts": 1795054681,
+    "ts_ms": 1795054681296,
+    "yes_price_dollars": "0.2500"
+   },
+   "sending_ts_ms": 1795054681304,
+   "seq": 84,
+   "sid": 6,
+   "type": "trade"
+  },
+  {
+   "msg": {
+    "count_fp": "26.06",
+    "is_block_trade": false,
+    "market_ticker": "KXBTC15M-26NOV182130-30",
+    "no_price_dollars": "0.7500",
+    "taker_book_side": "ask",
+    "taker_outcome_side": "no",
+    "taker_side": "no",
+    "trade_id": "trade-18",
+    "ts": 1795054681,
+    "ts_ms": 1795054681318,
+    "yes_price_dollars": "0.2500"
+   },
+   "sending_ts_ms": 1795054681324,
+   "seq": 85,
+   "sid": 6,
+   "type": "trade"
+  },
+  {
+   "msg": {
+    "count_fp": "4.44",
+    "is_block_trade": false,
+    "market_ticker": "KXBTC15M-26NOV182130-30",
+    "no_price_dollars": "0.7400",
+    "taker_book_side": "bid",
+    "taker_outcome_side": "yes",
+    "taker_side": "yes",
+    "trade_id": "trade-19",
+    "ts": 1795054681,
+    "ts_ms": 1795054681331,
+    "yes_price_dollars": "0.2600"
+   },
+   "sending_ts_ms": 1795054681341,
+   "seq": 86,
+   "sid": 6,
+   "type": "trade"
+  },
+  {
+   "msg": {
+    "count_fp": "21.98",
+    "is_block_trade": false,
+    "market_ticker": "KXBTC15M-26NOV182130-30",
+    "no_price_dollars": "0.7400",
+    "taker_book_side": "bid",
+    "taker_outcome_side": "yes",
+    "taker_side": "yes",
+    "trade_id": "trade-20",
+    "ts": 1795054681,
+    "ts_ms": 1795054681334,
+    "yes_price_dollars": "0.2600"
+   },
+   "sending_ts_ms": 1795054681341,
+   "seq": 87,
+   "sid": 6,
+   "type": "trade"
+  },
+  {
+   "msg": {
+    "count_fp": "81.83",
+    "is_block_trade": false,
+    "market_ticker": "KXBTC15M-26NOV182130-30",
+    "no_price_dollars": "0.7400",
+    "taker_book_side": "bid",
+    "taker_outcome_side": "yes",
+    "taker_side": "yes",
+    "trade_id": "trade-21",
+    "ts": 1795054681,
+    "ts_ms": 1795054681334,
+    "yes_price_dollars": "0.2600"
+   },
+   "sending_ts_ms": 1795054681341,
+   "seq": 88,
+   "sid": 6,
+   "type": "trade"
+  },
+  {
+   "msg": {
+    "count_fp": "47.57",
+    "is_block_trade": false,
+    "market_ticker": "KXBTC15M-26NOV182130-30",
+    "no_price_dollars": "0.7400",
+    "taker_book_side": "bid",
+    "taker_outcome_side": "yes",
+    "taker_side": "yes",
+    "trade_id": "trade-22",
+    "ts": 1795054681,
+    "ts_ms": 1795054681383,
+    "yes_price_dollars": "0.2600"
+   },
+   "sending_ts_ms": 1795054681393,
+   "seq": 89,
+   "sid": 6,
+   "type": "trade"
+  },
+  {
+   "msg": {
+    "count_fp": "50.37",
+    "is_block_trade": false,
+    "market_ticker": "KXBTC15M-26NOV182130-30",
+    "no_price_dollars": "0.7400",
+    "taker_book_side": "bid",
+    "taker_outcome_side": "yes",
+    "taker_side": "yes",
+    "trade_id": "trade-23",
+    "ts": 1795054681,
+    "ts_ms": 1795054681384,
+    "yes_price_dollars": "0.2600"
+   },
+   "sending_ts_ms": 1795054681393,
+   "seq": 90,
+   "sid": 6,
+   "type": "trade"
+  },
+  {
+   "msg": {
+    "count_fp": "91.64",
+    "is_block_trade": false,
+    "market_ticker": "KXBTC15M-26NOV182130-30",
+    "no_price_dollars": "0.7500",
+    "taker_book_side": "ask",
+    "taker_outcome_side": "no",
+    "taker_side": "no",
+    "trade_id": "trade-24",
+    "ts": 1795054681,
+    "ts_ms": 1795054681397,
+    "yes_price_dollars": "0.2500"
+   },
+   "sending_ts_ms": 1795054681402,
+   "seq": 91,
+   "sid": 6,
+   "type": "trade"
+  },
+  {
+   "msg": {
+    "count_fp": "50.98",
+    "is_block_trade": false,
+    "market_ticker": "KXBTC15M-26NOV182130-30",
+    "no_price_dollars": "0.7400",
+    "taker_book_side": "bid",
+    "taker_outcome_side": "yes",
+    "taker_side": "yes",
+    "trade_id": "trade-25",
+    "ts": 1795054681,
+    "ts_ms": 1795054681408,
+    "yes_price_dollars": "0.2600"
+   },
+   "sending_ts_ms": 1795054681417,
+   "seq": 92,
+   "sid": 6,
+   "type": "trade"
+  },
+  {
+   "msg": {
+    "count_fp": "53.51",
+    "is_block_trade": false,
+    "market_ticker": "KXBTC15M-26NOV182130-30",
+    "no_price_dollars": "0.7400",
+    "taker_book_side": "bid",
+    "taker_outcome_side": "yes",
+    "taker_side": "yes",
+    "trade_id": "trade-26",
+    "ts": 1795054681,
+    "ts_ms": 1795054681422,
+    "yes_price_dollars": "0.2600"
+   },
+   "sending_ts_ms": 1795054681429,
+   "seq": 93,
+   "sid": 6,
+   "type": "trade"
+  },
+  {
+   "msg": {
+    "count_fp": "61.59",
+    "is_block_trade": false,
+    "market_ticker": "KXBTC15M-26NOV182130-30",
+    "no_price_dollars": "0.7400",
+    "taker_book_side": "bid",
+    "taker_outcome_side": "yes",
+    "taker_side": "yes",
+    "trade_id": "trade-27",
+    "ts": 1795054681,
+    "ts_ms": 1795054681422,
+    "yes_price_dollars": "0.2600"
+   },
+   "sending_ts_ms": 1795054681429,
+   "seq": 94,
+   "sid": 6,
+   "type": "trade"
+  },
+  {
+   "msg": {
+    "count_fp": "75.96",
+    "is_block_trade": false,
+    "market_ticker": "KXBTC15M-26NOV182130-30",
+    "no_price_dollars": "0.7400",
+    "taker_book_side": "bid",
+    "taker_outcome_side": "yes",
+    "taker_side": "yes",
+    "trade_id": "trade-28",
+    "ts": 1795054681,
+    "ts_ms": 1795054681469,
+    "yes_price_dollars": "0.2600"
+   },
+   "sending_ts_ms": 1795054681474,
+   "seq": 95,
+   "sid": 6,
+   "type": "trade"
+  },
+  {
+   "msg": {
+    "count_fp": "100.97",
+    "is_block_trade": false,
+    "market_ticker": "KXBTC15M-26NOV182130-30",
+    "no_price_dollars": "0.7400",
+    "taker_book_side": "bid",
+    "taker_outcome_side": "yes",
+    "taker_side": "yes",
+    "trade_id": "trade-29",
+    "ts": 1795054681,
+    "ts_ms": 1795054681479,
+    "yes_price_dollars": "0.2600"
+   },
+   "sending_ts_ms": 1795054681487,
+   "seq": 96,
+   "sid": 6,
+   "type": "trade"
+  },
+  {
+   "msg": {
+    "count_fp": "83.99",
+    "is_block_trade": false,
+    "market_ticker": "KXBTC15M-26NOV182130-30",
+    "no_price_dollars": "0.7400",
+    "taker_book_side": "bid",
+    "taker_outcome_side": "yes",
+    "taker_side": "yes",
+    "trade_id": "trade-30",
+    "ts": 1795054681,
+    "ts_ms": 1795054681538,
+    "yes_price_dollars": "0.2600"
+   },
+   "sending_ts_ms": 1795054681545,
+   "seq": 97,
+   "sid": 6,
+   "type": "trade"
+  },
+  {
+   "msg": {
+    "count_fp": "41.32",
+    "is_block_trade": false,
+    "market_ticker": "KXBTC15M-26NOV182130-30",
+    "no_price_dollars": "0.7400",
+    "taker_book_side": "bid",
+    "taker_outcome_side": "yes",
+    "taker_side": "yes",
+    "trade_id": "trade-31",
+    "ts": 1795054681,
+    "ts_ms": 1795054681539,
+    "yes_price_dollars": "0.2600"
+   },
+   "sending_ts_ms": 1795054681549,
+   "seq": 98,
+   "sid": 6,
+   "type": "trade"
+  },
+  {
+   "msg": {
+    "count_fp": "12.01",
+    "is_block_trade": false,
+    "market_ticker": "KXBTC15M-26NOV182130-30",
+    "no_price_dollars": "0.7400",
+    "taker_book_side": "bid",
+    "taker_outcome_side": "yes",
+    "taker_side": "yes",
+    "trade_id": "trade-32",
+    "ts": 1795054681,
+    "ts_ms": 1795054681539,
+    "yes_price_dollars": "0.2600"
+   },
+   "sending_ts_ms": 1795054681549,
+   "seq": 99,
+   "sid": 6,
+   "type": "trade"
+  },
+  {
+   "msg": {
+    "count_fp": "25.59",
+    "is_block_trade": false,
+    "market_ticker": "KXBTC15M-26NOV182130-30",
+    "no_price_dollars": "0.7400",
+    "taker_book_side": "bid",
+    "taker_outcome_side": "yes",
+    "taker_side": "yes",
+    "trade_id": "trade-33",
+    "ts": 1795054681,
+    "ts_ms": 1795054681548,
+    "yes_price_dollars": "0.2600"
+   },
+   "sending_ts_ms": 1795054681553,
+   "seq": 100,
+   "sid": 6,
+   "type": "trade"
+  },
+  {
+   "msg": {
+    "count_fp": "51.87",
+    "is_block_trade": false,
+    "market_ticker": "KXBTC15M-26NOV182130-30",
+    "no_price_dollars": "0.7400",
+    "taker_book_side": "bid",
+    "taker_outcome_side": "yes",
+    "taker_side": "yes",
+    "trade_id": "trade-34",
+    "ts": 1795054681,
+    "ts_ms": 1795054681568,
+    "yes_price_dollars": "0.2600"
+   },
+   "sending_ts_ms": 1795054681574,
+   "seq": 101,
+   "sid": 6,
+   "type": "trade"
+  },
+  {
+   "msg": {
+    "count_fp": "62.46",
+    "is_block_trade": false,
+    "market_ticker": "KXBTC15M-26NOV182130-30",
+    "no_price_dollars": "0.7400",
+    "taker_book_side": "bid",
+    "taker_outcome_side": "yes",
+    "taker_side": "yes",
+    "trade_id": "trade-35",
+    "ts": 1795054681,
+    "ts_ms": 1795054681579,
+    "yes_price_dollars": "0.2600"
+   },
+   "sending_ts_ms": 1795054681586,
+   "seq": 102,
+   "sid": 6,
+   "type": "trade"
+  },
+  {
+   "msg": {
+    "count_fp": "55.5",
+    "is_block_trade": false,
+    "market_ticker": "KXBTC15M-26NOV182130-30",
+    "no_price_dollars": "0.7400",
+    "taker_book_side": "bid",
+    "taker_outcome_side": "yes",
+    "taker_side": "yes",
+    "trade_id": "trade-36",
+    "ts": 1795054681,
+    "ts_ms": 1795054681579,
+    "yes_price_dollars": "0.2600"
+   },
+   "sending_ts_ms": 1795054681586,
+   "seq": 103,
+   "sid": 6,
+   "type": "trade"
+  },
+  {
+   "msg": {
+    "count_fp": "89.76",
+    "is_block_trade": false,
+    "market_ticker": "KXBTC15M-26NOV182130-30",
+    "no_price_dollars": "0.7400",
+    "taker_book_side": "bid",
+    "taker_outcome_side": "yes",
+    "taker_side": "yes",
+    "trade_id": "trade-37",
+    "ts": 1795054681,
+    "ts_ms": 1795054681583,
+    "yes_price_dollars": "0.2600"
+   },
+   "sending_ts_ms": 1795054681589,
+   "seq": 104,
+   "sid": 6,
+   "type": "trade"
+  },
+  {
+   "msg": {
+    "count_fp": "82.59",
+    "is_block_trade": false,
+    "market_ticker": "KXBTC15M-26NOV182130-30",
+    "no_price_dollars": "0.7400",
+    "taker_book_side": "bid",
+    "taker_outcome_side": "yes",
+    "taker_side": "yes",
+    "trade_id": "trade-38",
+    "ts": 1795054681,
+    "ts_ms": 1795054681651,
+    "yes_price_dollars": "0.2600"
+   },
+   "sending_ts_ms": 1795054681658,
+   "seq": 105,
+   "sid": 6,
+   "type": "trade"
+  },
+  {
+   "msg": {
+    "count_fp": "104.67",
+    "is_block_trade": false,
+    "market_ticker": "KXBTC15M-26NOV182130-30",
+    "no_price_dollars": "0.7500",
+    "taker_book_side": "ask",
+    "taker_outcome_side": "no",
+    "taker_side": "no",
+    "trade_id": "trade-39",
+    "ts": 1795054681,
+    "ts_ms": 1795054681681,
+    "yes_price_dollars": "0.2500"
+   },
+   "sending_ts_ms": 1795054681689,
+   "seq": 106,
+   "sid": 6,
+   "type": "trade"
+  },
+  {
+   "msg": {
+    "count_fp": "70.85",
+    "is_block_trade": false,
+    "market_ticker": "KXBTC15M-26NOV182130-30",
+    "no_price_dollars": "0.7400",
+    "taker_book_side": "bid",
+    "taker_outcome_side": "yes",
+    "taker_side": "yes",
+    "trade_id": "trade-40",
+    "ts": 1795054681,
+    "ts_ms": 1795054681690,
+    "yes_price_dollars": "0.2600"
+   },
+   "sending_ts_ms": 1795054681696,
+   "seq": 107,
+   "sid": 6,
+   "type": "trade"
+  },
+  {
+   "msg": {
+    "count_fp": "45.76",
+    "is_block_trade": false,
+    "market_ticker": "KXBTC15M-26NOV182130-30",
+    "no_price_dollars": "0.7400",
+    "taker_book_side": "bid",
+    "taker_outcome_side": "yes",
+    "taker_side": "yes",
+    "trade_id": "trade-41",
+    "ts": 1795054681,
+    "ts_ms": 1795054681698,
+    "yes_price_dollars": "0.2600"
+   },
+   "sending_ts_ms": 1795054681705,
+   "seq": 108,
+   "sid": 6,
+   "type": "trade"
+  },
+  {
+   "msg": {
+    "count_fp": "87.53",
+    "is_block_trade": false,
+    "market_ticker": "KXBTC15M-26NOV182130-30",
+    "no_price_dollars": "0.7400",
+    "taker_book_side": "bid",
+    "taker_outcome_side": "yes",
+    "taker_side": "yes",
+    "trade_id": "trade-42",
+    "ts": 1795054681,
+    "ts_ms": 1795054681770,
+    "yes_price_dollars": "0.2600"
+   },
+   "sending_ts_ms": 1795054681779,
+   "seq": 109,
+   "sid": 6,
+   "type": "trade"
+  }
+ ]
+}

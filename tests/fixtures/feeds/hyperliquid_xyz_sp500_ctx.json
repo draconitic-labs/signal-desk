@@ -1,0 +1,6 @@
+{
+ "source": "hyperliquid_xyz",
+ "url": "wss://api.hyperliquid.xyz/ws",
+ "captured_recv_ms": 1795048954682,
+ "raw": "{\"channel\":\"activeAssetCtx\",\"data\":{\"coin\":\"xyz:SP500\",\"ctx\":{\"funding\":\"0.0000074966\",\"openInterest\":\"62022.79\",\"prevDayPx\":\"7395.9\",\"dayNtlVlm\":\"321193866.1791998148\",\"premium\":\"0.0005358475\",\"oraclePx\":\"7371.5\",\"markPx\":\"7375.1\",\"midPx\":\"7375.45\",\"impactPxs\":[\"7375.4\",\"7375.5\"],\"dayBaseVlm\":\"43728.343\"}}}"
+}

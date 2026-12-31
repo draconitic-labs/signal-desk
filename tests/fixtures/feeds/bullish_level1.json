@@ -1,0 +1,6 @@
+{
+ "source": "bullish",
+ "url": "wss://api.exchange.bullish.com/trading-api/v1/market-data/orderbook",
+ "captured_recv_ms": 1795048954955,
+ "raw": "{\"type\":\"update\",\"dataType\":\"V1TALevel1\",\"data\":{\"symbol\":\"BTCUSD\",\"bid\":[\"62980.7000\",\"0.00058153\"],\"ask\":[\"62980.8000\",\"0.00004255\"],\"sequenceNumber\":\"2643517785\",\"datetime\":\"2026-11-19T00:42:34.770Z\",\"timestamp\":\"1795048954770\",\"publishedAtTimestamp\":\"1795048954785\"}}"
+}

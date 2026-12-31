@@ -1,0 +1,110 @@
+{
+ "source_url": "https://www.nyse.com/trade/hours-calendars",
+ "fetched_utc": "2026-11-18",
+ "timezone": "America/New_York",
+ "note": "The page lists holidays for 2026, 2027 and 2028 and three early-close days in 2026-2027; no other early closes (e.g. July 2 2027) are listed on the page.",
+ "holidays_market_closed": [
+  {
+   "name": "New Year\u2019s Day",
+   "date": "2026-01-01"
+  },
+  {
+   "name": "Martin Luther King, Jr. Day",
+   "date": "2026-01-19"
+  },
+  {
+   "name": "Washington's Birthday",
+   "date": "2026-02-16"
+  },
+  {
+   "name": "Good Friday",
+   "date": "2026-04-03"
+  },
+  {
+   "name": "Memorial Day",
+   "date": "2026-05-25"
+  },
+  {
+   "name": "Juneteenth National Independence Day",
+   "date": "2026-06-19"
+  },
+  {
+   "name": "Independence Day (observed)",
+   "date": "2026-07-03"
+  },
+  {
+   "name": "Labor Day",
+   "date": "2026-09-07"
+  },
+  {
+   "name": "Thanksgiving Day",
+   "date": "2026-11-26"
+  },
+  {
+   "name": "Christmas Day",
+   "date": "2026-12-25"
+  },
+  {
+   "name": "New Year\u2019s Day",
+   "date": "2027-01-01"
+  },
+  {
+   "name": "Martin Luther King, Jr. Day",
+   "date": "2027-01-18"
+  },
+  {
+   "name": "Washington's Birthday",
+   "date": "2027-02-15"
+  },
+  {
+   "name": "Good Friday",
+   "date": "2027-03-26"
+  },
+  {
+   "name": "Memorial Day",
+   "date": "2027-05-31"
+  },
+  {
+   "name": "Juneteenth National Independence Day (observed)",
+   "date": "2027-06-18"
+  },
+  {
+   "name": "Independence Day (observed)",
+   "date": "2027-07-05"
+  },
+  {
+   "name": "Labor Day",
+   "date": "2027-09-06"
+  },
+  {
+   "name": "Thanksgiving Day",
+   "date": "2027-11-25"
+  },
+  {
+   "name": "Christmas Day (observed)",
+   "date": "2027-12-24"
+  }
+ ],
+ "early_close_1pm_et": [
+  {
+   "date": "2026-11-27",
+   "detail": "All markets close at 1:00 p.m. ET (1:15 p.m. for eligible options); NYSE American Equities, NYSE Arca Equities, NYSE National and NYSE Texas late sessions close 5:00 p.m. ET"
+  },
+  {
+   "date": "2026-12-24",
+   "detail": "All markets close at 1:00 p.m. ET (1:15 p.m. for eligible options); NYSE American Equities, NYSE Arca Equities, NYSE National and NYSE Texas late sessions close 5:00 p.m. ET"
+  },
+  {
+   "date": "2027-11-26",
+   "detail": "All markets close at 1:00 p.m. ET (1:15 p.m. for eligible options); NYSE American Equities, NYSE Arca Equities, NYSE National and NYSE Texas late sessions close 5:00 p.m. ET"
+  }
+ ],
+ "regular_hours_et": {
+  "NYSE_core_session": "09:30-16:00",
+  "NYSE_pre_opening_orders_from": "06:30",
+  "NYSE_Arca_early_session": "04:00-09:30",
+  "NYSE_Arca_Texas_American_National_late_session": "16:00-20:00",
+  "NYSE_American_National_Texas_early_session": "07:00-09:30",
+  "options_core": "09:30-16:00 (16:15 for listed late-close options)"
+ }
+}

@@ -1,0 +1,7 @@
+{
+ "source": "deribit",
+ "url": "wss://www.deribit.com/ws/api/v2",
+ "captured_recv_ms": 1795049792250,
+ "raw": "{\"jsonrpc\":\"2.0\",\"method\":\"subscription\",\"params\":{\"channel\":\"ticker.BTC-19NOV26-63000-C.agg2\",\"data\":{\"timestamp\":1795049791613,\"state\":\"open\",\"stats\":{\"high\":0.0135,\"low\":0.0018,\"price_change\":-51.8519,\"volume\":31.1,\"volume_delayed\":0.0,\"volume_realtime\":31.1,\"volume_delayed_usd\":0.0,\"volume_realtime_usd\":11346.99,\"volume_usd\":11346.99},\"greeks\":{\"delta\":0.58464,\"gamma\":0.0004,\"vega\":6.99115,\"theta\":-189.9157,\"rho\":0.29337},\"index_price\":63200.98,\"instrument_name\":\"BTC-19NOV26-63000-C\",\"last_price\":0.0065,\"settlement_price\":0.02991739,\"min_price\":0.0001,\"max_price\":0.0405,\"open_interest\":8.6,\"mark_price\":0.0079,\"interest_rate\":0.0,\"best_ask_price\":0.0085,\"best_bid_price\":0.0075,\"estimated_delivery_price\":63200.98,\"mark_iv\":54.33,\"bid_iv\":51.12,\"ask_iv\":60.15,\"underlying_price\":63200.42,\"underlying_index\":\"BTC-19NOV26\",\"best_ask_amount\":40.4,\"best_bid_amount\":3.6}}}",
+ "note": "ticker.BTC-19NOV26-63000-C.agg2"
+}

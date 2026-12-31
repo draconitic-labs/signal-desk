@@ -1,0 +1,6 @@
+{
+ "source": "kraken_extra",
+ "url": "wss://ws.kraken.com/v2",
+ "captured_recv_ms": 1795048955024,
+ "raw": "{\"channel\":\"ticker\",\"type\":\"update\",\"data\":[{\"symbol\":\"EUR/USD\",\"bid\":1.09693,\"bid_qty\":9097.35963601,\"ask\":1.09695,\"ask_qty\":834.64027786,\"last\":1.09693,\"volume\":40295464.88635251,\"vwap\":1.09699,\"low\":1.09511,\"high\":1.09932,\"change\":-0.00168,\"change_pct\":-0.15,\"trades\":64559,\"timestamp\":\"2026-11-19T00:42:34.095924Z\"}]}"
+}

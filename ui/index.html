@@ -1,0 +1,279 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="dark">
+  <title>Bitcoin · 15 minute</title>
+  <link rel="stylesheet" href="vendor/uPlot.min.css">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="vendor/uPlot.iife.min.js"></script>
+  <script defer src="vendor/lightweight-charts/lightweight-charts.standalone.production.js"></script>
+  <script defer src="js/format.js"></script>
+  <script defer src="js/scale.js"></script>
+  <script defer src="js/derive.js"></script>
+  <script defer src="js/adapter.js"></script>
+  <script defer src="js/charts.js"></script>
+  <script defer src="js/tape.js"></script>
+  <script defer src="js/candles.js"></script>
+  <script defer src="js/views.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body data-mode="desk">
+<div class="app">
+  <header class="windowbar" id="windowbar">
+    <div class="identity"><span class="asset-mark">₿</span><strong id="market-title">BTC · 15 minute</strong><span id="ticker" class="ticker">—</span></div>
+    <nav class="tabs" aria-label="Views"><button data-tab="now">Now</button><button data-tab="context">Context</button><button data-tab="flows">Flows</button></nav>
+    <div class="drag-space" aria-hidden="true"></div>
+    <nav class="mode-switch" aria-label="Window mode"><button data-mode="desk" title="Desk · Ctrl+1">Desk</button><button data-mode="float" title="Float · Ctrl+2">Float</button><button data-mode="strip" title="Strip · Ctrl+3">Strip</button></nav>
+    <button id="kalshi" disabled title="Open the current market in Kalshi Trading">Kalshi ↗</button>
+    <button id="companion-space" aria-pressed="false" title="Reserve 440 px on the right for Kalshi Trading">Companion space</button>
+    <button id="maximize" class="win" aria-label="Maximize" title="Maximize / restore">□</button>
+    <button id="fullscreen" class="win" aria-label="Fullscreen" title="Fullscreen / restore · F11">⛶</button>
+    <button id="minimize" class="win" aria-label="Minimize" title="Minimize">−</button>
+    <button id="close" class="win" aria-label="Close" title="Close">×</button>
+  </header>
+
+  <section class="hero" aria-label="Current window">
+    <div class="hero-distance" id="hero-distance">
+      <div class="tile hd-main">
+        <span class="label" id="distance-label">BRTI − target</span>
+        <strong id="distance" class="big">—</strong>
+        <span class="sub"><span id="distance-bps">—</span> <span id="distance-side" class="glyph"></span></span>
+      </div>
+      <div class="hd-typical" aria-label="Distance in standard deviations of the move over the time left">
+        <div class="typ-head"><span>× 1 sd</span><span id="typ-basis"></span><span id="typ-left">1 sd in the time left</span></div>
+        <div class="typ-row"><b id="typ-static">—</b><span>time of day</span><i id="typ-static-bp">—</i></div>
+        <div class="typ-row"><b id="typ-rv">—</b><span>realized 15m</span><i id="typ-rv-bp">—</i></div>
+        <div class="typ-row"><b id="typ-iv">—</b><span>implied DVOL</span><i id="typ-iv-bp">—</i></div>
+      </div>
+      <div class="hd-final" aria-label="Final-minute mean against the target">
+        <span class="label">Final-minute mean − target</span>
+        <strong id="fm-diff" class="fm-big">—</strong>
+        <span class="sub" id="fm-sub">—</span>
+        <span class="sub" id="fm-tie">—</span>
+      </div>
+    </div>
+    <div class="tile hero-countdown">
+      <span class="label">Closes in</span>
+      <strong id="remaining" class="big">—</strong>
+      <span class="sub" id="interval">—</span>
+      <div class="progress" aria-hidden="true"><i id="progress"></i></div>
+    </div>
+    <div class="hero-prices">
+      <div class="tile"><span class="label">CF BRTI</span><strong id="brti">—</strong></div>
+      <div class="tile target"><span class="label">Target <span id="strike-type"></span><span id="strike-state" class="tag"></span></span><strong id="strike">—</strong></div>
+    </div>
+    <div class="sparkline" aria-label="BRTI over the current window"><canvas id="sparkline"></canvas></div>
+    <div class="hero-quotes" aria-label="Contract quotes, cents">
+      <div class="quote-side yes"><span class="side-label">YES</span>
+        <div class="q"><span class="label">Bid ¢</span><strong id="yes-bid">—</strong><small id="yes-bid-size">—</small></div>
+        <div class="q"><span class="label">Ask ¢</span><strong id="yes-ask">—</strong><small id="yes-ask-size">—</small></div>
+      </div>
+      <div class="quote-side no"><span class="side-label">NO</span>
+        <div class="q"><span class="label">Bid ¢</span><strong id="no-bid">—</strong><small id="no-bid-size">—</small></div>
+        <div class="q"><span class="label">Ask ¢</span><strong id="no-ask">—</strong><small id="no-ask-size">—</small></div>
+      </div>
+      <div class="q spread"><span class="label">Spread ¢</span><strong id="spread">—</strong><small id="book-state">—</small></div>
+    </div>
+  </section>
+
+  <main class="workspace" id="workspace">
+    <section class="pane now-pane" data-pane="now">
+      <div class="chart-col">
+        <div class="panel main-chart-panel">
+          <div class="chart-head">
+            <h2 id="plot-title">BRTI − target</h2>
+            <div class="legend" id="main-legend">
+              <span class="key brti">BRTI <b data-k="brti">—</b></span>
+              <span class="key target" data-k="target-wrap">Target <b data-k="target">—</b></span>
+              <span class="key mean" data-k="mean-wrap">60s mean <b data-k="mean">—</b></span>
+              <time data-k="time">—</time>
+            </div>
+            <div class="seg" aria-label="Time range"><button data-view="window">Window</button><button data-view="recent">2m</button><button data-view="30m">30m</button></div>
+            <button id="controls-toggle" class="float-only" aria-expanded="false" aria-controls="main-controls">Scale ▾</button>
+          </div>
+          <div class="chart-controls" id="main-controls">
+            <div class="seg" aria-label="Vertical axis"><span class="seg-label">Axis</span><button data-axis="distance">From target</button><button data-axis="price">Price</button></div>
+            <div class="seg" aria-label="Vertical scale"><span class="seg-label">Scale</span><button data-scale="fit">Fit</button><button data-scale="grid">$/grid</button><select id="grid-step" aria-label="Dollars per gridline"><option value="1">$1</option><option value="2">$2</option><option value="5">$5</option><option value="10">$10</option><option value="25">$25</option><option value="50">$50</option><option value="100">$100</option></select><button data-scale="target">On target</button></div>
+            <div class="seg" aria-label="Band around the target in Window view"><span class="seg-label">Band</span><select id="band-basis" aria-label="Band basis"><option value="static">±1, 2 sd · time of day</option><option value="realized">±1, 2 sd · realized 15m</option><option value="implied">±1, 2 sd · implied DVOL</option><option value="off">Off</option></select></div>
+            <label class="chip"><input type="checkbox" id="show-mean" checked>60s mean</label>
+          </div>
+          <div class="plot" id="main-chart"></div>
+          <div class="plot-empty" id="main-empty">Awaiting BRTI</div>
+        </div>
+        <div class="panel yes-chart-panel">
+          <div class="chart-head">
+            <h2>YES ¢</h2>
+            <div class="legend" id="yes-legend">
+              <span class="key bid">Bid <b data-k="bid">—</b></span>
+              <span class="key ask">Ask <b data-k="ask">—</b></span>
+              <span class="key mid">Mid <b data-k="mid">—</b></span>
+              <span class="key yes-trade">YES taker</span>
+              <span class="key no-trade">NO taker</span>
+              <time data-k="time">—</time>
+            </div>
+          </div>
+          <div class="plot" id="yes-chart"></div>
+          <div class="plot-empty" id="yes-empty">Awaiting quotes</div>
+        </div>
+      </div>
+      <div class="side-col" id="side-col">
+        <div class="rail">
+          <div class="rail-col">
+            <div class="panel rail-path"><h3 id="path-title">Last 60 s vs target · CF BRTI</h3><div class="bar-wrap" id="path"></div></div>
+            <div class="panel rail-moves"><h3>Moves · CF BRTI</h3><div class="tiles" id="moves"></div></div>
+            <div class="panel rail-previous"><h3 class="link" data-goto="windows">Previous window<span id="previous-tag" class="tag"></span></h3><div class="tiles" id="previous"></div></div>
+            <div class="panel rail-ladder"><h3 class="link" data-goto="markets" id="ladder-title">BTC above/below ladder</h3><div class="ladder" id="ladder-now"></div></div>
+            <div class="panel rail-ranges"><h3>Ranges · CF BRTI <span class="rkey"><i class="rk-now"></i>BRTI now <i class="rk-tgt"></i>target</span></h3><div id="ranges"></div></div>
+          </div>
+          <div class="rail-col">
+            <div class="panel rail-venues"><h3 class="link" data-goto="venues" id="cons-title">Constituents · mid − BRTI</h3><div class="cons-head tiles" id="cons-head"></div><div class="cons-rows" id="cons-rows"></div></div>
+            <div class="panel rail-coins"><h3 class="link" data-goto="markets">Other coins · same close · bp from strike</h3><div class="coins-head" id="coins-head"></div><div class="coin-cards" id="coin-cards"></div></div>
+            <div class="panel rail-outside"><h3 class="link" data-goto="macro">Outside BTC</h3><div class="tiles" id="outside"></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="pane context-pane" data-pane="context">
+      <nav class="subtabs" aria-label="Context views">
+        <button data-sub="candles">Candles</button><button data-sub="horizons">Horizons</button><button data-sub="venues" hidden>Venues</button><button data-sub="markets" hidden>Kalshi markets</button><button data-sub="derivatives" hidden>Derivatives</button><button data-sub="macro" hidden>Macro</button><button data-sub="windows" hidden>Windows</button>
+      </nav>
+      <div class="subpane panel candle-panel" data-subpane="candles">
+        <div class="chart-head">
+          <h2 id="candle-title">Kraken BTC/USD</h2>
+          <div class="seg" aria-label="Candle source"><span class="seg-label">Source</span><button data-csource="brti">CF BRTI</button><button data-csource="coinbase">Coinbase</button><button data-csource="kraken">Kraken</button></div>
+          <div class="legend" id="candle-legend">—</div>
+          <div class="seg" aria-label="Bar interval"><span class="seg-label">Bars</span><button data-bars="60">1m</button><button data-bars="300">5m</button><button data-bars="900">15m</button></div>
+          <div class="seg" aria-label="Range"><span class="seg-label">Range</span><button data-span="3600">1h</button><button data-span="14400">4h</button><button data-span="86400">24h</button></div>
+          <div class="seg" aria-label="Vertical scale"><span class="seg-label">Scale</span><button data-cscale="fit">Fit</button><button data-cscale="grid">$/grid</button><select id="candle-grid-step" aria-label="Dollars per gridline"><option value="5">$5</option><option value="10">$10</option><option value="25">$25</option><option value="50">$50</option><option value="100">$100</option><option value="250">$250</option><option value="500">$500</option></select><button data-cscale="target">On target</button></div>
+        </div>
+        <div class="candle-chart" id="candle-chart"><div class="pane-label" id="volume-label">Volume · BTC</div></div>
+      </div>
+      <div class="subpane context-lower" data-subpane="horizons">
+        <div class="panel"><h3>Completed Kraken bars</h3><div class="table-scroll"><table>
+          <thead><tr><th>Horizon</th><th>Change</th><th>Change %</th><th>Low</th><th>High</th><th>Above low</th><th>Below high</th><th>Volume BTC</th><th>VWAP</th><th>Realized vol %</th><th>Net ÷ travel</th></tr></thead>
+          <tbody id="horizons"></tbody></table></div></div>
+        <div class="panel"><h3>1h close vs 1h mean · 1m grid</h3><div class="tiles" id="deviation"></div></div>
+      </div>
+      <div class="subpane venues-pane" data-subpane="venues" hidden>
+        <div class="panel vchart-panel">
+          <div class="chart-head"><h2 id="venue-chart-title">Mid − BRTI · bp · one lane per venue</h2><div class="legend" id="venue-legend"></div>
+            <div class="seg" aria-label="Range"><span class="seg-label">Range</span><button data-vspan="300">5m</button><button data-vspan="900">15m</button><button data-vspan="1800">30m</button></div></div>
+          <div class="plot" id="venue-chart"></div>
+        </div>
+        <div class="panel vaux-panel">
+          <div class="chart-head"><h2>Max − min across venues · Coinbase premium · bp</h2><div class="legend" id="venue-aux-legend"></div></div>
+          <div class="plot" id="venue-aux"></div>
+        </div>
+        <div class="panel vtable-panel"><h3>BRTI constituents</h3><div class="table-scroll"><table class="dense">
+          <thead><tr><th>Venue</th><th>Bid</th><th>Ask</th><th>Spread</th><th>Mid − BRTI</th><th>bp</th><th>From median bp</th><th>In median</th><th>Source age</th><th>Receipt age</th></tr></thead>
+          <tbody id="venue-table"></tbody></table></div>
+          <div class="tiles" id="venue-tiles"></div></div>
+      </div>
+      <div class="subpane markets-pane" data-subpane="markets" hidden>
+        <div class="panel span-all"><h3 id="mk-coins-title">Other 15-minute coins</h3><div class="table-scroll"><table class="dense">
+          <thead><tr><th>Coin</th><th>Ticker</th><th>Strike</th><th>CF index</th><th>Index − strike</th><th>Side</th><th>YES bid ¢</th><th>YES ask ¢</th><th>Mid ¢</th><th>Bid ct</th><th>Ask ct</th><th>Quote age</th></tr></thead>
+          <tbody id="mk-coins"></tbody></table></div></div>
+        <div class="panel span-all"><h3 id="mk-race-title">Coin race · KXCRYPTOLEAD15M</h3><div class="table-scroll"><table class="dense">
+          <thead><tr><th>Coin</th><th>Status</th><th>YES bid ¢</th><th>YES ask ¢</th><th>Mid ¢</th><th>Bid ct</th><th>Ask ct</th></tr></thead>
+          <tbody id="mk-race"></tbody></table></div></div>
+        <div class="panel"><h3 id="mk-kxbtcd-title">BTC above/below · KXBTCD</h3><div class="table-scroll"><table class="dense">
+          <thead><tr><th>Strike</th><th>BRTI − strike</th><th>YES bid ¢</th><th>YES ask ¢</th><th>Mid ¢</th><th>Bid ct</th><th>Ask ct</th></tr></thead>
+          <tbody id="mk-kxbtcd"></tbody></table></div></div>
+        <div class="panel"><h3 id="mk-kxbtc-title">BTC range · KXBTC</h3><div class="table-scroll"><table class="dense">
+          <thead><tr><th>Range</th><th>BRTI − midpoint</th><th>YES bid ¢</th><th>YES ask ¢</th><th>Mid ¢</th><th>Bid ct</th><th>Ask ct</th></tr></thead>
+          <tbody id="mk-kxbtc"></tbody></table></div></div>
+      </div>
+      <div class="subpane derivs-pane" data-subpane="derivatives" hidden>
+        <div class="panel span-2"><h3>Funding · perpetuals</h3><div class="table-scroll"><table class="dense">
+          <thead><tr><th>Venue</th><th>Instrument</th><th>Rate</th><th>Interval</th><th>8h bp</th><th>Predicted</th><th>Next funding</th><th>Mark</th><th>Index</th><th>Age</th></tr></thead>
+          <tbody id="dv-funding"></tbody></table></div></div>
+        <div class="panel span-2"><h3>Open interest · live</h3><div class="table-scroll"><table class="dense">
+          <thead><tr><th>Venue</th><th>Instrument</th><th>BTC</th><th>USD</th><th>15m Δ BTC</th><th>15m Δ</th><th>Held</th><th>Age</th></tr></thead>
+          <tbody id="dv-oi"></tbody></table></div><div class="tiles" id="dv-oi-delayed"></div></div>
+        <div class="panel"><h3>Liquidations · rolling</h3><div class="liq-grid" id="dv-liq"></div></div>
+        <div class="panel"><h3>Liquidation tape · newest first</h3><div class="table-scroll liq-tape"><table class="dense">
+          <thead><tr><th>Time</th><th>Venue</th><th>Position closed</th><th>BTC</th><th>Price</th><th>USD</th></tr></thead>
+          <tbody id="dv-tape"></tbody></table></div></div>
+        <div class="panel span-2"><h3>Standard deviation of the 15-minute move · implied, time of day, realized · bp</h3><div class="mbars" id="dv-moves"></div><div class="tiles" id="dv-iv"></div></div>
+        <div class="panel"><h3>Binance BTCUSDT</h3><div class="tiles" id="dv-binance"></div></div>
+      </div>
+      <div class="subpane macro-pane" data-subpane="macro" hidden>
+        <div class="panel"><h3>Hyperliquid perpetuals · xyz</h3><div class="table-scroll"><table class="dense">
+          <thead><tr><th>Perpetual</th><th>Mark</th><th>Oracle</th><th>15m</th><th>60m</th><th>vs prev day</th><th>24h volume</th><th>Age</th></tr></thead>
+          <tbody id="mc-hl"></tbody></table></div></div>
+        <div class="panel"><h3>Kraken FX and PAXG</h3><div class="table-scroll"><table class="dense">
+          <thead><tr><th>Pair</th><th>Bid</th><th>Ask</th><th>Mid</th><th>Spread bp</th><th>15m bp</th><th>60m bp</th><th>Held</th></tr></thead>
+          <tbody id="mc-fx"></tbody></table></div></div>
+        <div class="panel span-all"><h3 id="mc-kalshi-title">Kalshi 15-minute macro markets</h3><div class="table-scroll"><table class="dense" id="mc-kalshi-table">
+          <thead><tr><th>Market</th><th>Strike</th><th>YES bid ¢</th><th>YES ask ¢</th><th>Mid ¢</th><th>Underlying</th><th>− strike</th><th>Last settled</th><th>Move</th><th>Move bp</th></tr></thead>
+          <tbody id="mc-kalshi"></tbody></table></div></div>
+        <div class="panel"><h3>NYSE session</h3><div class="tiles" id="mc-nyse"></div></div>
+        <div class="panel span-2"><h3>Next releases · |15m move| at past releases of the type · bp</h3><div class="table-scroll"><table class="dense">
+          <thead><tr><th>Release</th><th>Agency</th><th>Time</th><th>In</th><th>Release window median · p90</th><th>n</th><th>Next window median</th><th>n</th><th>Same hour, no release</th><th>n</th></tr></thead>
+          <tbody id="mc-releases"></tbody></table></div></div>
+      </div>
+      <div class="subpane windows-pane" data-subpane="windows" hidden>
+        <div class="panel wstrip-panel"><div class="chart-head"><h2>Last 24 windows · settlement − target bp · settlement move ÷ sd of the 15-minute move · decile</h2><span class="key ticks">±1 sd</span><div class="legend" id="ws-legend"></div></div>
+          <div class="wscroll"><canvas class="wstrip" id="ws-chart"></canvas><div class="wcells" id="ws-cells"></div></div></div>
+        <div class="panel"><h3>Flip rate · next window's side after the newest window's decile</h3><div class="tiles" id="ws-flip"></div></div>
+        <div class="panel"><h3>Opening minute · YES bid and ask ¢</h3><div class="open-grid" id="ws-open"></div></div>
+        <div class="panel"><h3>Typical 15-minute move · |settlement − target| · bp</h3><div class="table-scroll"><table class="dense">
+          <thead><tr><th>Basis</th><th>n</th><th>p25</th><th>Median</th><th>p75</th><th>p90</th></tr></thead>
+          <tbody id="ws-typical"></tbody></table></div></div>
+      </div>
+    </section>
+
+    <section class="pane flows-pane" data-pane="flows">
+      <div class="panel book-panel">
+        <h3>Order book · YES ¢</h3>
+        <div class="book-head"><span>Price ¢</span><span>Size ct</span><span>Cumulative ct</span></div>
+        <div class="asks" id="asks"></div>
+        <div class="spread-row" id="book-spread">—</div>
+        <div class="bids" id="bids"></div>
+      </div>
+      <div class="tape-col">
+        <div class="panel tape-panel kalshi-tape">
+          <h3>Kalshi trades · grouped per second · this window</h3>
+          <div class="tape-totals" id="tape-totals"></div>
+          <div class="tape-head"><span>Time</span><span>Taker</span><span>YES ¢</span><span>Contracts</span><span>Paid</span><span>Prints</span></div>
+          <div class="tape-list" id="tape"></div>
+        </div>
+        <div class="panel tape-panel coinbase-tape">
+          <h3>Coinbase BTC-USD trades · grouped per second · this window</h3>
+          <div class="tape-totals" id="cb-tape-totals"></div>
+          <div class="tape-head"><span>Time</span><span>Taker</span><span>Avg $</span><span>BTC</span><span>Notional</span><span>Prints</span></div>
+          <div class="tape-list" id="cb-tape"></div>
+        </div>
+      </div>
+      <div class="flows-side">
+        <div class="panel"><h3>Kalshi taker flow · 30 s</h3><div class="bar-wrap" id="kalshi-flow"></div></div>
+        <div class="panel"><h3>Kalshi resting quantity · YES axis</h3><div class="tiles" id="resting"></div></div>
+        <div class="panel"><h3>Coinbase BTC-USD taker flow · 30 s</h3><div class="bar-wrap" id="coinbase-flow"></div></div>
+        <div class="panel"><h3>Coinbase BTC volume · 15-minute windows</h3><div class="win-vol" id="cb-windows"></div></div>
+        <div class="panel"><h3>Kraken BTC/USD taker flow · 30 s</h3><div class="bar-wrap" id="kraken-flow"></div></div>
+        <div class="panel"><h3>Deribit BTC-PERPETUAL</h3><div class="tiles" id="deribit"></div></div>
+        <div class="panel"><h3>Spot venues · USD</h3><div class="table-scroll"><table>
+          <thead><tr><th>Venue</th><th>Bid</th><th>Ask</th><th>Mid − BRTI</th></tr></thead>
+          <tbody id="venues-table"></tbody></table></div><div class="venues-sizes" id="venues-sizes"></div></div>
+        <div class="panel"><h3>Contract</h3><div class="tiles" id="contract"></div></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="statusbar">
+    <span id="link-state">Connecting</span>
+    <div class="feeds" id="feeds"></div>
+    <button id="about-toggle" aria-expanded="false" aria-controls="about">About</button>
+  </footer>
+  <div class="about-panel" id="about" hidden>
+    <p><b>Signal Desk</b> · BTC 15 minute</p>
+    <p>Candle chart: <b>TradingView Lightweight Charts™</b> 5.2.1 · Copyright (с) 2025 TradingView, Inc. · https://www.tradingview.com/ · Apache License 2.0</p>
+    <p>Line charts: <b>uPlot</b> 1.6.32 · Copyright (c) 2022 Leon Sorokin · MIT License</p>
+  </div>
+  <div id="command-error" role="status" hidden></div>
+</div>
+</body>
+</html>

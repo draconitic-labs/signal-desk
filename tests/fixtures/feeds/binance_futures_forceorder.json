@@ -1,0 +1,6 @@
+{
+ "source": "binance_futures",
+ "url": "wss://fstream.binance.com/market/stream?streams=btcusdt@markPrice@1s/btcusdt@forceOrder/btcusdt@aggTrade",
+ "captured_recv_ms": 1795048982902,
+ "raw": "{\"stream\":\"btcusdt@forceOrder\",\"data\":{\"e\":\"forceOrder\",\"E\":1795048982825,\"o\":{\"s\":\"BTCUSDT\",\"S\":\"BUY\",\"o\":\"LIMIT\",\"f\":\"IOC\",\"q\":\"0.047\",\"p\":\"63369.19\",\"ap\":\"63115.30\",\"X\":\"FILLED\",\"l\":\"0.047\",\"z\":\"0.047\",\"T\":1795048981821,\"ps\":\"BTCUSDT\",\"st\":1}}}"
+}

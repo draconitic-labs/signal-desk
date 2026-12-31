@@ -1,0 +1,6 @@
+{
+ "source": "kraken_extra",
+ "url": "wss://ws.kraken.com/v2",
+ "captured_recv_ms": 1795048954213,
+ "raw": "{\"channel\":\"ticker\",\"type\":\"snapshot\",\"data\":[{\"symbol\":\"USDT/USD\",\"bid\":0.99883,\"bid_qty\":331594.48190216,\"ask\":0.99884,\"ask_qty\":228166.69729352,\"last\":0.99883,\"volume\":320700013.54159364,\"vwap\":0.99885,\"low\":0.99830,\"high\":0.99930,\"change\":-0.00009,\"change_pct\":-0.01,\"trades\":30619,\"timestamp\":\"2026-11-19T00:42:28.695150Z\"}]}"
+}

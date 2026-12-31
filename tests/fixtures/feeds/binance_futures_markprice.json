@@ -1,0 +1,6 @@
+{
+ "source": "binance_futures",
+ "url": "wss://fstream.binance.com/market/stream?streams=btcusdt@markPrice@1s/btcusdt@forceOrder/btcusdt@aggTrade",
+ "captured_recv_ms": 1795048955146,
+ "raw": "{\"stream\":\"btcusdt@markPrice@1s\",\"data\":{\"e\":\"markPriceUpdate\",\"E\":1795048955000,\"s\":\"BTCUSDT\",\"p\":\"63039.70000000\",\"ap\":\"63039.70000000\",\"P\":\"62873.88496111\",\"i\":\"63057.15043478\",\"r\":\"0.00008133\",\"T\":1795075200000,\"st\":1}}"
+}

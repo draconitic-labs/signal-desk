@@ -1,0 +1,2448 @@
+{
+ "generated_utc": "2026-11-18",
+ "range": "from 2026-11-18 22:45Z through 2027-12-31",
+ "count": 335,
+ "by_agency": {
+  "BEA": 56,
+  "BLS": 15,
+  "Census": 184,
+  "DOL ETA": 62,
+  "Federal Reserve": 18
+ },
+ "events": [
+  {
+   "name": "Unemployment Insurance Weekly Claims",
+   "agency": "DOL ETA",
+   "datetime_america_new_york": "2026-11-19T08:30:00-05:00",
+   "datetime_utc": "2026-11-19T13:30:00Z",
+   "source_url": "https://oui.doleta.gov/unemploy/claims_arch.asp",
+   "derived_from": "DOL page: published each Thursday 8:30 AM; listed exceptions only Nov 25 2026, Nov 10 2027, Nov 24 2027"
+  },
+  {
+   "name": "Advance Services Report (Third Quarter 2026)",
+   "agency": "Census",
+   "datetime_america_new_york": "2026-11-19T10:00:00-05:00",
+   "datetime_utc": "2026-11-19T15:00:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview-2026.html"
+  },
+  {
+   "name": "Activities of U.S. Multinational Enterprises, 2024",
+   "agency": "BEA",
+   "datetime_america_new_york": "2026-11-20T08:30:00-05:00",
+   "datetime_utc": "2026-11-20T13:30:00Z",
+   "source_url": "https://www.bea.gov/news/schedule/ics/online-calendar-subscription.ics"
+  },
+  {
+   "name": "State Employment and Unemployment (Monthly)",
+   "agency": "BLS",
+   "datetime_america_new_york": "2026-11-20T10:00:00-05:00",
+   "datetime_utc": "2026-11-20T15:00:00Z",
+   "source_url": "https://www.bls.gov/schedule/news_release/bls.ics"
+  },
+  {
+   "name": "GDP (Second Estimate) and Corporate Profits, 3rd Quarter 2026",
+   "agency": "BEA",
+   "datetime_america_new_york": "2026-11-25T08:30:00-05:00",
+   "datetime_utc": "2026-11-25T13:30:00Z",
+   "source_url": "https://www.bea.gov/news/schedule/ics/online-calendar-subscription.ics"
+  },
+  {
+   "name": "Personal Income and Outlays, October 2026",
+   "agency": "BEA",
+   "datetime_america_new_york": "2026-11-25T08:30:00-05:00",
+   "datetime_utc": "2026-11-25T13:30:00Z",
+   "source_url": "https://www.bea.gov/news/schedule/ics/online-calendar-subscription.ics"
+  },
+  {
+   "name": "Advance Report on Durable Goods--Manufacturers' Shipments, Inventories, and Orders (October 2026)",
+   "agency": "Census",
+   "datetime_america_new_york": "2026-11-25T08:30:00-05:00",
+   "datetime_utc": "2026-11-25T13:30:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview-2026.html"
+  },
+  {
+   "name": "Unemployment Insurance Weekly Claims",
+   "agency": "DOL ETA",
+   "datetime_america_new_york": "2026-11-25T08:30:00-05:00",
+   "datetime_utc": "2026-11-25T13:30:00Z",
+   "source_url": "https://oui.doleta.gov/unemploy/claims_arch.asp",
+   "derived_from": "DOL page lists this as the non-Thursday release date"
+  },
+  {
+   "name": "New Residential Sales (October 2026)",
+   "agency": "Census",
+   "datetime_america_new_york": "2026-11-25T10:00:00-05:00",
+   "datetime_utc": "2026-11-25T15:00:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview-2026.html"
+  },
+  {
+   "name": "Preliminary U.S. Imports for Consumption of Steel Products (October 2026)",
+   "agency": "Census",
+   "datetime_america_new_york": "2026-11-25T10:00:00-05:00",
+   "datetime_utc": "2026-11-25T15:00:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview-2026.html"
+  },
+  {
+   "name": "Unemployment Insurance Weekly Claims",
+   "agency": "DOL ETA",
+   "datetime_america_new_york": "2026-11-26T08:30:00-05:00",
+   "datetime_utc": "2026-11-26T13:30:00Z",
+   "source_url": "https://oui.doleta.gov/unemploy/claims_arch.asp",
+   "derived_from": "DOL page: published each Thursday 8:30 AM; listed exceptions only Nov 25 2026, Nov 10 2027, Nov 24 2027"
+  },
+  {
+   "name": "Advance Economic Indicators Report (International Trade, Retail, & Wholesale) (October 2026)",
+   "agency": "Census",
+   "datetime_america_new_york": "2026-11-27T08:30:00-05:00",
+   "datetime_utc": "2026-11-27T13:30:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview-2026.html"
+  },
+  {
+   "name": "Job Openings and Labor Turnover Survey",
+   "agency": "BLS",
+   "datetime_america_new_york": "2026-12-01T10:00:00-05:00",
+   "datetime_utc": "2026-12-01T15:00:00Z",
+   "source_url": "https://www.bls.gov/schedule/news_release/bls.ics"
+  },
+  {
+   "name": "Construction Spending (Construction Put in Place) (October 2026)",
+   "agency": "Census",
+   "datetime_america_new_york": "2026-12-01T10:00:00-05:00",
+   "datetime_utc": "2026-12-01T15:00:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview-2026.html"
+  },
+  {
+   "name": "GDP by County and Personal Income by County, 2025",
+   "agency": "BEA",
+   "datetime_america_new_york": "2026-12-02T08:30:00-05:00",
+   "datetime_utc": "2026-12-02T13:30:00Z",
+   "source_url": "https://www.bea.gov/news/schedule/ics/online-calendar-subscription.ics"
+  },
+  {
+   "name": "Metropolitan Area Employment and Unemployment (Monthly)",
+   "agency": "BLS",
+   "datetime_america_new_york": "2026-12-02T10:00:00-05:00",
+   "datetime_utc": "2026-12-02T15:00:00Z",
+   "source_url": "https://www.bls.gov/schedule/news_release/bls.ics"
+  },
+  {
+   "name": "County Employment and Wages",
+   "agency": "BLS",
+   "datetime_america_new_york": "2026-12-02T10:00:00-05:00",
+   "datetime_utc": "2026-12-02T15:00:00Z",
+   "source_url": "https://www.bls.gov/schedule/news_release/bls.ics"
+  },
+  {
+   "name": "Unemployment Insurance Weekly Claims",
+   "agency": "DOL ETA",
+   "datetime_america_new_york": "2026-12-03T08:30:00-05:00",
+   "datetime_utc": "2026-12-03T13:30:00Z",
+   "source_url": "https://oui.doleta.gov/unemploy/claims_arch.asp",
+   "derived_from": "DOL page: published each Thursday 8:30 AM; listed exceptions only Nov 25 2026, Nov 10 2027, Nov 24 2027"
+  },
+  {
+   "name": "Full Report - Manufacturers' Shipments, Inventories and Orders (October 2026)",
+   "agency": "Census",
+   "datetime_america_new_york": "2026-12-03T10:00:00-05:00",
+   "datetime_utc": "2026-12-03T15:00:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview-2026.html"
+  },
+  {
+   "name": "Employment Situation",
+   "agency": "BLS",
+   "datetime_america_new_york": "2026-12-04T08:30:00-05:00",
+   "datetime_utc": "2026-12-04T13:30:00Z",
+   "source_url": "https://www.bls.gov/schedule/news_release/bls.ics"
+  },
+  {
+   "name": "Quarterly Financial Report--Manufacturing, Mining, Wholesale Trade, and Selected Service Industries (Third Quarter 2026)",
+   "agency": "Census",
+   "datetime_america_new_york": "2026-12-07T10:00:00-05:00",
+   "datetime_utc": "2026-12-07T15:00:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview-2026.html"
+  },
+  {
+   "name": "Quarterly Financial Report--Retail Trade (Third Quarter 2026)",
+   "agency": "Census",
+   "datetime_america_new_york": "2026-12-07T10:00:00-05:00",
+   "datetime_utc": "2026-12-07T15:00:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview-2026.html"
+  },
+  {
+   "name": "Productivity and Costs",
+   "agency": "BLS",
+   "datetime_america_new_york": "2026-12-08T08:30:00-05:00",
+   "datetime_utc": "2026-12-08T13:30:00Z",
+   "source_url": "https://www.bls.gov/schedule/news_release/bls.ics"
+  },
+  {
+   "name": "U.S. International Trade in Goods and Services, October 2026",
+   "agency": "BEA",
+   "datetime_america_new_york": "2026-12-08T08:30:00-05:00",
+   "datetime_utc": "2026-12-08T13:30:00Z",
+   "source_url": "https://www.bea.gov/news/schedule/ics/online-calendar-subscription.ics"
+  },
+  {
+   "name": "U.S. International Trade in Goods and Services (October 2026)",
+   "agency": "Census",
+   "datetime_america_new_york": "2026-12-08T08:30:00-05:00",
+   "datetime_utc": "2026-12-08T13:30:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview-2026.html"
+  },
+  {
+   "name": "Monthly Wholesale Trade: Sales and Inventories (October 2026)",
+   "agency": "Census",
+   "datetime_america_new_york": "2026-12-09T10:00:00-05:00",
+   "datetime_utc": "2026-12-09T15:00:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview-2026.html"
+  },
+  {
+   "name": "FOMC meeting decision (statement) with Summary of Economic Projections",
+   "agency": "Federal Reserve",
+   "datetime_america_new_york": "2026-12-09T14:00:00-05:00",
+   "datetime_utc": "2026-12-09T19:00:00Z",
+   "source_url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+   "note": "Dates are from the Fed page (2027 dates are marked tentative by the Fed). The 14:00 ET statement time is not printed on the page; it is the Fed's usual time."
+  },
+  {
+   "name": "Consumer Price Index",
+   "agency": "BLS",
+   "datetime_america_new_york": "2026-12-10T08:30:00-05:00",
+   "datetime_utc": "2026-12-10T13:30:00Z",
+   "source_url": "https://www.bls.gov/schedule/news_release/bls.ics"
+  },
+  {
+   "name": "Real Earnings",
+   "agency": "BLS",
+   "datetime_america_new_york": "2026-12-10T08:30:00-05:00",
+   "datetime_utc": "2026-12-10T13:30:00Z",
+   "source_url": "https://www.bls.gov/schedule/news_release/bls.ics"
+  },
+  {
+   "name": "Real Personal Consumption Expenditures by State and Real Personal Income by State, 2025",
+   "agency": "BEA",
+   "datetime_america_new_york": "2026-12-10T08:30:00-05:00",
+   "datetime_utc": "2026-12-10T13:30:00Z",
+   "source_url": "https://www.bea.gov/news/schedule/ics/online-calendar-subscription.ics"
+  },
+  {
+   "name": "Unemployment Insurance Weekly Claims",
+   "agency": "DOL ETA",
+   "datetime_america_new_york": "2026-12-10T08:30:00-05:00",
+   "datetime_utc": "2026-12-10T13:30:00Z",
+   "source_url": "https://oui.doleta.gov/unemploy/claims_arch.asp",
+   "derived_from": "DOL page: published each Thursday 8:30 AM; listed exceptions only Nov 25 2026, Nov 10 2027, Nov 24 2027"
+  },
+  {
+   "name": "Quarterly Services Survey (Third Quarter 2026)",
+   "agency": "Census",
+   "datetime_america_new_york": "2026-12-10T10:00:00-05:00",
+   "datetime_utc": "2026-12-10T15:00:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview-2026.html"
+  },
+  {
+   "name": "Business Formation Statistics (November 2026)",
+   "agency": "Census",
+   "datetime_america_new_york": "2026-12-11T10:00:00-05:00",
+   "datetime_utc": "2026-12-11T15:00:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview-2026.html"
+  },
+  {
+   "name": "Producer Price Index",
+   "agency": "BLS",
+   "datetime_america_new_york": "2026-12-15T08:30:00-05:00",
+   "datetime_utc": "2026-12-15T13:30:00Z",
+   "source_url": "https://www.bls.gov/schedule/news_release/bls.ics"
+  },
+  {
+   "name": "Advance Monthly Sales for Retail and Food Services (November 2026)",
+   "agency": "Census",
+   "datetime_america_new_york": "2026-12-16T08:30:00-05:00",
+   "datetime_utc": "2026-12-16T13:30:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview-2026.html"
+  },
+  {
+   "name": "Census of Fatal Occupational Injuries",
+   "agency": "BLS",
+   "datetime_america_new_york": "2026-12-16T10:00:00-05:00",
+   "datetime_utc": "2026-12-16T15:00:00Z",
+   "source_url": "https://www.bls.gov/schedule/news_release/bls.ics"
+  },
+  {
+   "name": "Employer Costs for Employee Compensation",
+   "agency": "BLS",
+   "datetime_america_new_york": "2026-12-16T10:00:00-05:00",
+   "datetime_utc": "2026-12-16T15:00:00Z",
+   "source_url": "https://www.bls.gov/schedule/news_release/bls.ics"
+  },
+  {
+   "name": "Manufacturing and Trade: Inventories and Sales (October 2026)",
+   "agency": "Census",
+   "datetime_america_new_york": "2026-12-16T10:00:00-05:00",
+   "datetime_utc": "2026-12-16T15:00:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview-2026.html"
+  },
+  {
+   "name": "U.S. Import and Export Price Indexes",
+   "agency": "BLS",
+   "datetime_america_new_york": "2026-12-17T08:30:00-05:00",
+   "datetime_utc": "2026-12-17T13:30:00Z",
+   "source_url": "https://www.bls.gov/schedule/news_release/bls.ics"
+  },
+  {
+   "name": "New Residential Construction (Building Permits, Housing Starts, and Housing Completions) (November 2026)",
+   "agency": "Census",
+   "datetime_america_new_york": "2026-12-17T08:30:00-05:00",
+   "datetime_utc": "2026-12-17T13:30:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview-2026.html"
+  },
+  {
+   "name": "Unemployment Insurance Weekly Claims",
+   "agency": "DOL ETA",
+   "datetime_america_new_york": "2026-12-17T08:30:00-05:00",
+   "datetime_utc": "2026-12-17T13:30:00Z",
+   "source_url": "https://oui.doleta.gov/unemploy/claims_arch.asp",
+   "derived_from": "DOL page: published each Thursday 8:30 AM; listed exceptions only Nov 25 2026, Nov 10 2027, Nov 24 2027"
+  },
+  {
+   "name": "U.S. International Transactions and Investment Position, 3rd Quarter 2026",
+   "agency": "BEA",
+   "datetime_america_new_york": "2026-12-18T08:30:00-05:00",
+   "datetime_utc": "2026-12-18T13:30:00Z",
+   "source_url": "https://www.bea.gov/news/schedule/ics/online-calendar-subscription.ics"
+  },
+  {
+   "name": "Work Experience of the Population (Annual)",
+   "agency": "BLS",
+   "datetime_america_new_york": "2026-12-18T10:00:00-05:00",
+   "datetime_utc": "2026-12-18T15:00:00Z",
+   "source_url": "https://www.bls.gov/schedule/news_release/bls.ics"
+  },
+  {
+   "name": "State Employment and Unemployment (Monthly)",
+   "agency": "BLS",
+   "datetime_america_new_york": "2026-12-18T10:00:00-05:00",
+   "datetime_utc": "2026-12-18T15:00:00Z",
+   "source_url": "https://www.bls.gov/schedule/news_release/bls.ics"
+  },
+  {
+   "name": "Preliminary U.S. Imports for Consumption of Steel Products (November 2026)",
+   "agency": "Census",
+   "datetime_america_new_york": "2026-12-22T10:00:00-05:00",
+   "datetime_utc": "2026-12-22T15:00:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview-2026.html"
+  },
+  {
+   "name": "GDP (Third Estimate), Industries, Corporate Profits, State GDP, and State Personal Income, 3rd Quarter 2026",
+   "agency": "BEA",
+   "datetime_america_new_york": "2026-12-23T08:30:00-05:00",
+   "datetime_utc": "2026-12-23T13:30:00Z",
+   "source_url": "https://www.bea.gov/news/schedule/ics/online-calendar-subscription.ics"
+  },
+  {
+   "name": "Personal Income and Outlays, November 2026",
+   "agency": "BEA",
+   "datetime_america_new_york": "2026-12-23T08:30:00-05:00",
+   "datetime_utc": "2026-12-23T13:30:00Z",
+   "source_url": "https://www.bea.gov/news/schedule/ics/online-calendar-subscription.ics"
+  },
+  {
+   "name": "Advance Report on Durable Goods--Manufacturers' Shipments, Inventories, and Orders (November 2026)",
+   "agency": "Census",
+   "datetime_america_new_york": "2026-12-23T08:30:00-05:00",
+   "datetime_utc": "2026-12-23T13:30:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview-2026.html"
+  },
+  {
+   "name": "New Residential Sales (November 2026)",
+   "agency": "Census",
+   "datetime_america_new_york": "2026-12-23T10:00:00-05:00",
+   "datetime_utc": "2026-12-23T15:00:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview-2026.html"
+  },
+  {
+   "name": "Unemployment Insurance Weekly Claims",
+   "agency": "DOL ETA",
+   "datetime_america_new_york": "2026-12-24T08:30:00-05:00",
+   "datetime_utc": "2026-12-24T13:30:00Z",
+   "source_url": "https://oui.doleta.gov/unemploy/claims_arch.asp",
+   "derived_from": "DOL page: published each Thursday 8:30 AM; listed exceptions only Nov 25 2026, Nov 10 2027, Nov 24 2027"
+  },
+  {
+   "name": "Advance Economic Indicators Report (International Trade, Retail, & Wholesale) (November 2026)",
+   "agency": "Census",
+   "datetime_america_new_york": "2026-12-28T08:30:00-05:00",
+   "datetime_utc": "2026-12-28T13:30:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview-2026.html"
+  },
+  {
+   "name": "Metropolitan Area Employment and Unemployment (Monthly)",
+   "agency": "BLS",
+   "datetime_america_new_york": "2026-12-30T10:00:00-05:00",
+   "datetime_utc": "2026-12-30T15:00:00Z",
+   "source_url": "https://www.bls.gov/schedule/news_release/bls.ics"
+  },
+  {
+   "name": "FOMC minutes of December 8-9 meeting",
+   "agency": "Federal Reserve",
+   "datetime_america_new_york": "2026-12-30T14:00:00-05:00",
+   "datetime_utc": "2026-12-30T19:00:00Z",
+   "source_url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+   "derived_from": "Fed page: minutes of regularly scheduled meetings are released three weeks after the decision date (check: Oct 28 2026 meeting minutes Nov 18 2026)",
+   "note": "Minutes date computed from that rule; 14:00 ET assumed."
+  },
+  {
+   "name": "Unemployment Insurance Weekly Claims",
+   "agency": "DOL ETA",
+   "datetime_america_new_york": "2026-12-31T08:30:00-05:00",
+   "datetime_utc": "2026-12-31T13:30:00Z",
+   "source_url": "https://oui.doleta.gov/unemploy/claims_arch.asp",
+   "derived_from": "DOL page: published each Thursday 8:30 AM; listed exceptions only Nov 25 2026, Nov 10 2027, Nov 24 2027"
+  },
+  {
+   "name": "Construction Spending (Construction Put in Place) (November 2026)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-01-04T10:00:00-05:00",
+   "datetime_utc": "2027-01-04T15:00:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "U.S. International Trade in Goods and Services, November 2026",
+   "agency": "BEA",
+   "datetime_america_new_york": "2027-01-07T08:30:00-05:00",
+   "datetime_utc": "2027-01-07T13:30:00Z",
+   "source_url": "https://www.bea.gov/news/schedule/ics/online-calendar-subscription.ics"
+  },
+  {
+   "name": "U.S. International Trade in Goods and Services (November 2026)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-01-07T08:30:00-05:00",
+   "datetime_utc": "2027-01-07T13:30:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "Unemployment Insurance Weekly Claims",
+   "agency": "DOL ETA",
+   "datetime_america_new_york": "2027-01-07T08:30:00-05:00",
+   "datetime_utc": "2027-01-07T13:30:00Z",
+   "source_url": "https://oui.doleta.gov/unemploy/claims_arch.asp",
+   "derived_from": "DOL page: published each Thursday 8:30 AM; listed exceptions only Nov 25 2026, Nov 10 2027, Nov 24 2027"
+  },
+  {
+   "name": "Full Report - Manufacturers' Shipments, Inventories and Orders (November 2026)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-01-07T10:00:00-05:00",
+   "datetime_utc": "2027-01-07T15:00:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "Monthly Wholesale Trade: Sales and Inventories (November 2026)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-01-08T10:00:00-05:00",
+   "datetime_utc": "2027-01-08T15:00:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "Business Formation Statistics (December 2026)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-01-13T10:00:00-05:00",
+   "datetime_utc": "2027-01-13T15:00:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "Unemployment Insurance Weekly Claims",
+   "agency": "DOL ETA",
+   "datetime_america_new_york": "2027-01-14T08:30:00-05:00",
+   "datetime_utc": "2027-01-14T13:30:00Z",
+   "source_url": "https://oui.doleta.gov/unemploy/claims_arch.asp",
+   "derived_from": "DOL page: published each Thursday 8:30 AM; listed exceptions only Nov 25 2026, Nov 10 2027, Nov 24 2027"
+  },
+  {
+   "name": "Advance Monthly Sales for Retail and Food Services (December 2026)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-01-15T08:30:00-05:00",
+   "datetime_utc": "2027-01-15T13:30:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "Manufacturing and Trade: Inventories and Sales (November 2026)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-01-15T10:00:00-05:00",
+   "datetime_utc": "2027-01-15T15:00:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "New Residential Construction (Building Permits, Housing Starts, and Housing Completions) (December 2026)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-01-20T08:30:00-05:00",
+   "datetime_utc": "2027-01-20T13:30:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "Unemployment Insurance Weekly Claims",
+   "agency": "DOL ETA",
+   "datetime_america_new_york": "2027-01-21T08:30:00-05:00",
+   "datetime_utc": "2027-01-21T13:30:00Z",
+   "source_url": "https://oui.doleta.gov/unemploy/claims_arch.asp",
+   "derived_from": "DOL page: published each Thursday 8:30 AM; listed exceptions only Nov 25 2026, Nov 10 2027, Nov 24 2027"
+  },
+  {
+   "name": "Advance Report on Durable Goods--Manufacturers' Shipments, Inventories, and Orders (December 2026)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-01-27T08:30:00-05:00",
+   "datetime_utc": "2027-01-27T13:30:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "Advance Economic Indicators Report (International Trade, Retail, & Wholesale) (December 2026)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-01-27T08:30:00-05:00",
+   "datetime_utc": "2027-01-27T13:30:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "New Residential Sales (December 2026)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-01-27T10:00:00-05:00",
+   "datetime_utc": "2027-01-27T15:00:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "Preliminary U.S. Imports for Consumption of Steel Products (December 2026)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-01-27T10:00:00-05:00",
+   "datetime_utc": "2027-01-27T15:00:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "FOMC meeting decision (statement)",
+   "agency": "Federal Reserve",
+   "datetime_america_new_york": "2027-01-27T14:00:00-05:00",
+   "datetime_utc": "2027-01-27T19:00:00Z",
+   "source_url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+   "note": "Dates are from the Fed page (2027 dates are marked tentative by the Fed). The 14:00 ET statement time is not printed on the page; it is the Fed's usual time."
+  },
+  {
+   "name": "GDP (Advance Estimate), 4th Quarter and Year 2026",
+   "agency": "BEA",
+   "datetime_america_new_york": "2027-01-28T08:30:00-05:00",
+   "datetime_utc": "2027-01-28T13:30:00Z",
+   "source_url": "https://www.bea.gov/news/schedule/ics/online-calendar-subscription.ics"
+  },
+  {
+   "name": "Personal Income and Outlays, December 2026",
+   "agency": "BEA",
+   "datetime_america_new_york": "2027-01-28T08:30:00-05:00",
+   "datetime_utc": "2027-01-28T13:30:00Z",
+   "source_url": "https://www.bea.gov/news/schedule/ics/online-calendar-subscription.ics"
+  },
+  {
+   "name": "Unemployment Insurance Weekly Claims",
+   "agency": "DOL ETA",
+   "datetime_america_new_york": "2027-01-28T08:30:00-05:00",
+   "datetime_utc": "2027-01-28T13:30:00Z",
+   "source_url": "https://oui.doleta.gov/unemploy/claims_arch.asp",
+   "derived_from": "DOL page: published each Thursday 8:30 AM; listed exceptions only Nov 25 2026, Nov 10 2027, Nov 24 2027"
+  },
+  {
+   "name": "Construction Spending (Construction Put in Place) (December 2026)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-02-01T10:00:00-05:00",
+   "datetime_utc": "2027-02-01T15:00:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "Housing Vacancies and Homeownership (Fourth Quarter 2026)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-02-02T10:00:00-05:00",
+   "datetime_utc": "2027-02-02T15:00:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "Full Report - Manufacturers' Shipments, Inventories and Orders (December 2026)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-02-03T10:00:00-05:00",
+   "datetime_utc": "2027-02-03T15:00:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "U.S. International Trade in Goods and Services, December and Annual 2026",
+   "agency": "BEA",
+   "datetime_america_new_york": "2027-02-04T08:30:00-05:00",
+   "datetime_utc": "2027-02-04T13:30:00Z",
+   "source_url": "https://www.bea.gov/news/schedule/ics/online-calendar-subscription.ics"
+  },
+  {
+   "name": "U.S. International Trade in Goods and Services (December 2026)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-02-04T08:30:00-05:00",
+   "datetime_utc": "2027-02-04T13:30:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "Unemployment Insurance Weekly Claims",
+   "agency": "DOL ETA",
+   "datetime_america_new_york": "2027-02-04T08:30:00-05:00",
+   "datetime_utc": "2027-02-04T13:30:00Z",
+   "source_url": "https://oui.doleta.gov/unemploy/claims_arch.asp",
+   "derived_from": "DOL page: published each Thursday 8:30 AM; listed exceptions only Nov 25 2026, Nov 10 2027, Nov 24 2027"
+  },
+  {
+   "name": "Monthly Wholesale Trade: Sales and Inventories (December 2026)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-02-09T10:00:00-05:00",
+   "datetime_utc": "2027-02-09T15:00:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "Business Formation Statistics (January 2027)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-02-10T10:00:00-05:00",
+   "datetime_utc": "2027-02-10T15:00:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "Unemployment Insurance Weekly Claims",
+   "agency": "DOL ETA",
+   "datetime_america_new_york": "2027-02-11T08:30:00-05:00",
+   "datetime_utc": "2027-02-11T13:30:00Z",
+   "source_url": "https://oui.doleta.gov/unemploy/claims_arch.asp",
+   "derived_from": "DOL page: published each Thursday 8:30 AM; listed exceptions only Nov 25 2026, Nov 10 2027, Nov 24 2027"
+  },
+  {
+   "name": "Advance Monthly Sales for Retail and Food Services (January 2027)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-02-17T08:30:00-05:00",
+   "datetime_utc": "2027-02-17T13:30:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "Manufacturing and Trade: Inventories and Sales (December 2026)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-02-17T10:00:00-05:00",
+   "datetime_utc": "2027-02-17T15:00:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "FOMC minutes of January 26-27 meeting",
+   "agency": "Federal Reserve",
+   "datetime_america_new_york": "2027-02-17T14:00:00-05:00",
+   "datetime_utc": "2027-02-17T19:00:00Z",
+   "source_url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+   "derived_from": "Fed page: minutes of regularly scheduled meetings are released three weeks after the decision date (check: Oct 28 2026 meeting minutes Nov 18 2026)",
+   "note": "Minutes date computed from that rule; 14:00 ET assumed."
+  },
+  {
+   "name": "New Residential Construction (Building Permits, Housing Starts, and Housing Completions) (January 2027)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-02-18T08:30:00-05:00",
+   "datetime_utc": "2027-02-18T13:30:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "Unemployment Insurance Weekly Claims",
+   "agency": "DOL ETA",
+   "datetime_america_new_york": "2027-02-18T08:30:00-05:00",
+   "datetime_utc": "2027-02-18T13:30:00Z",
+   "source_url": "https://oui.doleta.gov/unemploy/claims_arch.asp",
+   "derived_from": "DOL page: published each Thursday 8:30 AM; listed exceptions only Nov 25 2026, Nov 10 2027, Nov 24 2027"
+  },
+  {
+   "name": "Advance Services Report (Fourth Quarter 2026)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-02-19T10:00:00-05:00",
+   "datetime_utc": "2027-02-19T15:00:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "New Residential Sales (January 2027)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-02-24T10:00:00-05:00",
+   "datetime_utc": "2027-02-24T15:00:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "Preliminary U.S. Imports for Consumption of Steel Products (January 2027)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-02-24T10:00:00-05:00",
+   "datetime_utc": "2027-02-24T15:00:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "GDP (Second Estimate), 4th Quarter and Year 2026",
+   "agency": "BEA",
+   "datetime_america_new_york": "2027-02-25T08:30:00-05:00",
+   "datetime_utc": "2027-02-25T13:30:00Z",
+   "source_url": "https://www.bea.gov/news/schedule/ics/online-calendar-subscription.ics"
+  },
+  {
+   "name": "Personal Income and Outlays, January 2027",
+   "agency": "BEA",
+   "datetime_america_new_york": "2027-02-25T08:30:00-05:00",
+   "datetime_utc": "2027-02-25T13:30:00Z",
+   "source_url": "https://www.bea.gov/news/schedule/ics/online-calendar-subscription.ics"
+  },
+  {
+   "name": "Advance Report on Durable Goods--Manufacturers' Shipments, Inventories, and Orders (January 2027)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-02-25T08:30:00-05:00",
+   "datetime_utc": "2027-02-25T13:30:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "Unemployment Insurance Weekly Claims",
+   "agency": "DOL ETA",
+   "datetime_america_new_york": "2027-02-25T08:30:00-05:00",
+   "datetime_utc": "2027-02-25T13:30:00Z",
+   "source_url": "https://oui.doleta.gov/unemploy/claims_arch.asp",
+   "derived_from": "DOL page: published each Thursday 8:30 AM; listed exceptions only Nov 25 2026, Nov 10 2027, Nov 24 2027"
+  },
+  {
+   "name": "Advance Economic Indicators Report (International Trade, Retail, & Wholesale) (January 2027)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-02-26T08:30:00-05:00",
+   "datetime_utc": "2027-02-26T13:30:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "Construction Spending (Construction Put in Place) (January 2027)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-03-01T10:00:00-05:00",
+   "datetime_utc": "2027-03-01T15:00:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "Unemployment Insurance Weekly Claims",
+   "agency": "DOL ETA",
+   "datetime_america_new_york": "2027-03-04T08:30:00-05:00",
+   "datetime_utc": "2027-03-04T13:30:00Z",
+   "source_url": "https://oui.doleta.gov/unemploy/claims_arch.asp",
+   "derived_from": "DOL page: published each Thursday 8:30 AM; listed exceptions only Nov 25 2026, Nov 10 2027, Nov 24 2027"
+  },
+  {
+   "name": "Full Report - Manufacturers' Shipments, Inventories and Orders (January 2027)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-03-04T10:00:00-05:00",
+   "datetime_utc": "2027-03-04T15:00:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "U.S. International Trade in Goods and Services, January 2027",
+   "agency": "BEA",
+   "datetime_america_new_york": "2027-03-09T08:30:00-05:00",
+   "datetime_utc": "2027-03-09T13:30:00Z",
+   "source_url": "https://www.bea.gov/news/schedule/ics/online-calendar-subscription.ics"
+  },
+  {
+   "name": "U.S. International Trade in Goods and Services (January 2027)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-03-09T08:30:00-05:00",
+   "datetime_utc": "2027-03-09T13:30:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "Monthly Wholesale Trade: Sales and Inventories (January 2027)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-03-10T10:00:00-05:00",
+   "datetime_utc": "2027-03-10T15:00:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "Unemployment Insurance Weekly Claims",
+   "agency": "DOL ETA",
+   "datetime_america_new_york": "2027-03-11T08:30:00-05:00",
+   "datetime_utc": "2027-03-11T13:30:00Z",
+   "source_url": "https://oui.doleta.gov/unemploy/claims_arch.asp",
+   "derived_from": "DOL page: published each Thursday 8:30 AM; listed exceptions only Nov 25 2026, Nov 10 2027, Nov 24 2027"
+  },
+  {
+   "name": "Quarterly Services Survey (Fourth Quarter 2026)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-03-11T10:00:00-05:00",
+   "datetime_utc": "2027-03-11T15:00:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "Business Formation Statistics (February 2027)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-03-12T10:00:00-05:00",
+   "datetime_utc": "2027-03-12T15:00:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "Advance Monthly Sales for Retail and Food Services (February 2027)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-03-16T08:30:00-04:00",
+   "datetime_utc": "2027-03-16T12:30:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "Manufacturing and Trade: Inventories and Sales (January 2027)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-03-16T10:00:00-04:00",
+   "datetime_utc": "2027-03-16T14:00:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "New Residential Construction (Building Permits, Housing Starts, and Housing Completions) (February 2027)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-03-17T08:30:00-04:00",
+   "datetime_utc": "2027-03-17T12:30:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "FOMC meeting decision (statement)",
+   "agency": "Federal Reserve",
+   "datetime_america_new_york": "2027-03-17T14:00:00-04:00",
+   "datetime_utc": "2027-03-17T18:00:00Z",
+   "source_url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+   "note": "Dates are from the Fed page (2027 dates are marked tentative by the Fed). The 14:00 ET statement time is not printed on the page; it is the Fed's usual time."
+  },
+  {
+   "name": "Unemployment Insurance Weekly Claims",
+   "agency": "DOL ETA",
+   "datetime_america_new_york": "2027-03-18T08:30:00-04:00",
+   "datetime_utc": "2027-03-18T12:30:00Z",
+   "source_url": "https://oui.doleta.gov/unemploy/claims_arch.asp",
+   "derived_from": "DOL page: published each Thursday 8:30 AM; listed exceptions only Nov 25 2026, Nov 10 2027, Nov 24 2027"
+  },
+  {
+   "name": "Quarterly Financial Report--Manufacturing, Mining, Wholesale Trade, and Selected Service Industries (Fourth Quarter 2026)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-03-22T10:00:00-04:00",
+   "datetime_utc": "2027-03-22T14:00:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "Quarterly Financial Report--Retail Trade (Fourth Quarter 2026)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-03-22T10:00:00-04:00",
+   "datetime_utc": "2027-03-22T14:00:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "New Residential Sales (February 2027)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-03-23T10:00:00-04:00",
+   "datetime_utc": "2027-03-23T14:00:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "Preliminary U.S. Imports for Consumption of Steel Products (February 2027)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-03-23T10:00:00-04:00",
+   "datetime_utc": "2027-03-23T14:00:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "U.S. International Transactions and Investment Position, 4th Quarter and Year 2026",
+   "agency": "BEA",
+   "datetime_america_new_york": "2027-03-24T08:30:00-04:00",
+   "datetime_utc": "2027-03-24T12:30:00Z",
+   "source_url": "https://www.bea.gov/news/schedule/ics/online-calendar-subscription.ics"
+  },
+  {
+   "name": "Advance Report on Durable Goods--Manufacturers' Shipments, Inventories, and Orders (February 2027)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-03-25T08:30:00-04:00",
+   "datetime_utc": "2027-03-25T12:30:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "Unemployment Insurance Weekly Claims",
+   "agency": "DOL ETA",
+   "datetime_america_new_york": "2027-03-25T08:30:00-04:00",
+   "datetime_utc": "2027-03-25T12:30:00Z",
+   "source_url": "https://oui.doleta.gov/unemploy/claims_arch.asp",
+   "derived_from": "DOL page: published each Thursday 8:30 AM; listed exceptions only Nov 25 2026, Nov 10 2027, Nov 24 2027"
+  },
+  {
+   "name": "Advance Economic Indicators Report (International Trade, Retail, & Wholesale) (February 2027)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-03-26T08:30:00-04:00",
+   "datetime_utc": "2027-03-26T12:30:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "GDP (Third Estimate), Industries, Corporate Profits, State GDP, and State Personal Income, 4th Quarter and Year 2026",
+   "agency": "BEA",
+   "datetime_america_new_york": "2027-03-31T08:30:00-04:00",
+   "datetime_utc": "2027-03-31T12:30:00Z",
+   "source_url": "https://www.bea.gov/news/schedule/ics/online-calendar-subscription.ics"
+  },
+  {
+   "name": "Personal Income and Outlays, February 2027",
+   "agency": "BEA",
+   "datetime_america_new_york": "2027-03-31T08:30:00-04:00",
+   "datetime_utc": "2027-03-31T12:30:00Z",
+   "source_url": "https://www.bea.gov/news/schedule/ics/online-calendar-subscription.ics"
+  },
+  {
+   "name": "Unemployment Insurance Weekly Claims",
+   "agency": "DOL ETA",
+   "datetime_america_new_york": "2027-04-01T08:30:00-04:00",
+   "datetime_utc": "2027-04-01T12:30:00Z",
+   "source_url": "https://oui.doleta.gov/unemploy/claims_arch.asp",
+   "derived_from": "DOL page: published each Thursday 8:30 AM; listed exceptions only Nov 25 2026, Nov 10 2027, Nov 24 2027"
+  },
+  {
+   "name": "Construction Spending (Construction Put in Place) (February 2027)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-04-01T10:00:00-04:00",
+   "datetime_utc": "2027-04-01T14:00:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "Full Report - Manufacturers' Shipments, Inventories and Orders (February 2027)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-04-02T10:00:00-04:00",
+   "datetime_utc": "2027-04-02T14:00:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "U.S. International Trade in Goods and Services, February 2027",
+   "agency": "BEA",
+   "datetime_america_new_york": "2027-04-06T08:30:00-04:00",
+   "datetime_utc": "2027-04-06T12:30:00Z",
+   "source_url": "https://www.bea.gov/news/schedule/ics/online-calendar-subscription.ics"
+  },
+  {
+   "name": "U.S. International Trade in Goods and Services (February 2027)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-04-06T08:30:00-04:00",
+   "datetime_utc": "2027-04-06T12:30:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "FOMC minutes of March 16-17 meeting",
+   "agency": "Federal Reserve",
+   "datetime_america_new_york": "2027-04-07T14:00:00-04:00",
+   "datetime_utc": "2027-04-07T18:00:00Z",
+   "source_url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+   "derived_from": "Fed page: minutes of regularly scheduled meetings are released three weeks after the decision date (check: Oct 28 2026 meeting minutes Nov 18 2026)",
+   "note": "Minutes date computed from that rule; 14:00 ET assumed."
+  },
+  {
+   "name": "Unemployment Insurance Weekly Claims",
+   "agency": "DOL ETA",
+   "datetime_america_new_york": "2027-04-08T08:30:00-04:00",
+   "datetime_utc": "2027-04-08T12:30:00Z",
+   "source_url": "https://oui.doleta.gov/unemploy/claims_arch.asp",
+   "derived_from": "DOL page: published each Thursday 8:30 AM; listed exceptions only Nov 25 2026, Nov 10 2027, Nov 24 2027"
+  },
+  {
+   "name": "Monthly Wholesale Trade: Sales and Inventories (February 2027)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-04-08T10:00:00-04:00",
+   "datetime_utc": "2027-04-08T14:00:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "Business Formation Statistics (March 2027)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-04-14T10:00:00-04:00",
+   "datetime_utc": "2027-04-14T14:00:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "Unemployment Insurance Weekly Claims",
+   "agency": "DOL ETA",
+   "datetime_america_new_york": "2027-04-15T08:30:00-04:00",
+   "datetime_utc": "2027-04-15T12:30:00Z",
+   "source_url": "https://oui.doleta.gov/unemploy/claims_arch.asp",
+   "derived_from": "DOL page: published each Thursday 8:30 AM; listed exceptions only Nov 25 2026, Nov 10 2027, Nov 24 2027"
+  },
+  {
+   "name": "Advance Monthly Sales for Retail and Food Services (March 2027)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-04-16T08:30:00-04:00",
+   "datetime_utc": "2027-04-16T12:30:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "Manufacturing and Trade: Inventories and Sales (February 2027)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-04-16T10:00:00-04:00",
+   "datetime_utc": "2027-04-16T14:00:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "New Residential Construction (Building Permits, Housing Starts, and Housing Completions) (March 2027)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-04-20T08:30:00-04:00",
+   "datetime_utc": "2027-04-20T12:30:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "Unemployment Insurance Weekly Claims",
+   "agency": "DOL ETA",
+   "datetime_america_new_york": "2027-04-22T08:30:00-04:00",
+   "datetime_utc": "2027-04-22T12:30:00Z",
+   "source_url": "https://oui.doleta.gov/unemploy/claims_arch.asp",
+   "derived_from": "DOL page: published each Thursday 8:30 AM; listed exceptions only Nov 25 2026, Nov 10 2027, Nov 24 2027"
+  },
+  {
+   "name": "New Residential Sales (March 2027)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-04-23T10:00:00-04:00",
+   "datetime_utc": "2027-04-23T14:00:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "Preliminary U.S. Imports for Consumption of Steel Products (March 2027)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-04-23T10:00:00-04:00",
+   "datetime_utc": "2027-04-23T14:00:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "Advance Report on Durable Goods--Manufacturers' Shipments, Inventories, and Orders (March 2027)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-04-27T08:30:00-04:00",
+   "datetime_utc": "2027-04-27T12:30:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "Housing Vacancies and Homeownership (First Quarter 2027)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-04-27T10:00:00-04:00",
+   "datetime_utc": "2027-04-27T14:00:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "Advance Economic Indicators Report (International Trade, Retail, & Wholesale) (March 2027)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-04-28T08:30:00-04:00",
+   "datetime_utc": "2027-04-28T12:30:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "FOMC meeting decision (statement)",
+   "agency": "Federal Reserve",
+   "datetime_america_new_york": "2027-04-28T14:00:00-04:00",
+   "datetime_utc": "2027-04-28T18:00:00Z",
+   "source_url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+   "note": "Dates are from the Fed page (2027 dates are marked tentative by the Fed). The 14:00 ET statement time is not printed on the page; it is the Fed's usual time."
+  },
+  {
+   "name": "GDP (Advance Estimate), 1st Quarter 2027",
+   "agency": "BEA",
+   "datetime_america_new_york": "2027-04-29T08:30:00-04:00",
+   "datetime_utc": "2027-04-29T12:30:00Z",
+   "source_url": "https://www.bea.gov/news/schedule/ics/online-calendar-subscription.ics"
+  },
+  {
+   "name": "Personal Income and Outlays, March 2027",
+   "agency": "BEA",
+   "datetime_america_new_york": "2027-04-29T08:30:00-04:00",
+   "datetime_utc": "2027-04-29T12:30:00Z",
+   "source_url": "https://www.bea.gov/news/schedule/ics/online-calendar-subscription.ics"
+  },
+  {
+   "name": "Unemployment Insurance Weekly Claims",
+   "agency": "DOL ETA",
+   "datetime_america_new_york": "2027-04-29T08:30:00-04:00",
+   "datetime_utc": "2027-04-29T12:30:00Z",
+   "source_url": "https://oui.doleta.gov/unemploy/claims_arch.asp",
+   "derived_from": "DOL page: published each Thursday 8:30 AM; listed exceptions only Nov 25 2026, Nov 10 2027, Nov 24 2027"
+  },
+  {
+   "name": "Activities of U.S. Affiliates of Foreign Multinational Enterprises, 2025",
+   "agency": "BEA",
+   "datetime_america_new_york": "2027-04-30T08:30:00-04:00",
+   "datetime_utc": "2027-04-30T12:30:00Z",
+   "source_url": "https://www.bea.gov/news/schedule/ics/online-calendar-subscription.ics"
+  },
+  {
+   "name": "Construction Spending (Construction Put in Place) (March 2027)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-05-03T10:00:00-04:00",
+   "datetime_utc": "2027-05-03T14:00:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "Full Report - Manufacturers' Shipments, Inventories and Orders (March 2027)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-05-04T10:00:00-04:00",
+   "datetime_utc": "2027-05-04T14:00:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "U.S. International Trade in Goods and Services, March 2027",
+   "agency": "BEA",
+   "datetime_america_new_york": "2027-05-05T08:30:00-04:00",
+   "datetime_utc": "2027-05-05T12:30:00Z",
+   "source_url": "https://www.bea.gov/news/schedule/ics/online-calendar-subscription.ics"
+  },
+  {
+   "name": "U.S. International Trade in Goods and Services (March 2027)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-05-05T08:30:00-04:00",
+   "datetime_utc": "2027-05-05T12:30:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "Unemployment Insurance Weekly Claims",
+   "agency": "DOL ETA",
+   "datetime_america_new_york": "2027-05-06T08:30:00-04:00",
+   "datetime_utc": "2027-05-06T12:30:00Z",
+   "source_url": "https://oui.doleta.gov/unemploy/claims_arch.asp",
+   "derived_from": "DOL page: published each Thursday 8:30 AM; listed exceptions only Nov 25 2026, Nov 10 2027, Nov 24 2027"
+  },
+  {
+   "name": "Monthly Wholesale Trade: Sales and Inventories (March 2027)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-05-10T10:00:00-04:00",
+   "datetime_utc": "2027-05-10T14:00:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "Business Formation Statistics (April 2027)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-05-12T10:00:00-04:00",
+   "datetime_utc": "2027-05-12T14:00:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "Unemployment Insurance Weekly Claims",
+   "agency": "DOL ETA",
+   "datetime_america_new_york": "2027-05-13T08:30:00-04:00",
+   "datetime_utc": "2027-05-13T12:30:00Z",
+   "source_url": "https://oui.doleta.gov/unemploy/claims_arch.asp",
+   "derived_from": "DOL page: published each Thursday 8:30 AM; listed exceptions only Nov 25 2026, Nov 10 2027, Nov 24 2027"
+  },
+  {
+   "name": "Advance Monthly Sales for Retail and Food Services (April 2027)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-05-14T08:30:00-04:00",
+   "datetime_utc": "2027-05-14T12:30:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "Manufacturing and Trade: Inventories and Sales (March 2027)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-05-14T10:00:00-04:00",
+   "datetime_utc": "2027-05-14T14:00:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "New Residential Construction (Building Permits, Housing Starts, and Housing Completions) (April 2027)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-05-18T08:30:00-04:00",
+   "datetime_utc": "2027-05-18T12:30:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "FOMC minutes of April 27-28 meeting",
+   "agency": "Federal Reserve",
+   "datetime_america_new_york": "2027-05-19T14:00:00-04:00",
+   "datetime_utc": "2027-05-19T18:00:00Z",
+   "source_url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+   "derived_from": "Fed page: minutes of regularly scheduled meetings are released three weeks after the decision date (check: Oct 28 2026 meeting minutes Nov 18 2026)",
+   "note": "Minutes date computed from that rule; 14:00 ET assumed."
+  },
+  {
+   "name": "Unemployment Insurance Weekly Claims",
+   "agency": "DOL ETA",
+   "datetime_america_new_york": "2027-05-20T08:30:00-04:00",
+   "datetime_utc": "2027-05-20T12:30:00Z",
+   "source_url": "https://oui.doleta.gov/unemploy/claims_arch.asp",
+   "derived_from": "DOL page: published each Thursday 8:30 AM; listed exceptions only Nov 25 2026, Nov 10 2027, Nov 24 2027"
+  },
+  {
+   "name": "Advance Services Report (First Quarter 2027)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-05-20T10:00:00-04:00",
+   "datetime_utc": "2027-05-20T14:00:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "New Residential Sales (April 2027)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-05-25T10:00:00-04:00",
+   "datetime_utc": "2027-05-25T14:00:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "Preliminary U.S. Imports for Consumption of Steel Products (April 2027)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-05-25T10:00:00-04:00",
+   "datetime_utc": "2027-05-25T14:00:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "GDP (Second Estimate) and Corporate Profits, 1st Quarter 2027",
+   "agency": "BEA",
+   "datetime_america_new_york": "2027-05-27T08:30:00-04:00",
+   "datetime_utc": "2027-05-27T12:30:00Z",
+   "source_url": "https://www.bea.gov/news/schedule/ics/online-calendar-subscription.ics"
+  },
+  {
+   "name": "Personal Income and Outlays, April 2027",
+   "agency": "BEA",
+   "datetime_america_new_york": "2027-05-27T08:30:00-04:00",
+   "datetime_utc": "2027-05-27T12:30:00Z",
+   "source_url": "https://www.bea.gov/news/schedule/ics/online-calendar-subscription.ics"
+  },
+  {
+   "name": "Advance Report on Durable Goods--Manufacturers' Shipments, Inventories, and Orders (April 2027)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-05-27T08:30:00-04:00",
+   "datetime_utc": "2027-05-27T12:30:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "Unemployment Insurance Weekly Claims",
+   "agency": "DOL ETA",
+   "datetime_america_new_york": "2027-05-27T08:30:00-04:00",
+   "datetime_utc": "2027-05-27T12:30:00Z",
+   "source_url": "https://oui.doleta.gov/unemploy/claims_arch.asp",
+   "derived_from": "DOL page: published each Thursday 8:30 AM; listed exceptions only Nov 25 2026, Nov 10 2027, Nov 24 2027"
+  },
+  {
+   "name": "Advance Economic Indicators Report (International Trade, Retail, & Wholesale) (April 2027)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-05-28T08:30:00-04:00",
+   "datetime_utc": "2027-05-28T12:30:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "Construction Spending (Construction Put in Place) (April 2027)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-06-01T10:00:00-04:00",
+   "datetime_utc": "2027-06-01T14:00:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "Unemployment Insurance Weekly Claims",
+   "agency": "DOL ETA",
+   "datetime_america_new_york": "2027-06-03T08:30:00-04:00",
+   "datetime_utc": "2027-06-03T12:30:00Z",
+   "source_url": "https://oui.doleta.gov/unemploy/claims_arch.asp",
+   "derived_from": "DOL page: published each Thursday 8:30 AM; listed exceptions only Nov 25 2026, Nov 10 2027, Nov 24 2027"
+  },
+  {
+   "name": "Full Report - Manufacturers' Shipments, Inventories and Orders (April 2027)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-06-03T10:00:00-04:00",
+   "datetime_utc": "2027-06-03T14:00:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "Quarterly Financial Report--Manufacturing, Mining, Wholesale Trade, and Selected Service Industries (First Quarter 2027)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-06-08T10:00:00-04:00",
+   "datetime_utc": "2027-06-08T14:00:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "Quarterly Financial Report--Retail Trade (First Quarter 2027)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-06-08T10:00:00-04:00",
+   "datetime_utc": "2027-06-08T14:00:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "U.S. International Trade in Goods and Services, April 2027 and Annual Update",
+   "agency": "BEA",
+   "datetime_america_new_york": "2027-06-09T08:30:00-04:00",
+   "datetime_utc": "2027-06-09T12:30:00Z",
+   "source_url": "https://www.bea.gov/news/schedule/ics/online-calendar-subscription.ics"
+  },
+  {
+   "name": "U.S. International Trade in Goods and Services (April 2027)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-06-09T08:30:00-04:00",
+   "datetime_utc": "2027-06-09T12:30:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "Monthly Wholesale Trade: Sales and Inventories (April 2027)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-06-09T10:00:00-04:00",
+   "datetime_utc": "2027-06-09T14:00:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "FOMC meeting decision (statement)",
+   "agency": "Federal Reserve",
+   "datetime_america_new_york": "2027-06-09T14:00:00-04:00",
+   "datetime_utc": "2027-06-09T18:00:00Z",
+   "source_url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+   "note": "Dates are from the Fed page (2027 dates are marked tentative by the Fed). The 14:00 ET statement time is not printed on the page; it is the Fed's usual time."
+  },
+  {
+   "name": "New Foreign Direct Investment in the United States, 2026",
+   "agency": "BEA",
+   "datetime_america_new_york": "2027-06-10T08:30:00-04:00",
+   "datetime_utc": "2027-06-10T12:30:00Z",
+   "source_url": "https://www.bea.gov/news/schedule/ics/online-calendar-subscription.ics"
+  },
+  {
+   "name": "Unemployment Insurance Weekly Claims",
+   "agency": "DOL ETA",
+   "datetime_america_new_york": "2027-06-10T08:30:00-04:00",
+   "datetime_utc": "2027-06-10T12:30:00Z",
+   "source_url": "https://oui.doleta.gov/unemploy/claims_arch.asp",
+   "derived_from": "DOL page: published each Thursday 8:30 AM; listed exceptions only Nov 25 2026, Nov 10 2027, Nov 24 2027"
+  },
+  {
+   "name": "Quarterly Services Survey (First Quarter 2027)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-06-10T10:00:00-04:00",
+   "datetime_utc": "2027-06-10T14:00:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "Business Formation Statistics (May 2027)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-06-11T10:00:00-04:00",
+   "datetime_utc": "2027-06-11T14:00:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "Advance Monthly Sales for Retail and Food Services (May 2027)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-06-16T08:30:00-04:00",
+   "datetime_utc": "2027-06-16T12:30:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "Manufacturing and Trade: Inventories and Sales (April 2027)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-06-16T10:00:00-04:00",
+   "datetime_utc": "2027-06-16T14:00:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "New Residential Construction (Building Permits, Housing Starts, and Housing Completions) (May 2027)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-06-17T08:30:00-04:00",
+   "datetime_utc": "2027-06-17T12:30:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "Unemployment Insurance Weekly Claims",
+   "agency": "DOL ETA",
+   "datetime_america_new_york": "2027-06-17T08:30:00-04:00",
+   "datetime_utc": "2027-06-17T12:30:00Z",
+   "source_url": "https://oui.doleta.gov/unemploy/claims_arch.asp",
+   "derived_from": "DOL page: published each Thursday 8:30 AM; listed exceptions only Nov 25 2026, Nov 10 2027, Nov 24 2027"
+  },
+  {
+   "name": "U.S. International Transactions and Investment Position, 1st Quarter 2027 and Annual Update",
+   "agency": "BEA",
+   "datetime_america_new_york": "2027-06-24T08:30:00-04:00",
+   "datetime_utc": "2027-06-24T12:30:00Z",
+   "source_url": "https://www.bea.gov/news/schedule/ics/online-calendar-subscription.ics"
+  },
+  {
+   "name": "Unemployment Insurance Weekly Claims",
+   "agency": "DOL ETA",
+   "datetime_america_new_york": "2027-06-24T08:30:00-04:00",
+   "datetime_utc": "2027-06-24T12:30:00Z",
+   "source_url": "https://oui.doleta.gov/unemploy/claims_arch.asp",
+   "derived_from": "DOL page: published each Thursday 8:30 AM; listed exceptions only Nov 25 2026, Nov 10 2027, Nov 24 2027"
+  },
+  {
+   "name": "New Residential Sales (May 2027)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-06-24T10:00:00-04:00",
+   "datetime_utc": "2027-06-24T14:00:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "Preliminary U.S. Imports for Consumption of Steel Products (May 2027)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-06-24T10:00:00-04:00",
+   "datetime_utc": "2027-06-24T14:00:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "GDP (Third Estimate), Industries, Corporate Profits, State GDP, and State Personal Income, 1st Quarter 2027",
+   "agency": "BEA",
+   "datetime_america_new_york": "2027-06-25T08:30:00-04:00",
+   "datetime_utc": "2027-06-25T12:30:00Z",
+   "source_url": "https://www.bea.gov/news/schedule/ics/online-calendar-subscription.ics"
+  },
+  {
+   "name": "Personal Income and Outlays, May 2027",
+   "agency": "BEA",
+   "datetime_america_new_york": "2027-06-25T08:30:00-04:00",
+   "datetime_utc": "2027-06-25T12:30:00Z",
+   "source_url": "https://www.bea.gov/news/schedule/ics/online-calendar-subscription.ics"
+  },
+  {
+   "name": "Advance Report on Durable Goods--Manufacturers' Shipments, Inventories, and Orders (May 2027)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-06-25T08:30:00-04:00",
+   "datetime_utc": "2027-06-25T12:30:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "Advance Economic Indicators Report (International Trade, Retail, & Wholesale) (May 2027)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-06-28T08:30:00-04:00",
+   "datetime_utc": "2027-06-28T12:30:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "FOMC minutes of June 8-9 meeting",
+   "agency": "Federal Reserve",
+   "datetime_america_new_york": "2027-06-30T14:00:00-04:00",
+   "datetime_utc": "2027-06-30T18:00:00Z",
+   "source_url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+   "derived_from": "Fed page: minutes of regularly scheduled meetings are released three weeks after the decision date (check: Oct 28 2026 meeting minutes Nov 18 2026)",
+   "note": "Minutes date computed from that rule; 14:00 ET assumed."
+  },
+  {
+   "name": "Unemployment Insurance Weekly Claims",
+   "agency": "DOL ETA",
+   "datetime_america_new_york": "2027-07-01T08:30:00-04:00",
+   "datetime_utc": "2027-07-01T12:30:00Z",
+   "source_url": "https://oui.doleta.gov/unemploy/claims_arch.asp",
+   "derived_from": "DOL page: published each Thursday 8:30 AM; listed exceptions only Nov 25 2026, Nov 10 2027, Nov 24 2027"
+  },
+  {
+   "name": "Construction Spending (Construction Put in Place) (May 2027)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-07-01T10:00:00-04:00",
+   "datetime_utc": "2027-07-01T14:00:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "Full Report - Manufacturers' Shipments, Inventories and Orders (May 2027)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-07-02T10:00:00-04:00",
+   "datetime_utc": "2027-07-02T14:00:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "U.S. International Trade in Goods and Services, May 2027",
+   "agency": "BEA",
+   "datetime_america_new_york": "2027-07-07T08:30:00-04:00",
+   "datetime_utc": "2027-07-07T12:30:00Z",
+   "source_url": "https://www.bea.gov/news/schedule/ics/online-calendar-subscription.ics"
+  },
+  {
+   "name": "U.S. International Trade in Goods and Services (May 2027)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-07-07T08:30:00-04:00",
+   "datetime_utc": "2027-07-07T12:30:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "U.S. Trade in Services, Expanded Detail, 2026\\; Services Supplied Through Affiliates, 2025",
+   "agency": "BEA",
+   "datetime_america_new_york": "2027-07-07T10:00:00-04:00",
+   "datetime_utc": "2027-07-07T14:00:00Z",
+   "source_url": "https://www.bea.gov/news/schedule/ics/online-calendar-subscription.ics"
+  },
+  {
+   "name": "Unemployment Insurance Weekly Claims",
+   "agency": "DOL ETA",
+   "datetime_america_new_york": "2027-07-08T08:30:00-04:00",
+   "datetime_utc": "2027-07-08T12:30:00Z",
+   "source_url": "https://oui.doleta.gov/unemploy/claims_arch.asp",
+   "derived_from": "DOL page: published each Thursday 8:30 AM; listed exceptions only Nov 25 2026, Nov 10 2027, Nov 24 2027"
+  },
+  {
+   "name": "Monthly Wholesale Trade: Sales and Inventories (May 2027)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-07-09T10:00:00-04:00",
+   "datetime_utc": "2027-07-09T14:00:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "Unemployment Insurance Weekly Claims",
+   "agency": "DOL ETA",
+   "datetime_america_new_york": "2027-07-15T08:30:00-04:00",
+   "datetime_utc": "2027-07-15T12:30:00Z",
+   "source_url": "https://oui.doleta.gov/unemploy/claims_arch.asp",
+   "derived_from": "DOL page: published each Thursday 8:30 AM; listed exceptions only Nov 25 2026, Nov 10 2027, Nov 24 2027"
+  },
+  {
+   "name": "Business Formation Statistics (June 2027)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-07-15T10:00:00-04:00",
+   "datetime_utc": "2027-07-15T14:00:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "Advance Monthly Sales for Retail and Food Services (June 2027)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-07-16T08:30:00-04:00",
+   "datetime_utc": "2027-07-16T12:30:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "Manufacturing and Trade: Inventories and Sales (May 2027)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-07-16T10:00:00-04:00",
+   "datetime_utc": "2027-07-16T14:00:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "Direct Investment by Country and Industry, 2026",
+   "agency": "BEA",
+   "datetime_america_new_york": "2027-07-20T08:30:00-04:00",
+   "datetime_utc": "2027-07-20T12:30:00Z",
+   "source_url": "https://www.bea.gov/news/schedule/ics/online-calendar-subscription.ics"
+  },
+  {
+   "name": "New Residential Construction (Building Permits, Housing Starts, and Housing Completions) (June 2027)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-07-20T08:30:00-04:00",
+   "datetime_utc": "2027-07-20T12:30:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "Unemployment Insurance Weekly Claims",
+   "agency": "DOL ETA",
+   "datetime_america_new_york": "2027-07-22T08:30:00-04:00",
+   "datetime_utc": "2027-07-22T12:30:00Z",
+   "source_url": "https://oui.doleta.gov/unemploy/claims_arch.asp",
+   "derived_from": "DOL page: published each Thursday 8:30 AM; listed exceptions only Nov 25 2026, Nov 10 2027, Nov 24 2027"
+  },
+  {
+   "name": "New Residential Sales (June 2027)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-07-26T10:00:00-04:00",
+   "datetime_utc": "2027-07-26T14:00:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "Preliminary U.S. Imports for Consumption of Steel Products (June 2027)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-07-26T10:00:00-04:00",
+   "datetime_utc": "2027-07-26T14:00:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "Housing Vacancies and Homeownership (Second Quarter 2027)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-07-27T10:00:00-04:00",
+   "datetime_utc": "2027-07-27T14:00:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "Advance Report on Durable Goods--Manufacturers' Shipments, Inventories, and Orders (June 2027)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-07-28T08:30:00-04:00",
+   "datetime_utc": "2027-07-28T12:30:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "Advance Economic Indicators Report (International Trade, Retail, & Wholesale) (June 2027)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-07-28T08:30:00-04:00",
+   "datetime_utc": "2027-07-28T12:30:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "FOMC meeting decision (statement)",
+   "agency": "Federal Reserve",
+   "datetime_america_new_york": "2027-07-28T14:00:00-04:00",
+   "datetime_utc": "2027-07-28T18:00:00Z",
+   "source_url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+   "note": "Dates are from the Fed page (2027 dates are marked tentative by the Fed). The 14:00 ET statement time is not printed on the page; it is the Fed's usual time."
+  },
+  {
+   "name": "GDP (Advance Estimate), 2nd Quarter 2027",
+   "agency": "BEA",
+   "datetime_america_new_york": "2027-07-29T08:30:00-04:00",
+   "datetime_utc": "2027-07-29T12:30:00Z",
+   "source_url": "https://www.bea.gov/news/schedule/ics/online-calendar-subscription.ics"
+  },
+  {
+   "name": "Personal Income and Outlays, June 2027",
+   "agency": "BEA",
+   "datetime_america_new_york": "2027-07-29T08:30:00-04:00",
+   "datetime_utc": "2027-07-29T12:30:00Z",
+   "source_url": "https://www.bea.gov/news/schedule/ics/online-calendar-subscription.ics"
+  },
+  {
+   "name": "Unemployment Insurance Weekly Claims",
+   "agency": "DOL ETA",
+   "datetime_america_new_york": "2027-07-29T08:30:00-04:00",
+   "datetime_utc": "2027-07-29T12:30:00Z",
+   "source_url": "https://oui.doleta.gov/unemploy/claims_arch.asp",
+   "derived_from": "DOL page: published each Thursday 8:30 AM; listed exceptions only Nov 25 2026, Nov 10 2027, Nov 24 2027"
+  },
+  {
+   "name": "Construction Spending (Construction Put in Place) (June 2027)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-08-02T10:00:00-04:00",
+   "datetime_utc": "2027-08-02T14:00:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "Full Report - Manufacturers' Shipments, Inventories and Orders (June 2027)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-08-03T10:00:00-04:00",
+   "datetime_utc": "2027-08-03T14:00:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "U.S. International Trade in Goods and Services, June 2027",
+   "agency": "BEA",
+   "datetime_america_new_york": "2027-08-05T08:30:00-04:00",
+   "datetime_utc": "2027-08-05T12:30:00Z",
+   "source_url": "https://www.bea.gov/news/schedule/ics/online-calendar-subscription.ics"
+  },
+  {
+   "name": "U.S. International Trade in Goods and Services (June 2027)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-08-05T08:30:00-04:00",
+   "datetime_utc": "2027-08-05T12:30:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "Unemployment Insurance Weekly Claims",
+   "agency": "DOL ETA",
+   "datetime_america_new_york": "2027-08-05T08:30:00-04:00",
+   "datetime_utc": "2027-08-05T12:30:00Z",
+   "source_url": "https://oui.doleta.gov/unemploy/claims_arch.asp",
+   "derived_from": "DOL page: published each Thursday 8:30 AM; listed exceptions only Nov 25 2026, Nov 10 2027, Nov 24 2027"
+  },
+  {
+   "name": "Monthly Wholesale Trade: Sales and Inventories (June 2027)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-08-09T10:00:00-04:00",
+   "datetime_utc": "2027-08-09T14:00:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "Business Formation Statistics (July 2027)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-08-11T10:00:00-04:00",
+   "datetime_utc": "2027-08-11T14:00:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "Unemployment Insurance Weekly Claims",
+   "agency": "DOL ETA",
+   "datetime_america_new_york": "2027-08-12T08:30:00-04:00",
+   "datetime_utc": "2027-08-12T12:30:00Z",
+   "source_url": "https://oui.doleta.gov/unemploy/claims_arch.asp",
+   "derived_from": "DOL page: published each Thursday 8:30 AM; listed exceptions only Nov 25 2026, Nov 10 2027, Nov 24 2027"
+  },
+  {
+   "name": "Advance Monthly Sales for Retail and Food Services (July 2027)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-08-16T08:30:00-04:00",
+   "datetime_utc": "2027-08-16T12:30:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "Manufacturing and Trade: Inventories and Sales (June 2027)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-08-16T10:00:00-04:00",
+   "datetime_utc": "2027-08-16T14:00:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "New Residential Construction (Building Permits, Housing Starts, and Housing Completions) (July 2027)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-08-17T08:30:00-04:00",
+   "datetime_utc": "2027-08-17T12:30:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "FOMC minutes of July 27-28 meeting",
+   "agency": "Federal Reserve",
+   "datetime_america_new_york": "2027-08-18T14:00:00-04:00",
+   "datetime_utc": "2027-08-18T18:00:00Z",
+   "source_url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+   "derived_from": "Fed page: minutes of regularly scheduled meetings are released three weeks after the decision date (check: Oct 28 2026 meeting minutes Nov 18 2026)",
+   "note": "Minutes date computed from that rule; 14:00 ET assumed."
+  },
+  {
+   "name": "Unemployment Insurance Weekly Claims",
+   "agency": "DOL ETA",
+   "datetime_america_new_york": "2027-08-19T08:30:00-04:00",
+   "datetime_utc": "2027-08-19T12:30:00Z",
+   "source_url": "https://oui.doleta.gov/unemploy/claims_arch.asp",
+   "derived_from": "DOL page: published each Thursday 8:30 AM; listed exceptions only Nov 25 2026, Nov 10 2027, Nov 24 2027"
+  },
+  {
+   "name": "Advance Services Report (Second Quarter 2027)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-08-19T10:00:00-04:00",
+   "datetime_utc": "2027-08-19T14:00:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "Activities of U.S. Multinational Enterprises, 2025",
+   "agency": "BEA",
+   "datetime_america_new_york": "2027-08-20T08:30:00-04:00",
+   "datetime_utc": "2027-08-20T12:30:00Z",
+   "source_url": "https://www.bea.gov/news/schedule/ics/online-calendar-subscription.ics"
+  },
+  {
+   "name": "New Residential Sales (July 2027)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-08-24T10:00:00-04:00",
+   "datetime_utc": "2027-08-24T14:00:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "Preliminary U.S. Imports for Consumption of Steel Products (July 2027)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-08-24T10:00:00-04:00",
+   "datetime_utc": "2027-08-24T14:00:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "GDP (Second Estimate) and Corporate Profits, 2nd Quarter 2027",
+   "agency": "BEA",
+   "datetime_america_new_york": "2027-08-25T08:30:00-04:00",
+   "datetime_utc": "2027-08-25T12:30:00Z",
+   "source_url": "https://www.bea.gov/news/schedule/ics/online-calendar-subscription.ics"
+  },
+  {
+   "name": "Personal Income and Outlays, July 2027",
+   "agency": "BEA",
+   "datetime_america_new_york": "2027-08-25T08:30:00-04:00",
+   "datetime_utc": "2027-08-25T12:30:00Z",
+   "source_url": "https://www.bea.gov/news/schedule/ics/online-calendar-subscription.ics"
+  },
+  {
+   "name": "Advance Report on Durable Goods--Manufacturers' Shipments, Inventories, and Orders (July 2027)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-08-25T08:30:00-04:00",
+   "datetime_utc": "2027-08-25T12:30:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "Unemployment Insurance Weekly Claims",
+   "agency": "DOL ETA",
+   "datetime_america_new_york": "2027-08-26T08:30:00-04:00",
+   "datetime_utc": "2027-08-26T12:30:00Z",
+   "source_url": "https://oui.doleta.gov/unemploy/claims_arch.asp",
+   "derived_from": "DOL page: published each Thursday 8:30 AM; listed exceptions only Nov 25 2026, Nov 10 2027, Nov 24 2027"
+  },
+  {
+   "name": "Advance Economic Indicators Report (International Trade, Retail, & Wholesale) (July 2027)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-08-27T08:30:00-04:00",
+   "datetime_utc": "2027-08-27T12:30:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "Construction Spending (Construction Put in Place) (July 2027)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-09-01T10:00:00-04:00",
+   "datetime_utc": "2027-09-01T14:00:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "Unemployment Insurance Weekly Claims",
+   "agency": "DOL ETA",
+   "datetime_america_new_york": "2027-09-02T08:30:00-04:00",
+   "datetime_utc": "2027-09-02T12:30:00Z",
+   "source_url": "https://oui.doleta.gov/unemploy/claims_arch.asp",
+   "derived_from": "DOL page: published each Thursday 8:30 AM; listed exceptions only Nov 25 2026, Nov 10 2027, Nov 24 2027"
+  },
+  {
+   "name": "Full Report - Manufacturers' Shipments, Inventories and Orders (July 2027)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-09-02T10:00:00-04:00",
+   "datetime_utc": "2027-09-02T14:00:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "Quarterly Financial Report--Manufacturing, Mining, Wholesale Trade, and Selected Service Industries (Second Quarter 2027)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-09-07T10:00:00-04:00",
+   "datetime_utc": "2027-09-07T14:00:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "Quarterly Financial Report--Retail Trade (Second Quarter 2027)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-09-07T10:00:00-04:00",
+   "datetime_utc": "2027-09-07T14:00:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "U.S. International Trade in Goods and Services, July 2027",
+   "agency": "BEA",
+   "datetime_america_new_york": "2027-09-08T08:30:00-04:00",
+   "datetime_utc": "2027-09-08T12:30:00Z",
+   "source_url": "https://www.bea.gov/news/schedule/ics/online-calendar-subscription.ics"
+  },
+  {
+   "name": "U.S. International Trade in Goods and Services (July 2027)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-09-08T08:30:00-04:00",
+   "datetime_utc": "2027-09-08T12:30:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "Unemployment Insurance Weekly Claims",
+   "agency": "DOL ETA",
+   "datetime_america_new_york": "2027-09-09T08:30:00-04:00",
+   "datetime_utc": "2027-09-09T12:30:00Z",
+   "source_url": "https://oui.doleta.gov/unemploy/claims_arch.asp",
+   "derived_from": "DOL page: published each Thursday 8:30 AM; listed exceptions only Nov 25 2026, Nov 10 2027, Nov 24 2027"
+  },
+  {
+   "name": "Quarterly Services Survey (Second Quarter 2027)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-09-09T10:00:00-04:00",
+   "datetime_utc": "2027-09-09T14:00:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "Monthly Wholesale Trade: Sales and Inventories (July 2027)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-09-10T10:00:00-04:00",
+   "datetime_utc": "2027-09-10T14:00:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "Business Formation Statistics (August 2027)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-09-13T10:00:00-04:00",
+   "datetime_utc": "2027-09-13T14:00:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "FOMC meeting decision (statement)",
+   "agency": "Federal Reserve",
+   "datetime_america_new_york": "2027-09-15T14:00:00-04:00",
+   "datetime_utc": "2027-09-15T18:00:00Z",
+   "source_url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+   "note": "Dates are from the Fed page (2027 dates are marked tentative by the Fed). The 14:00 ET statement time is not printed on the page; it is the Fed's usual time."
+  },
+  {
+   "name": "Advance Monthly Sales for Retail and Food Services (August 2027)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-09-16T08:30:00-04:00",
+   "datetime_utc": "2027-09-16T12:30:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "Unemployment Insurance Weekly Claims",
+   "agency": "DOL ETA",
+   "datetime_america_new_york": "2027-09-16T08:30:00-04:00",
+   "datetime_utc": "2027-09-16T12:30:00Z",
+   "source_url": "https://oui.doleta.gov/unemploy/claims_arch.asp",
+   "derived_from": "DOL page: published each Thursday 8:30 AM; listed exceptions only Nov 25 2026, Nov 10 2027, Nov 24 2027"
+  },
+  {
+   "name": "Manufacturing and Trade: Inventories and Sales (July 2027)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-09-16T10:00:00-04:00",
+   "datetime_utc": "2027-09-16T14:00:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "New Residential Construction (Building Permits, Housing Starts, and Housing Completions) (August 2027)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-09-21T08:30:00-04:00",
+   "datetime_utc": "2027-09-21T12:30:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "U.S. International Transactions and Investment Position, 2nd Quarter 2027",
+   "agency": "BEA",
+   "datetime_america_new_york": "2027-09-22T08:30:00-04:00",
+   "datetime_utc": "2027-09-22T12:30:00Z",
+   "source_url": "https://www.bea.gov/news/schedule/ics/online-calendar-subscription.ics"
+  },
+  {
+   "name": "Unemployment Insurance Weekly Claims",
+   "agency": "DOL ETA",
+   "datetime_america_new_york": "2027-09-23T08:30:00-04:00",
+   "datetime_utc": "2027-09-23T12:30:00Z",
+   "source_url": "https://oui.doleta.gov/unemploy/claims_arch.asp",
+   "derived_from": "DOL page: published each Thursday 8:30 AM; listed exceptions only Nov 25 2026, Nov 10 2027, Nov 24 2027"
+  },
+  {
+   "name": "New Residential Sales (August 2027)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-09-24T10:00:00-04:00",
+   "datetime_utc": "2027-09-24T14:00:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "Preliminary U.S. Imports for Consumption of Steel Products (August 2027)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-09-24T10:00:00-04:00",
+   "datetime_utc": "2027-09-24T14:00:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "Advance Report on Durable Goods--Manufacturers' Shipments, Inventories, and Orders (August 2027)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-09-27T08:30:00-04:00",
+   "datetime_utc": "2027-09-27T12:30:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "GDP (Third Estimate), Industries, Corporate Profits, State GDP, and State Personal Income, 2nd Quarter 2027\\; State Consumer Spending, 2026",
+   "agency": "BEA",
+   "datetime_america_new_york": "2027-09-30T08:30:00-04:00",
+   "datetime_utc": "2027-09-30T12:30:00Z",
+   "source_url": "https://www.bea.gov/news/schedule/ics/online-calendar-subscription.ics"
+  },
+  {
+   "name": "Personal Income and Outlays, August 2027",
+   "agency": "BEA",
+   "datetime_america_new_york": "2027-09-30T08:30:00-04:00",
+   "datetime_utc": "2027-09-30T12:30:00Z",
+   "source_url": "https://www.bea.gov/news/schedule/ics/online-calendar-subscription.ics"
+  },
+  {
+   "name": "Advance Economic Indicators Report (International Trade, Retail, & Wholesale) (August 2027)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-09-30T08:30:00-04:00",
+   "datetime_utc": "2027-09-30T12:30:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "Unemployment Insurance Weekly Claims",
+   "agency": "DOL ETA",
+   "datetime_america_new_york": "2027-09-30T08:30:00-04:00",
+   "datetime_utc": "2027-09-30T12:30:00Z",
+   "source_url": "https://oui.doleta.gov/unemploy/claims_arch.asp",
+   "derived_from": "DOL page: published each Thursday 8:30 AM; listed exceptions only Nov 25 2026, Nov 10 2027, Nov 24 2027"
+  },
+  {
+   "name": "Construction Spending (Construction Put in Place) (August 2027)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-10-01T10:00:00-04:00",
+   "datetime_utc": "2027-10-01T14:00:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "Full Report - Manufacturers' Shipments, Inventories and Orders (August 2027)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-10-04T10:00:00-04:00",
+   "datetime_utc": "2027-10-04T14:00:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "U.S. International Trade in Goods and Services, August 2027",
+   "agency": "BEA",
+   "datetime_america_new_york": "2027-10-06T08:30:00-04:00",
+   "datetime_utc": "2027-10-06T12:30:00Z",
+   "source_url": "https://www.bea.gov/news/schedule/ics/online-calendar-subscription.ics"
+  },
+  {
+   "name": "U.S. International Trade in Goods and Services (August 2027)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-10-06T08:30:00-04:00",
+   "datetime_utc": "2027-10-06T12:30:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "FOMC minutes of September 14-15 meeting",
+   "agency": "Federal Reserve",
+   "datetime_america_new_york": "2027-10-06T14:00:00-04:00",
+   "datetime_utc": "2027-10-06T18:00:00Z",
+   "source_url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+   "derived_from": "Fed page: minutes of regularly scheduled meetings are released three weeks after the decision date (check: Oct 28 2026 meeting minutes Nov 18 2026)",
+   "note": "Minutes date computed from that rule; 14:00 ET assumed."
+  },
+  {
+   "name": "Unemployment Insurance Weekly Claims",
+   "agency": "DOL ETA",
+   "datetime_america_new_york": "2027-10-07T08:30:00-04:00",
+   "datetime_utc": "2027-10-07T12:30:00Z",
+   "source_url": "https://oui.doleta.gov/unemploy/claims_arch.asp",
+   "derived_from": "DOL page: published each Thursday 8:30 AM; listed exceptions only Nov 25 2026, Nov 10 2027, Nov 24 2027"
+  },
+  {
+   "name": "Monthly Wholesale Trade: Sales and Inventories (August 2027)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-10-07T10:00:00-04:00",
+   "datetime_utc": "2027-10-07T14:00:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "Unemployment Insurance Weekly Claims",
+   "agency": "DOL ETA",
+   "datetime_america_new_york": "2027-10-14T08:30:00-04:00",
+   "datetime_utc": "2027-10-14T12:30:00Z",
+   "source_url": "https://oui.doleta.gov/unemploy/claims_arch.asp",
+   "derived_from": "DOL page: published each Thursday 8:30 AM; listed exceptions only Nov 25 2026, Nov 10 2027, Nov 24 2027"
+  },
+  {
+   "name": "Business Formation Statistics (September 2027)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-10-14T10:00:00-04:00",
+   "datetime_utc": "2027-10-14T14:00:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "Advance Monthly Sales for Retail and Food Services (September 2027)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-10-15T08:30:00-04:00",
+   "datetime_utc": "2027-10-15T12:30:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "Manufacturing and Trade: Inventories and Sales (August 2027)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-10-15T10:00:00-04:00",
+   "datetime_utc": "2027-10-15T14:00:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "New Residential Construction (Building Permits, Housing Starts, and Housing Completions) (September 2027)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-10-19T08:30:00-04:00",
+   "datetime_utc": "2027-10-19T12:30:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "Unemployment Insurance Weekly Claims",
+   "agency": "DOL ETA",
+   "datetime_america_new_york": "2027-10-21T08:30:00-04:00",
+   "datetime_utc": "2027-10-21T12:30:00Z",
+   "source_url": "https://oui.doleta.gov/unemploy/claims_arch.asp",
+   "derived_from": "DOL page: published each Thursday 8:30 AM; listed exceptions only Nov 25 2026, Nov 10 2027, Nov 24 2027"
+  },
+  {
+   "name": "New Residential Sales (September 2027)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-10-26T10:00:00-04:00",
+   "datetime_utc": "2027-10-26T14:00:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "Preliminary U.S. Imports for Consumption of Steel Products (September 2027)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-10-26T10:00:00-04:00",
+   "datetime_utc": "2027-10-26T14:00:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "Advance Report on Durable Goods--Manufacturers' Shipments, Inventories, and Orders (September 2027)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-10-27T08:30:00-04:00",
+   "datetime_utc": "2027-10-27T12:30:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "Advance Economic Indicators Report (International Trade, Retail, & Wholesale) (September 2027)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-10-27T08:30:00-04:00",
+   "datetime_utc": "2027-10-27T12:30:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "FOMC meeting decision (statement)",
+   "agency": "Federal Reserve",
+   "datetime_america_new_york": "2027-10-27T14:00:00-04:00",
+   "datetime_utc": "2027-10-27T18:00:00Z",
+   "source_url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+   "note": "Dates are from the Fed page (2027 dates are marked tentative by the Fed). The 14:00 ET statement time is not printed on the page; it is the Fed's usual time."
+  },
+  {
+   "name": "GDP (Advance Estimate), 3rd Quarter 2027",
+   "agency": "BEA",
+   "datetime_america_new_york": "2027-10-28T08:30:00-04:00",
+   "datetime_utc": "2027-10-28T12:30:00Z",
+   "source_url": "https://www.bea.gov/news/schedule/ics/online-calendar-subscription.ics"
+  },
+  {
+   "name": "Personal Income and Outlays, September 2027",
+   "agency": "BEA",
+   "datetime_america_new_york": "2027-10-28T08:30:00-04:00",
+   "datetime_utc": "2027-10-28T12:30:00Z",
+   "source_url": "https://www.bea.gov/news/schedule/ics/online-calendar-subscription.ics"
+  },
+  {
+   "name": "Unemployment Insurance Weekly Claims",
+   "agency": "DOL ETA",
+   "datetime_america_new_york": "2027-10-28T08:30:00-04:00",
+   "datetime_utc": "2027-10-28T12:30:00Z",
+   "source_url": "https://oui.doleta.gov/unemploy/claims_arch.asp",
+   "derived_from": "DOL page: published each Thursday 8:30 AM; listed exceptions only Nov 25 2026, Nov 10 2027, Nov 24 2027"
+  },
+  {
+   "name": "Construction Spending (Construction Put in Place) (September 2027)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-11-01T10:00:00-04:00",
+   "datetime_utc": "2027-11-01T14:00:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "Housing Vacancies and Homeownership (Third Quarter 2027)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-11-02T10:00:00-04:00",
+   "datetime_utc": "2027-11-02T14:00:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "Full Report - Manufacturers' Shipments, Inventories and Orders (September 2027)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-11-03T10:00:00-04:00",
+   "datetime_utc": "2027-11-03T14:00:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "U.S. International Trade in Goods and Services, September 2027",
+   "agency": "BEA",
+   "datetime_america_new_york": "2027-11-04T08:30:00-04:00",
+   "datetime_utc": "2027-11-04T12:30:00Z",
+   "source_url": "https://www.bea.gov/news/schedule/ics/online-calendar-subscription.ics"
+  },
+  {
+   "name": "U.S. International Trade in Goods and Services (September 2027)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-11-04T08:30:00-04:00",
+   "datetime_utc": "2027-11-04T12:30:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "Unemployment Insurance Weekly Claims",
+   "agency": "DOL ETA",
+   "datetime_america_new_york": "2027-11-04T08:30:00-04:00",
+   "datetime_utc": "2027-11-04T12:30:00Z",
+   "source_url": "https://oui.doleta.gov/unemploy/claims_arch.asp",
+   "derived_from": "DOL page: published each Thursday 8:30 AM; listed exceptions only Nov 25 2026, Nov 10 2027, Nov 24 2027"
+  },
+  {
+   "name": "Monthly Wholesale Trade: Sales and Inventories (September 2027)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-11-08T10:00:00-05:00",
+   "datetime_utc": "2027-11-08T15:00:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "Unemployment Insurance Weekly Claims",
+   "agency": "DOL ETA",
+   "datetime_america_new_york": "2027-11-10T08:30:00-05:00",
+   "datetime_utc": "2027-11-10T13:30:00Z",
+   "source_url": "https://oui.doleta.gov/unemploy/claims_arch.asp",
+   "derived_from": "DOL page lists this as the non-Thursday release date"
+  },
+  {
+   "name": "Business Formation Statistics (October 2027)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-11-10T10:00:00-05:00",
+   "datetime_utc": "2027-11-10T15:00:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "Unemployment Insurance Weekly Claims",
+   "agency": "DOL ETA",
+   "datetime_america_new_york": "2027-11-11T08:30:00-05:00",
+   "datetime_utc": "2027-11-11T13:30:00Z",
+   "source_url": "https://oui.doleta.gov/unemploy/claims_arch.asp",
+   "derived_from": "DOL page: published each Thursday 8:30 AM; listed exceptions only Nov 25 2026, Nov 10 2027, Nov 24 2027"
+  },
+  {
+   "name": "Advance Monthly Sales for Retail and Food Services (October 2027)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-11-16T08:30:00-05:00",
+   "datetime_utc": "2027-11-16T13:30:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "Manufacturing and Trade: Inventories and Sales (September 2027)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-11-16T10:00:00-05:00",
+   "datetime_utc": "2027-11-16T15:00:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "New Residential Construction (Building Permits, Housing Starts, and Housing Completions) (October 2027)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-11-17T08:30:00-05:00",
+   "datetime_utc": "2027-11-17T13:30:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "FOMC minutes of October 26-27 meeting",
+   "agency": "Federal Reserve",
+   "datetime_america_new_york": "2027-11-17T14:00:00-05:00",
+   "datetime_utc": "2027-11-17T19:00:00Z",
+   "source_url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+   "derived_from": "Fed page: minutes of regularly scheduled meetings are released three weeks after the decision date (check: Oct 28 2026 meeting minutes Nov 18 2026)",
+   "note": "Minutes date computed from that rule; 14:00 ET assumed."
+  },
+  {
+   "name": "FOMC meeting decision (statement)",
+   "agency": "Federal Reserve",
+   "datetime_america_new_york": "2027-11-17T14:00:00-05:00",
+   "datetime_utc": "2027-11-17T19:00:00Z",
+   "source_url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+   "note": "Dates are from the Fed page (2027 dates are marked tentative by the Fed). The 14:00 ET statement time is not printed on the page; it is the Fed's usual time."
+  },
+  {
+   "name": "Unemployment Insurance Weekly Claims",
+   "agency": "DOL ETA",
+   "datetime_america_new_york": "2027-11-18T08:30:00-05:00",
+   "datetime_utc": "2027-11-18T13:30:00Z",
+   "source_url": "https://oui.doleta.gov/unemploy/claims_arch.asp",
+   "derived_from": "DOL page: published each Thursday 8:30 AM; listed exceptions only Nov 25 2026, Nov 10 2027, Nov 24 2027"
+  },
+  {
+   "name": "Advance Services Report (Third Quarter 2027)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-11-18T10:00:00-05:00",
+   "datetime_utc": "2027-11-18T15:00:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "GDP (Second Estimate) and Corporate Profits, 3rd Quarter 2027",
+   "agency": "BEA",
+   "datetime_america_new_york": "2027-11-24T08:30:00-05:00",
+   "datetime_utc": "2027-11-24T13:30:00Z",
+   "source_url": "https://www.bea.gov/news/schedule/ics/online-calendar-subscription.ics"
+  },
+  {
+   "name": "Personal Income and Outlays, October 2027",
+   "agency": "BEA",
+   "datetime_america_new_york": "2027-11-24T08:30:00-05:00",
+   "datetime_utc": "2027-11-24T13:30:00Z",
+   "source_url": "https://www.bea.gov/news/schedule/ics/online-calendar-subscription.ics"
+  },
+  {
+   "name": "Advance Report on Durable Goods--Manufacturers' Shipments, Inventories, and Orders (October 2027)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-11-24T08:30:00-05:00",
+   "datetime_utc": "2027-11-24T13:30:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "Unemployment Insurance Weekly Claims",
+   "agency": "DOL ETA",
+   "datetime_america_new_york": "2027-11-24T08:30:00-05:00",
+   "datetime_utc": "2027-11-24T13:30:00Z",
+   "source_url": "https://oui.doleta.gov/unemploy/claims_arch.asp",
+   "derived_from": "DOL page lists this as the non-Thursday release date"
+  },
+  {
+   "name": "New Residential Sales (October 2027)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-11-24T10:00:00-05:00",
+   "datetime_utc": "2027-11-24T15:00:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "Preliminary U.S. Imports for Consumption of Steel Products (October 2027)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-11-24T10:00:00-05:00",
+   "datetime_utc": "2027-11-24T15:00:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "Unemployment Insurance Weekly Claims",
+   "agency": "DOL ETA",
+   "datetime_america_new_york": "2027-11-25T08:30:00-05:00",
+   "datetime_utc": "2027-11-25T13:30:00Z",
+   "source_url": "https://oui.doleta.gov/unemploy/claims_arch.asp",
+   "derived_from": "DOL page: published each Thursday 8:30 AM; listed exceptions only Nov 25 2026, Nov 10 2027, Nov 24 2027"
+  },
+  {
+   "name": "Advance Economic Indicators Report (International Trade, Retail, & Wholesale) (October 2027)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-11-26T08:30:00-05:00",
+   "datetime_utc": "2027-11-26T13:30:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "Gross Domestic Product by County and Personal Income by County, 2026",
+   "agency": "BEA",
+   "datetime_america_new_york": "2027-12-01T08:30:00-05:00",
+   "datetime_utc": "2027-12-01T13:30:00Z",
+   "source_url": "https://www.bea.gov/news/schedule/ics/online-calendar-subscription.ics"
+  },
+  {
+   "name": "Construction Spending (Construction Put in Place) (October 2027)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-12-01T10:00:00-05:00",
+   "datetime_utc": "2027-12-01T15:00:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "Unemployment Insurance Weekly Claims",
+   "agency": "DOL ETA",
+   "datetime_america_new_york": "2027-12-02T08:30:00-05:00",
+   "datetime_utc": "2027-12-02T13:30:00Z",
+   "source_url": "https://oui.doleta.gov/unemploy/claims_arch.asp",
+   "derived_from": "DOL page: published each Thursday 8:30 AM; listed exceptions only Nov 25 2026, Nov 10 2027, Nov 24 2027"
+  },
+  {
+   "name": "Full Report - Manufacturers' Shipments, Inventories and Orders (October 2027)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-12-02T10:00:00-05:00",
+   "datetime_utc": "2027-12-02T15:00:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "Quarterly Financial Report--Manufacturing, Mining, Wholesale Trade, and Selected Service Industries (Third Quarter 2027)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-12-06T10:00:00-05:00",
+   "datetime_utc": "2027-12-06T15:00:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "Quarterly Financial Report--Retail Trade (Third Quarter 2027)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-12-06T10:00:00-05:00",
+   "datetime_utc": "2027-12-06T15:00:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "U.S. International Trade in Goods and Services, October 2027",
+   "agency": "BEA",
+   "datetime_america_new_york": "2027-12-07T08:30:00-05:00",
+   "datetime_utc": "2027-12-07T13:30:00Z",
+   "source_url": "https://www.bea.gov/news/schedule/ics/online-calendar-subscription.ics"
+  },
+  {
+   "name": "U.S. International Trade in Goods and Services (October 2027)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-12-07T08:30:00-05:00",
+   "datetime_utc": "2027-12-07T13:30:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "Monthly Wholesale Trade: Sales and Inventories (October 2027)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-12-08T10:00:00-05:00",
+   "datetime_utc": "2027-12-08T15:00:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "FOMC minutes of November 16-17 meeting",
+   "agency": "Federal Reserve",
+   "datetime_america_new_york": "2027-12-08T14:00:00-05:00",
+   "datetime_utc": "2027-12-08T19:00:00Z",
+   "source_url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+   "derived_from": "Fed page: minutes of regularly scheduled meetings are released three weeks after the decision date (check: Oct 28 2026 meeting minutes Nov 18 2026)",
+   "note": "Minutes date computed from that rule; 14:00 ET assumed."
+  },
+  {
+   "name": "Unemployment Insurance Weekly Claims",
+   "agency": "DOL ETA",
+   "datetime_america_new_york": "2027-12-09T08:30:00-05:00",
+   "datetime_utc": "2027-12-09T13:30:00Z",
+   "source_url": "https://oui.doleta.gov/unemploy/claims_arch.asp",
+   "derived_from": "DOL page: published each Thursday 8:30 AM; listed exceptions only Nov 25 2026, Nov 10 2027, Nov 24 2027"
+  },
+  {
+   "name": "Quarterly Services Survey (Third Quarter 2027)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-12-09T10:00:00-05:00",
+   "datetime_utc": "2027-12-09T15:00:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "Business Formation Statistics (November 2027)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-12-10T10:00:00-05:00",
+   "datetime_utc": "2027-12-10T15:00:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "Real Consumer Spending by State and Real Personal Income by State, 2026",
+   "agency": "BEA",
+   "datetime_america_new_york": "2027-12-15T08:30:00-05:00",
+   "datetime_utc": "2027-12-15T13:30:00Z",
+   "source_url": "https://www.bea.gov/news/schedule/ics/online-calendar-subscription.ics"
+  },
+  {
+   "name": "Advance Monthly Sales for Retail and Food Services (November 2027)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-12-15T08:30:00-05:00",
+   "datetime_utc": "2027-12-15T13:30:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "Manufacturing and Trade: Inventories and Sales (October 2027)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-12-15T10:00:00-05:00",
+   "datetime_utc": "2027-12-15T15:00:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "New Residential Construction (Building Permits, Housing Starts, and Housing Completions) (November 2027)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-12-16T08:30:00-05:00",
+   "datetime_utc": "2027-12-16T13:30:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "Unemployment Insurance Weekly Claims",
+   "agency": "DOL ETA",
+   "datetime_america_new_york": "2027-12-16T08:30:00-05:00",
+   "datetime_utc": "2027-12-16T13:30:00Z",
+   "source_url": "https://oui.doleta.gov/unemploy/claims_arch.asp",
+   "derived_from": "DOL page: published each Thursday 8:30 AM; listed exceptions only Nov 25 2026, Nov 10 2027, Nov 24 2027"
+  },
+  {
+   "name": "U.S. International Transactions and Investment Position, 3rd Quarter 2027",
+   "agency": "BEA",
+   "datetime_america_new_york": "2027-12-17T08:30:00-05:00",
+   "datetime_utc": "2027-12-17T13:30:00Z",
+   "source_url": "https://www.bea.gov/news/schedule/ics/online-calendar-subscription.ics"
+  },
+  {
+   "name": "GDP (Third Estimate), Industries, Corporate Profits, State GDP, and State Personal Income, 3rd Quarter 2027",
+   "agency": "BEA",
+   "datetime_america_new_york": "2027-12-22T08:30:00-05:00",
+   "datetime_utc": "2027-12-22T13:30:00Z",
+   "source_url": "https://www.bea.gov/news/schedule/ics/online-calendar-subscription.ics"
+  },
+  {
+   "name": "Personal Income and Outlays, November 2027",
+   "agency": "BEA",
+   "datetime_america_new_york": "2027-12-22T08:30:00-05:00",
+   "datetime_utc": "2027-12-22T13:30:00Z",
+   "source_url": "https://www.bea.gov/news/schedule/ics/online-calendar-subscription.ics"
+  },
+  {
+   "name": "Advance Report on Durable Goods--Manufacturers' Shipments, Inventories, and Orders (November 2027)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-12-22T08:30:00-05:00",
+   "datetime_utc": "2027-12-22T13:30:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "New Residential Sales (November 2027)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-12-22T10:00:00-05:00",
+   "datetime_utc": "2027-12-22T15:00:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "Unemployment Insurance Weekly Claims",
+   "agency": "DOL ETA",
+   "datetime_america_new_york": "2027-12-23T08:30:00-05:00",
+   "datetime_utc": "2027-12-23T13:30:00Z",
+   "source_url": "https://oui.doleta.gov/unemploy/claims_arch.asp",
+   "derived_from": "DOL page: published each Thursday 8:30 AM; listed exceptions only Nov 25 2026, Nov 10 2027, Nov 24 2027"
+  },
+  {
+   "name": "Preliminary U.S. Imports for Consumption of Steel Products (November 2027)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-12-23T10:00:00-05:00",
+   "datetime_utc": "2027-12-23T15:00:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "Advance Economic Indicators Report (International Trade, Retail, & Wholesale) (November 2027)",
+   "agency": "Census",
+   "datetime_america_new_york": "2027-12-27T08:30:00-05:00",
+   "datetime_utc": "2027-12-27T13:30:00Z",
+   "source_url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+   "name": "Unemployment Insurance Weekly Claims",
+   "agency": "DOL ETA",
+   "datetime_america_new_york": "2027-12-30T08:30:00-05:00",
+   "datetime_utc": "2027-12-30T13:30:00Z",
+   "source_url": "https://oui.doleta.gov/unemploy/claims_arch.asp",
+   "derived_from": "DOL page: published each Thursday 8:30 AM; listed exceptions only Nov 25 2026, Nov 10 2027, Nov 24 2027"
+  }
+ ]
+}

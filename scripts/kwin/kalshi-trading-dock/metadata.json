@@ -1,0 +1,13 @@
+{
+    "KPackageStructure": "KWin/Script",
+    "KPlugin": {
+        "Description": "Places the Kalshi Trading window in the space the fullscreen Signal Desk leaves on the right",
+        "Icon": "preferences-system-windows",
+        "Id": "kalshi-trading-dock",
+        "License": "MIT",
+        "Name": "Kalshi Trading dock",
+        "Version": "1.0"
+    },
+    "X-Plasma-API": "javascript",
+    "X-Plasma-MainScript": "code/main.js"
+}

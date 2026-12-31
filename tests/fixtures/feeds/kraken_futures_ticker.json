@@ -1,0 +1,6 @@
+{
+ "source": "kraken_futures",
+ "url": "wss://futures.kraken.com/ws/v1",
+ "captured_recv_ms": 1795048954403,
+ "raw": "{\"time\":1795048954222,\"product_id\":\"PF_XBTUSD\",\"funding_rate\":0.51945708378025,\"funding_rate_prediction\":0.8899608926558124,\"relative_funding_rate\":8.2476625e-6,\"relative_funding_rate_prediction\":0.000014142908333333,\"next_funding_rate_time\":1795050000000,\"leverage\":\"100x\",\"premium\":0.0,\"feed\":\"ticker\",\"bid\":62997.0,\"ask\":62998.0,\"bid_size\":0.3086,\"ask_size\":0.0011,\"volume\":6131.376,\"dtm\":0,\"index\":62993.28,\"last\":62997.0,\"change\":-2.64,\"suspended\":false,\"tag\":\"perpetual\",\"pair\":\"XBT:USD\",\"openInterest\":2401.0004,\"markPrice\":62998.05335901992,\"maturityTime\":0,\"post_only\":false,\"volumeQuote\":387960666.3467,\"open\":64705.0,\"high\":64884.0,\"low\":61988.0}"
+}

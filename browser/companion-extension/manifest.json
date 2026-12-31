@@ -1,0 +1,56 @@
+{
+  "manifest_version": 3,
+  "name": "Kalshi Trading Window",
+  "version": "2.2.1",
+  "description": "Kalshi-only window: navigation lock, rollover follow, ticket hotkeys and compact layout.",
+  "minimum_chrome_version": "120",
+  "permissions": [
+    "storage",
+    "tabs",
+    "declarativeNetRequest"
+  ],
+  "host_permissions": [
+    "https://kalshi.com/*",
+    "https://*.kalshi.com/*"
+  ],
+  "background": {
+    "service_worker": "worker-2.2.1.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://kalshi.com/*",
+        "https://www.kalshi.com/*"
+      ],
+      "js": [
+        "policy.js",
+        "content.js"
+      ],
+      "css": [
+        "content.css"
+      ],
+      "run_at": "document_idle"
+    },
+    {
+      "matches": [
+        "https://kalshi.com/*",
+        "https://www.kalshi.com/*"
+      ],
+      "js": [
+        "theme.js"
+      ],
+      "run_at": "document_start"
+    },
+    {
+      "matches": [
+        "https://kalshi.com/*",
+        "https://www.kalshi.com/*"
+      ],
+      "js": [
+        "page-hold.js"
+      ],
+      "run_at": "document_start",
+      "world": "MAIN"
+    }
+  ]
+}

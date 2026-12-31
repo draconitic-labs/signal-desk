@@ -1,0 +1,6 @@
+{
+ "source": "hyperliquid",
+ "url": "wss://api.hyperliquid.xyz/ws",
+ "captured_recv_ms": 1795048954367,
+ "raw": "{\"channel\":\"activeAssetCtx\",\"data\":{\"coin\":\"BTC\",\"ctx\":{\"funding\":\"0.0000123483\",\"openInterest\":\"38046.4713799999\",\"prevDayPx\":\"64698.0\",\"dayNtlVlm\":\"4159469865.9817233086\",\"premium\":\"-0.0002695674\",\"oraclePx\":\"63064.0\",\"markPx\":\"63044.0\",\"midPx\":\"63046.5\",\"impactPxs\":[\"63046.0\",\"63047.0\"],\"dayBaseVlm\":\"65573.18995\"}}}"
+}

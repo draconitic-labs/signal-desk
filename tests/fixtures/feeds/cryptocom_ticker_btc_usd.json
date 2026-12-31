@@ -1,0 +1,6 @@
+{
+ "source": "cryptocom_spot",
+ "url": "wss://stream.crypto.com/exchange/v1/market",
+ "captured_recv_ms": 1795048955565,
+ "raw": "{\"id\":1,\"method\":\"subscribe\",\"code\":0,\"result\":{\"instrument_name\":\"BTC_USD\",\"subscription\":\"ticker.BTC_USD\",\"channel\":\"ticker\",\"data\":[{\"h\":\"64911.03\",\"l\":\"61993.98\",\"a\":\"63004.68\",\"c\":\"-0.0264\",\"b\":\"63012.15\",\"bs\":\"0.35851\",\"k\":\"63012.16\",\"ks\":\"0.16880\",\"i\":\"BTC_USD\",\"v\":\"7215.7495\",\"vv\":\"457641386.85\",\"oi\":\"0\",\"t\":1795048955486}]}}"
+}
