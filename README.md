@@ -2,6 +2,8 @@
 
 A desktop dashboard for Kalshi's 15-minute Bitcoin market. It shows how far the settlement index is from the target, how much time is left, and what the exchanges behind the index are doing.
 
+It's part of [Quarter Hour](https://flintglade.com/quarter-hour/), a free set of software and recordings for these markets.
+
 ![Signal Desk one second before a close, with the index $222.68 above the target](docs/signal-desk.png)
 
 Signal Desk only reads. It has no order, account or balance code.
